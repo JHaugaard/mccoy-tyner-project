@@ -1,0 +1,382 @@
+{
+  "id": "mal-waldron-the-quest-1961",
+  "artist": "Mal Waldron",
+  "album": "The Quest",
+  "year": 1961,
+  "label": "New Jazz",
+  "style_primary": "post-bop",
+  "rationale": "Waldron is in the canon through exactly one record (Free at Last, 1969), and this is the session his reputation actually rests on — his own listing calls it the high point of his first period, and it is where a Prestige house pianist stops accompanying and starts composing for a room. Session gravity is the whole case: Eric Dolphy on alto saxophone and clarinet and Booker Ervin on tenor, with Ron Carter on cello rather than bass (S1, S2, S3) — a two-saxophone-plus-cello front line that sounds like nothing else in 1961 and puts the date squarely on the hard-bop/avant-garde seam Dolphy was opening that year. 'Fire Waltz', the closing title, became a standard and the piece Waldron was still playing forty years later. The evidence line is honest and mixed: AllMusic 4.5/5 (Warburton), DownBeat 4.5/5, AllMusic 4/5 (Yanow, who calls the complex music 'between hard bop and the avant-garde'), Penguin Guide 3.5/5 (S1) — real critical standing, but not consensus-core. The canon already carries Dolphy from five angles (Outward Bound, Out There, Far Cry, At the Five Spot, Out to Lunch!); this is the record that shows what he sounded like in someone else's band book, and it strengthens a thin corner of the canon (Waldron, and the Prestige New Jazz catalogue) rather than adding another famous name.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "The Quest — Wikipedia album article (released July 1962 on New Jazz NJ 8269; recorded June 27, 1961 at Van Gelder Studio, Englewood Cliffs, New Jersey; producer Esmond Edwards; full personnel; track listing with durations, all compositions by Mal Waldron; reception: AllMusic 4.5/5 (Warburton), AllMusic 4/5 (Yanow, quoted as 'the complex music (which falls between hard bop and the avant-garde) is successfully interpreted'), DownBeat 4.5/5, Penguin Guide to Jazz 3.5/5)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/The_Quest_(Mal_Waldron_album)"
+    },
+    "S2": {
+      "title": "The Quest — AllMusic album page and credits tab (release date June 27, 1961; recording date June 27, 1961; recording location Englewood Cliffs, NJ; styles Hard Bop, Free Jazz, Post-Bop, Avant-Garde Jazz; credits incl. Rudy Van Gelder engineer, Don Schlitten design and photography; personnel: Mal Waldron piano, Eric Dolphy alto sax and clarinet, Booker Ervin tenor sax, Ron Carter cello, Joe Benjamin bass, Charlie Persip drums; seven tracks with durations)",
+      "type": "reference/credits",
+      "url": "https://www.allmusic.com/album/the-quest-mw0000078389"
+    },
+    "S3": {
+      "title": "Mal Waldron discography (JazzProfiles) — entry for The Quest: recorded June 27, 1961 at Van Gelder Studio, NYC; released 1962-07 on New Jazz NJ 8269 / NJLP 8269; personnel Mal Waldron piano and composer, Eric Dolphy alto sax and clarinet, Booker Ervin tenor sax, Joe Benjamin bass, Ron Carter cello, Charlie Persip drums; explicit note that Ron Carter plays cello, not bass, on this session",
+      "type": "sessionography",
+      "url": "https://jazzprofiles.com/profile/mal-waldron/"
+    },
+    "S4": {
+      "title": "JazzDisco.org — Mal Waldron catalog, New Jazz NJLP 8269 entry: 'Eric Dolphy, alto sax, clarinet; Booker Ervin, tenor sax; Mal Waldron, piano; Ron Carter, cello; Joe Benjamin, bass; Charles Persip, drums' — Van Gelder Studio, Englewood Cliffs, NJ, June 27, 1961, with matrix numbers 3110–3116 for the seven titles; notes later issued as Prestige PRST 7579 (1968) and OJC-082",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/mal-waldron/catalog/"
+    },
+    "S5": {
+      "title": "Pour Over Jazz — Prestige/New Jazz NJLP 8269 record page: 'The session: June 27, 1961, Van Gelder Studio, Englewood Cliffs, NJ', sextet personnel as above, seven tracks, seven takes that day",
+      "type": "discography",
+      "url": "https://pouroverjazz.com/records/prestige-njlp-8269/"
+    },
+    "S6": {
+      "title": "iTunes Search API — 'The Quest (feat. Eric Dolphy & Booker Ervin)', Mal Waldron, collectionId 1520818889, 7 tracks, ℗ 1962 Prestige Records distributed by Concord",
+      "type": "identifier/api",
+      "url": "https://itunes.apple.com/search?term=Mal+Waldron+The+Quest&entity=album&limit=5"
+    },
+    "S7": {
+      "title": "Cover Art Archive — front cover for MusicBrainz release d5f47bfc-1631-4fe8-9989-eac5d370df5e (image 14390939402, types [Front]); release group 20f02938-ccc2-35cb-82c0-0077292a388e",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release-group/20f02938-ccc2-35cb-82c0-0077292a388e"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-06-27"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1961-06-27",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, New Jersey",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Esmond Edwards",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Mal Waldron",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader; composed all seven titles."
+      },
+      {
+        "name": "Eric Dolphy",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on clarinet (S1, S2, S4); which titles carry clarinet is not documented in the sources consulted."
+      },
+      {
+        "name": "Booker Ervin",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "See block notes: one secondary listing puts him on six of the seven titles, which the Lord-tier session entry (S4) does not support."
+      },
+      {
+        "name": "Ron Carter",
+        "instrument": "cello",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Cello, not double bass, on this session — the sound signature of the record (S3 states it explicitly)."
+      },
+      {
+        "name": "Joe Benjamin",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Charlie Persip",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Charles Persip"
+        ],
+        "notes": "Printed 'Charles Persip' by JazzDisco (S4); the database's canonical form 'Charlie Persip' is used here."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Status Seeking",
+        "track_number": 1,
+        "side": null,
+        "duration": "8:52",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Duquility",
+        "track_number": 2,
+        "side": null,
+        "duration": "4:09",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Thirteen",
+        "track_number": 3,
+        "side": null,
+        "duration": "4:42",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "We Diddit",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:23",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Warm Canto",
+        "track_number": 5,
+        "side": null,
+        "duration": "5:37",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Warp and Woof",
+        "track_number": 6,
+        "side": null,
+        "duration": "5:36",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Fire Waltz",
+        "track_number": 7,
+        "side": null,
+        "duration": "7:58",
+        "session_date": "1961-06-27",
+        "composers": [
+          "Mal Waldron"
+        ],
+        "personnel": [
+          "Mal Waldron",
+          "Eric Dolphy",
+          "Booker Ervin",
+          "Ron Carter",
+          "Joe Benjamin",
+          "Charlie Persip"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "20f02938-ccc2-35cb-82c0-0077292a388e",
+    "apple_album_id": "1520818889",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/d5f47bfc-1631-4fe8-9989-eac5d370df5e/14390939402.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image attached to MusicBrainz release d5f47bfc (pressing not identified); matched to this album by title, artist and release group."
+      }
+    ],
+    "notes": "YEAR: stored as 1961 on the recording year, which is also how AllMusic dates the album ('Release Date June 27, 1961', S2) and how the canon dates comparable Prestige sessions; the LP itself was released in July 1962 on New Jazz NJ 8269 (S1, S4) and both dates are recorded rather than reconciled. SINGLE SESSION: one date, June 27, 1961, at Van Gelder Studio, Englewood Cliffs — the Hackensack room closed to Van Gelder in July 1959, so the Englewood Cliffs row is the correct place for a 1961 date. PRODUCTION: producer Esmond Edwards (S1); engineer Rudy Van Gelder, credited directly as 'Engineer' by AllMusic (S2) — this is not the inference case, the source states it. PERSONNEL CONFLICT PRESERVED: a mirror of the Wikipedia article lists Booker Ervin as playing on 'tracks 1-4, 6 & 7', implying he sits out 'Warm Canto'. The Lord-tier session entry (S4) lists the full sextet for the session with no title-level exclusions, and S1/S2/S3/S5 give no per-title breakdown. Ervin is therefore recorded all-tracks, and 'Warm Canto' carries epistemic_track 'inf' rather than 'obs' — the claim that he is present on that one title is reasoned from the session listing, not stated for the title. track_assignments_complete is false for the same reason: no source consulted documents per-title assignments. INSTRUMENT NOTE: Ron Carter plays cello, not double bass (S3 says so explicitly; S1, S2, S4 agree); cello is in the taxonomy, so no nearest-term substitution was needed. DOLPHY DOUBLING: clarinet is documented in the personnel but not mapped to titles."
+  },
+  "ballot": {
+    "album": "Mal Waldron — The Quest (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in 1961 and released in 1962, both within the window; its hard-bop/avant-garde seam warrants acknowledgment, but both references judge the composed post-bop continuity sufficient that this is not a free-jazz scope call."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest case is session gravity serving Waldron's own compositional vision: all seven compositions are his, interpreted by Eric Dolphy, Booker Ervin, Ron Carter on cello, Joe Benjamin on bass, and Charlie Persip (S1–S4). The contrasting reeds and cello give the music a distinctive chamber-like sound while connecting Mingus-associated musicians and hard-bop foundations to emerging post-bop experimentation. Favorable reviews reported in S1 support its discovery value, and the album offers a substantial early Waldron composer-bandleader statement rather than merely an unusual personnel roster.",
+    "case_against": "The dossier establishes a distinguished session more securely than a load-bearing canonical album: it supplies favorable review scores but no documented cross-tradition canon-list consensus or substantial evidence of downstream influence. Those ratings are compiled secondhand in S1, while the claims that Waldron called it his early-period high point and that 'Fire Waltz' became a standard lack clear supporting source tokens. Unresolved track-level personnel assignments further limit the dossier's precision, though they do not undermine the documented session personnel or the music's quality.",
+    "disagreement": "Both references choose contested and reject a scope_call, but they split on urgency: Reference 1 recommends strong because the distinctive session and early Waldron statement warrant substantial weight; Reference 2 recommends consider because canonical consensus and broader lineage remain insufficiently demonstrated. Reference 1 also permits a limited musical-redundancy objection, whereas Reference 2 rejects existing artist appearances as grounds against the album; this ballot does not penalize repeat appearances.",
+    "recommendation": "The council proposes John give The Quest a focused listening review at consider priority, weighing its distinctive compositional and ensemble achievement against the limited evidence of broader canonical weight.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

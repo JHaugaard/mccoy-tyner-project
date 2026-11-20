@@ -1,0 +1,343 @@
+{
+  "id": "sonny-rollins-our-man-in-jazz-1962",
+  "artist": "Sonny Rollins",
+  "album": "Our Man in Jazz",
+  "year": 1962,
+  "label": "RCA Victor",
+  "style_primary": "post-bop",
+  "rationale": "The hinge in Rollins' arc, and the reason it belongs is session gravity rather than consensus: four nights at the Village Gate in July 1962, with Don Cherry — Ornette Coleman's cornetist — and Billy Higgins, Coleman's drummer, alongside Bob Cranshaw. This is the two most advanced small-group languages of 1962 meeting in one room, and 'Oleo' runs 25:26 (S1). The canon already follows Rollins from Saxophone Colossus (1956) to The Bridge (1962) to Sonny Meets Hawk! (1963); this is the record between them where he stops playing changes at hard-bop tempo and starts building long free-form arcs — Wikipedia describes the performances as 'very long free-form fancies, swaggering and impetuous' (S1). The against-case is real and should not be softened: the critical tradition never gave it consensus status — Penguin Guide 3/5, original DownBeat review 3/5 (S1), AllMusic files it under plain Hard Bop (S2) — and it is a transitional document rather than a defining statement. Its claim is lineage and the personnel network: a bridge record from the hard-bop canon into the free-jazz gate, argued honestly as such rather than as a masterpiece. Bebop-era improvisers hearing where their language went, three years before Ascension.",
+  "priority": "consider",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Our Man in Jazz — Wikipedia album article (released December 1962 on RCA Victor; recorded live at the Village Gate, New York City, July 27–30, 1962, tracks 1–3; bonus tracks 4–6 recorded February 20, 1963 with Henry Grimes replacing Bob Cranshaw; producers George Avakian and Bob Prince; full personnel; track listing with durations and composers; reception: DownBeat 3/5, Penguin Guide to Jazz 3/5, New Record Mirror 4/5; quoted description of the performances as 'very long free-form fancies, swaggering and impetuous')",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Our_Man_in_Jazz"
+    },
+    "S2": {
+      "title": "Our Man in Jazz — AllMusic album page and credits tab (release date 1963; recording date 'July 29, 1962 - February 20, 1963'; recording location Village Gate, Greenwich Village, New York, NY; styles Hard Bop / Jazz Instrument / Saxophone Jazz; credits: Sonny Rollins tenor sax and composer, Don Cherry cornet, Bob Cranshaw bass, Henry Grimes bass, Billy Higgins drums, Paul Goodman engineer, George Avakian producer and liner notes, Bob Prince producer; six tracks)",
+      "type": "reference/credits",
+      "url": "https://www.allmusic.com/album/our-man-in-jazz-mw0000454882"
+    },
+    "S3": {
+      "title": "Discogs master 235785 — Our Man In Jazz (RCA Victor LPM-2612 / LSP-2612, 1963; 35 versions listed); credits: Bob Cranshaw bass, Don Cherry cornet, Billy Higgins drums, Paul Goodman engineer [recording], George Avakian liner notes, David B. Hecht cover photo; master session data 'July 27–30, 1962, New York City' with the quartet; original LP three tracks",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/235785"
+    },
+    "S4": {
+      "title": "MusicBrainz release f0f58fc6-3322-455a-a0e9-c80aa3df3081 — Our Man in Jazz, annotation giving per-track personnel (Bob Cranshaw on tracks 1–3, Henry Grimes on tracks 4–6) and stating tracks 1–3 recorded at The Village Gate, Greenwich Village, N.Y.C., July 27–30, 1962, tracks 4–6 recorded in R.C.A. Studios, N.Y.C., February 20, 1963; release-group MBID 328c97ec-b028-3ce5-a908-9201374f1da2",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release/f0f58fc6-3322-455a-a0e9-c80aa3df3081"
+    },
+    "S5": {
+      "title": "iTunes Search API — 'Our Man In Jazz (Live)', Sonny Rollins, collectionId 255651833, 6 tracks, releaseDate 1963-01-01, ℗ 2001 BMG France",
+      "type": "identifier/api",
+      "url": "https://itunes.apple.com/search?term=Sonny+Rollins+Our+Man+in+Jazz&entity=album&limit=5"
+    },
+    "S6": {
+      "title": "Cover Art Archive — front cover for MusicBrainz release b85866df-3922-4833-a5ac-91fb28e4f589 (image 31634270605, types [Front]); release group 328c97ec-b028-3ce5-a908-9201374f1da2",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release-group/328c97ec-b028-3ce5-a908-9201374f1da2"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1962-07-27/1962-07-30",
+      "1963-02-20"
+    ],
+    "multi_session": true,
+    "studio": "The Village Gate, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1962-07-27",
+        "site_raw": "The Village Gate, New York City (live, July 27–30, 1962)",
+        "site_slug": "village-gate",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1963-02-20",
+        "site_raw": "R.C.A. Studios, N.Y.C. (studio session, bonus tracks 4–6)",
+        "site_slug": "rca-victor-studios-new-york",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S4"
+      }
+    ],
+    "producer": "George Avakian",
+    "engineer": "Paul Goodman",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Sonny Rollins",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Don Cherry",
+        "instrument": "cornet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Coleman's cornetist; also on the February 1963 studio date. Sleeve and label bill him as part of 'Sonny Rollins & Co.'"
+      },
+      {
+        "name": "Bob Cranshaw",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Oleo",
+          "Dearly Beloved",
+          "Doxy"
+        ],
+        "session_dates": [
+          "1962-07-27/1962-07-30"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Original LP only; replaced by Henry Grimes on the 1963 bonus session."
+      },
+      {
+        "name": "Henry Grimes",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You Are My Lucky Star",
+          "I Could Write a Book",
+          "There Will Never Be Another You"
+        ],
+        "session_dates": [
+          "1963-02-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "February 20, 1963 studio date only; those three titles first appeared on 3 in Jazz."
+      },
+      {
+        "name": "Billy Higgins",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Oleo",
+        "track_number": 1,
+        "side": null,
+        "duration": "25:26",
+        "session_date": "1962-07-27",
+        "composers": [
+          "Sonny Rollins"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Bob Cranshaw",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Dearly Beloved",
+        "track_number": 2,
+        "side": null,
+        "duration": "8:17",
+        "session_date": "1962-07-27",
+        "composers": [
+          "Jerome Kern",
+          "Johnny Mercer"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Bob Cranshaw",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "Doxy",
+        "track_number": 3,
+        "side": null,
+        "duration": "15:17",
+        "session_date": "1962-07-27",
+        "composers": [
+          "Sonny Rollins"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Bob Cranshaw",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "You Are My Lucky Star",
+        "track_number": 4,
+        "side": null,
+        "duration": "3:46",
+        "session_date": "1963-02-20",
+        "composers": [
+          "Nacio Herb Brown",
+          "Arthur Freed"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Henry Grimes",
+          "Billy Higgins"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "I Could Write a Book",
+        "track_number": 5,
+        "side": null,
+        "duration": "3:16",
+        "session_date": "1963-02-20",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Henry Grimes",
+          "Billy Higgins"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      },
+      {
+        "title": "There Will Never Be Another You",
+        "track_number": 6,
+        "side": null,
+        "duration": "5:43",
+        "session_date": "1963-02-20",
+        "composers": [
+          "Harry Warren",
+          "Mack Gordon"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Don Cherry",
+          "Henry Grimes",
+          "Billy Higgins"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "328c97ec-b028-3ce5-a908-9201374f1da2",
+    "apple_album_id": "255651833",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/b85866df-3922-4833-a5ac-91fb28e4f589/31634270605.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image attached to MusicBrainz release b85866df (pressing not identified in the CAA response); matched to this album by title, artist and release group, so original-sleeve identity is unconfirmed."
+      }
+    ],
+    "notes": "YEAR: stored as 1962 on the recording year (main sessions July 1962), which is also the year Wikipedia gives for release ('Released December 1962', S1). AllMusic (S2), Discogs (S3) and iTunes (S5) all give 1963 for the LP — the discrepancy is preserved here rather than resolved, because both the December 1962 Billboard release notice and the 1963 catalogue date are documented. SESSIONS: one live run (July 27–30, 1962) and one studio date (February 20, 1963). Which of the four Village Gate nights each of the three live titles came from is not documented; the session_date records the first documented date of the run, not a claimed single night. DATE CONFLICT: AllMusic gives the live recording date as 'July 29, 1962' while Wikipedia, Discogs and MusicBrainz give the July 27–30 run — recorded here as the run. PRODUCTION: Wikipedia and AllMusic both credit George Avakian and Bob Prince as producers; the block's single producer field names Avakian (who also wrote the original liner notes, per S2 and S3), with Prince's co-credit recorded here. Avakian already exists as a clean person row; writing the pair as one string would have minted another merged name row of the kind already polluting the table. ENGINEER: Paul Goodman, credited 'Engineer' by AllMusic (S2) and 'Engineer [Recording]' by Discogs (S3). NOTE FOR ENGINEERING LANE: the person table already carries an orphan merged row 'Mickey Crofford, Paul Goodman' (slug mickey-crofford-paul-goodman, zero performance credits); this dossier stages Paul Goodman as his own person row rather than adopting that string. SIDES: the original three-track LP side split is not documented in the sources consulted, so side is null. BONUS TRACKS: tracks 4–6 are flagged as reissue additions (they first appeared on 3 in Jazz) and are included because they document the February 1963 session."
+  },
+  "ballot": {
+    "album": "Sonny Rollins — Our Man in Jazz (1962)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1962 recordings and disputed 1962/1963 release date are safely in-window. The references disagree whether this post-bop/hard-bop album's engagement with Ornette Coleman's language constitutes an opened free-jazz-gate arrival; if so, John's teaching-bridge test and free-jazz taste calibration apply."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest claim is session gravity: Rollins, Don Cherry, Billy Higgins and Bob Cranshaw bring hard-bop and Coleman's small-group language into direct conversation at the July 1962 Village Gate sessions (S1–S4). The extended readings of familiar material—especially the 25:26 'Oleo'—offer a concrete way to hear established jazz forms stretched toward freer interaction, making this a potentially valuable teaching bridge rather than merely an avant-garde personnel curiosity (S1). Its distinctive contribution is that audible encounter, not a claim to consensus-masterpiece status.",
+    "case_against": "The dossier reports middling Penguin Guide and original DownBeat ratings through S1, and supplies no substantial retrospective criticism or musician testimony establishing the album as a defining statement or demonstrating downstream influence. Session confluence is well documented; load-bearing lineage remains an inference, and duration alone does not establish musical achievement. The sprawling, piano-less performances may make a less persuasive first encounter than their historical premise promises; the three later studio bonus tracks should be judged separately rather than used either to strengthen or discredit the original live LP (S2, S4).",
+    "disagreement": "Both references choose contested/consider, but they genuinely split on scope: Reference 1 treats the free-jazz connection as lineage within an otherwise in-scope post-bop record, while Reference 2 considers it an opened-gate boundary requiring explicit taste calibration. Reference 1 also gives greater weight to overlap with adjacent Rollins statements; Reference 2 locates the substantive weakness in insufficient evidence of defining status and influence, not repeat-artist representation.",
+    "recommendation": "The council proposes that John audition the original three-track live program as a possible teaching bridge, weighing its exceptional session gravity against its uncertain canonical stature.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
