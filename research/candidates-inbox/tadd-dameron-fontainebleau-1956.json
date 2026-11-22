@@ -1,0 +1,372 @@
+{
+  "id": "tadd-dameron-fontainebleau-1956",
+  "artist": "Tadd Dameron",
+  "album": "Fontainebleau",
+  "year": 1956,
+  "label": "Prestige",
+  "apple_album_id": 1775245962,
+  "musicbrainz_release_group_mbid": "bacd60ee-98bd-3404-beff-99f490938426",
+  "cover_art_url": "https://coverartarchive.org/release/a2385b86-61cc-48b7-9374-6c8e2c43b415/28121898560.jpg",
+  "style_primary": "bebop",
+  "style_tags": [
+    "bebop"
+  ],
+  "rationale": "Tadd Dameron is the bebop era's defining arranger, and this is the one album where his writing is the whole argument: five originals played by an octet of Dorham, Coker, Shihab, Alexander, Payne, Simmons and Shadow Wilson (S1, S3, S4). The songbook is load-bearing \u2014 'Fontainebleau' and 'The Scene Is Clean' are among his best-known pieces (S1), and 'Flossie Lou' is a contrafact of 'Jeepers Creepers' (S2). The canon holds no Dameron album at all, a gap in the arranging lineage that runs through Gil Evans and Oliver Nelson, both already included (inf: my read of the canon's coverage). Consensus signals: AllMusic 4.5 stars with Scott Yanow's 'Recommended' (S1, S2), Penguin Guide 3.5 stars (S2), Rolling Stone Jazz Record Guide 4 stars (S2), MusicHound 4.5 stars (S2), Virgin Encyclopedia of Jazz 4 stars (S2); Marc Myers of JazzWax calls it 'one of the prettiest octet albums of the 1950s' (S2, citing JazzWax). Session gravity: Shadow Wilson and John Simmons were Basie's rhythm engine, Dorham and Payne core Blue Note voices of the period. It still plays: a half-hour record with no filler, and the 11-minute blues 'Bula-Beige' is the blowing payoff Yanow points to (S1).",
+  "priority": "consider",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic album page and full credits for Fontainebleau (Scott Yanow review; Bob Weinstock producer, Rudy Van Gelder engineer, Ira Gitler liner notes; octet personnel; track list and durations; recording date March 9, 1956)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/fontainebleau-mw0000649465"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'Fontainebleau (album)' (recording date and Van Gelder Studio Hackensack; track listing with durations; personnel; ratings table: AllMusic 4.5, Disc 4.5, MusicHound 4.5, Penguin 3.5, Rolling Stone Jazz Record Guide 4, Virgin Encyclopedia 4; JazzWax quote)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Fontainebleau_(album)"
+    },
+    "S3": {
+      "title": "Discogs release r2727780, Prestige PRLP 7037 first pressing (side positions A1-B2; credits: Recorded By Van Gelder, Supervised By Bob Weinstock, Liner Notes Ira Gitler; recorded at Van Gelder Studio, Hackensack, New Jersey, March 9, 1956)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/2727780-Tadd-Dameron-Fontainebleau"
+    },
+    "S4": {
+      "title": "JazzProfiles Tadd Dameron discography (Fontainebleau session: March 9, 1956, Van Gelder Studio, Hackensack NJ; full octet personnel with instruments; Prestige PRLP 7037)",
+      "type": "discography",
+      "url": "https://jazzprofiles.com/profile/tadd-dameron/"
+    },
+    "S5": {
+      "title": "iTunes Search API lookup for Tadd Dameron Fontainebleau (collectionId 1775245962, 5 tracks, Prestige, 1956)",
+      "type": "other",
+      "url": "https://itunes.apple.com/search?term=Tadd+Dameron+Fontainebleau&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "MusicBrainz release group bacd60ee-98bd-3404-beff-99f490938426 with Cover Art Archive front image",
+      "type": "web",
+      "url": "https://musicbrainz.org/release-group/bacd60ee-98bd-3404-beff-99f490938426"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1956-03-09"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Hackensack, New Jersey",
+    "recording_sites": [
+      {
+        "session_date": "1956-03-09",
+        "site_raw": "Van Gelder Studio, Hackensack, New Jersey",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Bob Weinstock",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Kenny Dorham",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Henry Coker",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Sahib Shihab",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Joe Alexander",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Joe Alexander (5)"
+        ],
+        "notes": "Discogs distinguishes this Joe Alexander as 'Joe Alexander (5)'."
+      },
+      {
+        "name": "Cecil Payne",
+        "instrument": "baritone saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Tadd Dameron",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also the album's composer and arranger (S1 lists Arranger, Composer, Piano)."
+      },
+      {
+        "name": "John Simmons",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Shadow Wilson",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Drummer Rossiere 'Shadow' Wilson."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Fontainebleau",
+        "track_number": 1,
+        "side": "A",
+        "duration": "4:48",
+        "session_date": "1956-03-09",
+        "composers": [
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "Kenny Dorham",
+          "Henry Coker",
+          "Sahib Shihab",
+          "Joe Alexander",
+          "Cecil Payne",
+          "Tadd Dameron",
+          "John Simmons",
+          "Shadow Wilson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Delirium",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:00",
+        "session_date": "1956-03-09",
+        "composers": [
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "Kenny Dorham",
+          "Henry Coker",
+          "Sahib Shihab",
+          "Joe Alexander",
+          "Cecil Payne",
+          "Tadd Dameron",
+          "John Simmons",
+          "Shadow Wilson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Scene Is Clean",
+        "track_number": 3,
+        "side": "A",
+        "duration": "5:00",
+        "session_date": "1956-03-09",
+        "composers": [
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "Kenny Dorham",
+          "Henry Coker",
+          "Sahib Shihab",
+          "Joe Alexander",
+          "Cecil Payne",
+          "Tadd Dameron",
+          "John Simmons",
+          "Shadow Wilson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Flossie Lou",
+        "track_number": 4,
+        "side": "B",
+        "duration": "4:50",
+        "session_date": "1956-03-09",
+        "composers": [
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "Kenny Dorham",
+          "Henry Coker",
+          "Sahib Shihab",
+          "Joe Alexander",
+          "Cecil Payne",
+          "Tadd Dameron",
+          "John Simmons",
+          "Shadow Wilson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Bula-Beige",
+        "track_number": 5,
+        "side": "B",
+        "duration": "11:20",
+        "session_date": "1956-03-09",
+        "composers": [
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "Kenny Dorham",
+          "Henry Coker",
+          "Sahib Shihab",
+          "Joe Alexander",
+          "Cecil Payne",
+          "Tadd Dameron",
+          "John Simmons",
+          "Shadow Wilson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "bacd60ee-98bd-3404-beff-99f490938426",
+    "apple_album_id": "1775245962",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/a2385b86-61cc-48b7-9374-6c8e2c43b415/28121898560.jpg",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "notes": "Cover Art Archive front image for release group bacd60ee-98bd-3404-beff-99f490938426."
+      }
+    ],
+    "notes": "Single session, March 9, 1956, at Van Gelder's Hackensack studio (S2, S3, S4). All five tracks carry the full octet; no source distinguishes per-track personnel beyond the octet credit, so all are scoped all-tracks. Bob Weinstock is credited as producer/supervisor (S1 'Producer', S3 'Supervised By'); Rudy Van Gelder as recording engineer (S1 'Engineer', S3 'Recorded By'). Ira Gitler wrote the liner notes (S1, S3)."
+  },
+  "ballot": {
+    "album": "Tadd Dameron \u2014 Fontainebleau (1956)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Five Dameron originals arranged for an octet make this an unusually concentrated introduction to his compositional voice: the writing, rather than a star soloist, is the central attraction (S1, S3, S4). Kenny Dorham, Sahib Shihab and Cecil Payne give that writing substantial session gravity, while the compact arranged pieces and extended closing blues, 'Bula-Beige,' offer an accessible demonstration of composition and improvisation working together (S1). Scott Yanow's recommendation and AllMusic's 4.5-star rating provide direct critical support; favorable ratings from several other guides, reported through S2, strengthen the case without establishing consensus-core status.",
+    "case_against": "Dameron's historical importance does not establish this particular album as his indispensable statement: his earlier recordings with Fats Navarro have a stronger claim to documenting his formative impact on bebop, while Mating Call offers another substantial leader-date alternative. The dossier supplies favorable reviews but no evidence of core-list recognition or musicians identifying Fontainebleau itself as a decisive influence, and most guide ratings beyond AllMusic are reported secondhand through Wikipedia (S2). The asserted absence of Dameron from the existing canon remains unverified, so a coverage-gap argument cannot substitute for album-specific evidence.",
+    "disagreement": "Both references judge the album contested and entirely within scope, but they differ on urgency: Reference 1 assigns strong priority because the octet foregrounds Dameron's arranging so effectively; Reference 2 assigns consider because the earlier Navarro sessions and Mating Call complicate its claim to be the defining Dameron selection.",
+    "recommendation": "The council proposes John give Fontainebleau strong listening consideration alongside Dameron's earlier Navarro recordings and Mating Call before deciding which statement best serves the canon.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

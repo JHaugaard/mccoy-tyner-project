@@ -1,0 +1,327 @@
+{
+  "id": "charles-mingus-changes-one-1974",
+  "artist": "Charles Mingus",
+  "album": "Changes One",
+  "year": 1974,
+  "label": "Atlantic",
+  "apple_album_id": 298727381,
+  "musicbrainz_release_group_mbid": "be7e5a00-493c-3c3b-a6ac-00cd1b6389f1",
+  "cover_art_url": "https://coverartarchive.org/release/69af009e-1e38-447e-a43b-203fa5f5095f/26383423810.jpg",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "post-bop",
+    "hard-bop",
+    "avant-garde-jazz"
+  ],
+  "rationale": "Late Mingus, and the record where his composing band finally sounds like the Mingus of the 1960s at full stretch: Jack Walrath, George Adams, Don Pullen and Dannie Richmond (S1, S2, S3). Two pieces have entered the repertoire as standards of his late book \u2014 'Sue's Changes' and 'Duke Ellington's Sound of Love' (with Sy Johnson's arrangement, S4) \u2014 and 'Remember Rockefeller at Attica' is his last great political piece (S2 song notes). Consensus: Penguin Guide 3.5 stars (S2), Rolling Stone Jazz Record Guide 5 stars (S2), AllMusic 4.5 stars (S1, S2); AllMusic files it under Post-Bop, Hard Bop and Avant-Garde Jazz (S1). Lineage: Pullen's inside-out piano and Adams's tenor are the bridge from Mingus's 1960s bands to the loft generation that follows, and Mingus is already the most heavily represented composer-bassist in the canon, so this is continuity rather than a new claim (inf: my read). Session gravity: four nights (Dec 27, 28, 30, 1974) of the working quintet that made Mingus Moves and Changes Two in the same period (S2, S3). It still plays: 44 minutes, four pieces, no filler; 'Devil Blues' is Adams singing Gatemouth Brown's lyric over his own melody (S2, S3). Boundary note: recorded 1974, inside the 1973-1985 continuity band, and it is acoustic, blues-and-song-form Mingus \u2014 no fusion vocabulary \u2014 though the 1974 date means it should be read as a continuity call rather than a core-tradition arrival (inf).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic album page for Changes One (recording dates December 27-30, 1974 at Atlantic Recording Studios, New York; four tracks; AllMusic styles Post-Bop/Hard Bop/Avant-Garde Jazz; Scott Yanow review)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/changes-one-mw0000620001"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'Changes One (Charles Mingus album)' (recorded December 27, 28 and 30, 1974 at Atlantic Recording Studios, NYC; quintet personnel; Ilhan Mimaroglu and Nesuhi Ertegun production, Gene Paul engineer; track list and song notes; ratings: AllMusic 4.5, Penguin 3.5, Rolling Stone Jazz Record Guide 5)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Changes_One_(Charles_Mingus_album)"
+    },
+    "S3": {
+      "title": "Discogs release r1994289, Atlantic SD 1677 (side positions A1-B2 with durations; credits: Producer Ilhan Mimaroglu, Executive-Producer Nesuhi Ertegun, Engineer (Recording) Gene Paul, Engineer (Re-mix) Bobby Warner and Ilhan Mimaroglu, Liner Notes Nat Hentoff; George Adams vocals on 'Devil Blues'; recorded at Atlantic Studios, New York, December 27, 28 and 30, 1974)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1994289-Charles-Mingus-Changes-One"
+    },
+    "S4": {
+      "title": "Qobuz album credits for Changes One (per-track credits: Gene Paul recording engineer, Bobby Warner and Ilhan Mimaroglu remix, Nesuhi Ertegun executive producer, Ilhan Mimaroglu producer, Sy Johnson arranger on 'Duke Ellington's Sound of Love', George Adams tenor saxophone and vocals on 'Devil Blues')",
+      "type": "other",
+      "url": "https://www.qobuz.com/us-en/album/changes-one-charles-mingus/0081227140366"
+    },
+    "S5": {
+      "title": "iTunes Search API lookup for Charles Mingus Changes One (collectionId 298727381, 4 tracks, Atlantic, released 1975-10-01)",
+      "type": "other",
+      "url": "https://itunes.apple.com/search?term=Charles+Mingus+Changes+One&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "MusicBrainz release group be7e5a00-493c-3c3b-a6ac-00cd1b6389f1 with Cover Art Archive front image for the Atlantic SD 1677 release",
+      "type": "web",
+      "url": "https://musicbrainz.org/release-group/be7e5a00-493c-3c3b-a6ac-00cd1b6389f1"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1974-12-27",
+      "1974-12-28",
+      "1974-12-30"
+    ],
+    "multi_session": true,
+    "studio": "Atlantic Recording Studios, New York, New York",
+    "recording_sites": [
+      {
+        "session_date": "1974-12-27",
+        "site_raw": "Atlantic Recording Studios, New York, New York",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1974-12-28",
+        "site_raw": "Atlantic Recording Studios, New York, New York",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1974-12-30",
+        "site_raw": "Atlantic Recording Studios, New York, New York",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Ilhan Mimaroglu",
+    "engineer": "Gene Paul",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Jack Walrath",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "George Adams",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on vocals: he sings the lyric on 'Devil Blues' (S3, S4); recorded as a separate voice credit below."
+      },
+      {
+        "name": "George Adams",
+        "instrument": "voice",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Devil Blues"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Vocals on 'Devil Blues' only; lyric by Clarence 'Gatemouth' Brown, melody by Adams (S2)."
+      },
+      {
+        "name": "Don Pullen",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Charles Mingus",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Charlie Mingus"
+        ],
+        "notes": "Credited on the sleeve as 'acoustic bass viol' (S2); composer on all four pieces (S3)."
+      },
+      {
+        "name": "Dannie Richmond",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Remember Rockefeller at Attica",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:56",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Charles Mingus",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sue's Changes",
+        "track_number": 2,
+        "side": "A",
+        "duration": "17:04",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Charles Mingus",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Devil Blues",
+        "track_number": 3,
+        "side": "B",
+        "duration": "9:24",
+        "session_date": null,
+        "composers": [
+          "George Adams",
+          "Clarence \"Gatemouth\" Brown",
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Charles Mingus",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Duke Ellington's Sound of Love",
+        "track_number": 4,
+        "side": "B",
+        "duration": "12:04",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Charles Mingus",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "be7e5a00-493c-3c3b-a6ac-00cd1b6389f1",
+    "apple_album_id": "298727381",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/69af009e-1e38-447e-a43b-203fa5f5095f/26383423810.jpg",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "notes": "Cover Art Archive front image for release group be7e5a00-493c-3c3b-a6ac-00cd1b6389f1 (Atlantic SD 1677)."
+      }
+    ],
+    "notes": "Three sessions, all at Atlantic Recording Studios, New York: December 27, 28 and 30, 1974 (S2, S3). Sources do not assign individual tracks to individual dates, so per-track session_date is null and track_assignments_complete is false for dates; the five-player quintet appears on all four titles. Production: Ilhan Mimaroglu producer (S1 infobox, S3, S4), Nesuhi Ertegun executive producer (S3, S4), Gene Paul recording engineer (S1, S3, S4), Bobby Warner and Ilhan Mimaroglu remix engineers (S3, S4). Sy Johnson arranged 'Duke Ellington's Sound of Love' (S4). Nat Hentoff wrote the liner notes (S3); Paula Scher designed the sleeve (S2, S3). Released October 1, 1975 (S2, S5), recorded 1974 \u2014 the dossier year is the recording year per rubric."
+  },
+  "ballot": {
+    "album": "Charles Mingus \u2014 Changes One (1974)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in December 1974 and released in 1975, it passes the year gate but requires the 1973\u20131985 continuity judgment. Both references hear a strong continuation of Mingus's acoustic, blues-rooted post-bop; they disagree over whether Pullen and Adams's avant-garde vocabulary also activates the opened free-jazz boundary."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The strongest argument is a defining late-period working-band statement: Mingus, Dannie Richmond, Don Pullen, George Adams, and Jack Walrath bring long-form composition, blues, political urgency, and Ellingtonian lyricism into one concentrated acoustic quintet record (S1\u2013S4). 'Sue's Changes' and 'Duke Ellington's Sound of Love' supply substantial compositional anchors, while the band's inside-out playing makes a persuasive musical bridge from Mingus's 1960s workshops toward later avant-post-bop, although that lineage claim remains interpretive. AllMusic's 4.5 stars and the Rolling Stone guide's reported 5 stars support substantial critical standing, with Penguin's reported 3.5 stars adding qualified corroboration rather than overwhelming consensus (S1, S2).",
+    "case_against": "The dossier establishes strong esteem more securely than indispensable canonical status: it supplies no demonstrated core-collection designation or cross-list consensus, and the Penguin and Rolling Stone ratings are mediated through Wikipedia rather than checked directly (S2). Its claims that both major compositions became standards and that the band directly influenced the loft generation exceed the supplied documentation. A listener may also find the nine-minute vocal 'Devil Blues' less compelling than the surrounding compositional architecture, making the album's discovery value less uniformly assured than the dossier's 'no filler' claim suggests.",
+    "disagreement": "Both references choose contested/strong, but Reference 1 treats the 1973\u20131985 continuity band as the only live scope boundary, whereas Reference 2 also flags a minor free-jazz boundary. They also differ over repertoire stature: Reference 1 challenges 'Sue's Changes' as an established standard, while Reference 2 accepts the dossier's two-standards claim. That claim should remain unverified rather than become a consensus premise.",
+    "recommendation": "The council proposes that John give Changes One strong listening consideration as a late-Mingus continuity candidate, while reserving judgment on its canonical necessity and the disputed free-jazz boundary.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
