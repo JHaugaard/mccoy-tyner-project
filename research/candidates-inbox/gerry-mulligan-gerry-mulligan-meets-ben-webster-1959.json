@@ -1,0 +1,352 @@
+{
+  "id": "gerry-mulligan-gerry-mulligan-meets-ben-webster-1959",
+  "artist": "Gerry Mulligan",
+  "album": "Gerry Mulligan Meets Ben Webster",
+  "year": 1959,
+  "label": "Verve",
+  "catalog_number": "MGV-8343 / MGVS-6104",
+  "style_primary": "cool-jazz",
+  "style_tags": [
+    "cool-jazz",
+    "mainstream-jazz",
+    "swing"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "AllMusic 5/5, DownBeat 5/5, Rolling Stone Jazz Record Guide 5/5, Encyclopedia of Popular Music 5/5, Penguin Guide 4.5/5; NPR Basic Jazz Record Library; Colin Larkin All Time Top 1000 Albums #448",
+  "rationale": "Two saxophonists of opposite temperament -- Mulligan's light contrapuntal baritone against Webster's breathy, Hawkins-lineage tenor -- in a quintet with Jimmy Rowles, Leroy Vinnegar and Mel Lewis, taped over two Los Angeles dates in late 1959 (S1, S2, S3). The consensus evidence is unusually complete for a 'meets' date: AllMusic 5/5, DownBeat 5/5, Rolling Stone Jazz Record Guide 5/5, Encyclopedia of Popular Music 5/5, Penguin Guide 4.5/5, a place in NPR's Basic Jazz Record Library, and #448 in Colin Larkin's All Time Top 1000 Albums, where he calls it 'a fine example of how two seemingly disparate musicians can perform together superbly' (S1). It also fills a real hole in this canon: Mulligan appears three times (Gerry Mulligan Quartet 1952, Mulligan Meets Monk 1957, What Is There to Say? 1959) plus one pending candidate, and Webster only twice (Soulville 1957, Coleman Hawkins Encounters Ben Webster 1957) -- the era's most-recorded mainstream saxophonists are thin precisely where cool jazz and swing intersect. 'Chelsea Bridge' is the way in: a Strayhorn elegy stretched past seven minutes with Webster in his most restrained ballad manner, and the two horns trading countermelodies rather than choruses. The case against is honest and worth stating: this is a standards date, not a compositional statement, so the 'defining record' signal belongs to neither artist, and it sits at the cool/mainstream seam rather than in hard bop's center. The argument rests on consensus, session gravity and the discovery test -- all three strong, none of them a stretch.",
+  "sources": {
+    "S1": {
+      "title": "Gerry Mulligan Meets Ben Webster -- Wikipedia album article (released 1960 on Verve; recorded November 3 and December 2, 1959; producer Norman Granz; full personnel; track listing with durations and composers; reception: AllMusic 5/5, DownBeat 5/5, Rolling Stone Jazz Record Guide 5/5, Encyclopedia of Popular Music 5/5, Penguin Guide to Jazz 4.5/5; included in NPR's 'Basic Jazz Record Library' as a 'classic album from two giants'; voted #448 in Colin Larkin's All Time Top 1000 Albums, 2000)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Gerry_Mulligan_Meets_Ben_Webster"
+    },
+    "S2": {
+      "title": "JazzDisco Verve Records catalog, 8300 series and Stereo 6100 series -- MGV-8343 / MGVS-6104 Gerry Mulligan Meets Ben Webster 1960: personnel (Ben Webster tenor sax; Gerry Mulligan baritone sax; Jimmy Rowles piano; Leroy Vinnegar bass; Mel Lewis drums) and per-date masters: Los Angeles, CA, November 3, 1959 (22973 Chelsea Bridge, 22974 Go Home) and December 2, 1959 (23006-2 Tell Me When, 23009-2 Sunday)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/verve-records/catalog-8300-series/"
+    },
+    "S3": {
+      "title": "uDiscover Music feature 'Gerry Mulligan Meets Ben Webster: A Classic Album From Two Jazz Giants' -- states the November 3, 1959 session took place at Radio Recorders in Los Angeles; identifies which three titles came from each date (Nov 3: opener 'Chelsea Bridge', 'Who's Got Rhythm', 'Go Home'; Dec 2: 'The Cat Walk', 'Sunday', 'Tell Me When'); released February 1960; quotes Billboard's Spotlight Review",
+      "type": "press",
+      "url": "https://www.udiscovermusic.com/stories/rediscover-gerry-mulligan-meets-ben-webster/"
+    },
+    "S4": {
+      "title": "iTunes Search API lookup (term=Gerry Mulligan Meets Ben Webster, entity=album) -- Verve/UMG collection 'The Complete Gerry Mulligan Meets Ben Webster Sessions', collectionId 1445960170, 26 tracks, releaseDate 1959-11-03, artwork 00602577325601",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Gerry+Mulligan+Meets+Ben+Webster&entity=album&limit=5"
+    },
+    "S5": {
+      "title": "MusicBrainz release group f54b28b8-d4ad-33da-a292-fb0d711e0327 (as cited in the Wikipedia authority-control block) plus Cover Art Archive front image for release 226c804d-eb05-42fd-9722-c810fc3405b8",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/f54b28b8-d4ad-33da-a292-fb0d711e0327"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1959-11-03",
+      "1959-12-02"
+    ],
+    "multi_session": true,
+    "studio": "Radio Recorders, Hollywood, Los Angeles, CA",
+    "recording_sites": [
+      {
+        "session_date": "1959-11-03",
+        "site_raw": "Radio Recorders, Los Angeles, CA",
+        "site_slug": "radio-recorders",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-12-02",
+        "site_raw": "Radio Recorders, Los Angeles, CA",
+        "site_slug": "radio-recorders",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Norman Granz",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Gerry Mulligan",
+        "instrument": "baritone saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-11-03",
+          "1959-12-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader."
+      },
+      {
+        "name": "Ben Webster",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-11-03",
+          "1959-12-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader."
+      },
+      {
+        "name": "Jimmy Rowles",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-11-03",
+          "1959-12-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Jimmie Rowles"
+        ],
+        "notes": "Sources split on the spelling; Wikipedia and JazzDisco both print 'Jimmy'."
+      },
+      {
+        "name": "Leroy Vinnegar",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-11-03",
+          "1959-12-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Mel Lewis",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-11-03",
+          "1959-12-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Chelsea Bridge",
+        "track_number": 1,
+        "side": null,
+        "duration": "7:22",
+        "session_date": "1959-11-03",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Cat Walk",
+        "track_number": 2,
+        "side": null,
+        "duration": "5:47",
+        "session_date": "1959-12-02",
+        "composers": [
+          "Gerry Mulligan",
+          "Ben Webster"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sunday",
+        "track_number": 3,
+        "side": null,
+        "duration": "7:25",
+        "session_date": "1959-12-02",
+        "composers": [
+          "Chester Conn",
+          "Bennie Krueger",
+          "Ned Miller",
+          "Jule Styne"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Who's Got Rhythm",
+        "track_number": 4,
+        "side": null,
+        "duration": "7:42",
+        "session_date": "1959-11-03",
+        "composers": [
+          "Gerry Mulligan"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Tell Me When",
+        "track_number": 5,
+        "side": null,
+        "duration": "5:06",
+        "session_date": "1959-12-02",
+        "composers": [
+          "Gerry Mulligan"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Go Home",
+        "track_number": 6,
+        "side": null,
+        "duration": "10:04",
+        "session_date": "1959-11-03",
+        "composers": [
+          "Gerry Mulligan"
+        ],
+        "personnel": [
+          "Gerry Mulligan",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Leroy Vinnegar",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "f54b28b8-d4ad-33da-a292-fb0d711e0327",
+    "apple_album_id": "1445960170",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/226c804d-eb05-42fd-9722-c810fc3405b8/33737568599.jpg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for the release-group; matched by title, artist and era rather than by pressing."
+      }
+    ],
+    "notes": "Two sessions, both at Radio Recorders in Los Angeles: November 3, 1959 (Chelsea Bridge, Who's Got Rhythm, Go Home) and December 2, 1959 (The Cat Walk, Sunday, Tell Me When) -- S1, S2 and S3 agree on the split. Engineer is NULL: Wikipedia names only Norman Granz as producer, JazzDisco's Verve catalog lists no engineer for either date, and no liner-note transcription found names one; not inferred. Track 2 appears as 'The Catwalk' in JazzDisco's master list and 'The Cat Walk' on the album sleeve -- same title, spelling variant. Sides are null because the original 1960 LP pressing's side split was not verified against a source. Sequence follows the 1960 six-title LP; the 1997 Verve 'Complete' edition adds alternates and five further titles (In a Mellow Tone, What Is This Thing Called Love?, For Bessie, Fajista, Blues in B Flat) which are omitted here as reissue-only material. The Apple ID points to that 1997 Complete edition, the only digital edition found."
+  },
+  "ballot": {
+    "album": "Gerry Mulligan \u2014 Gerry Mulligan Meets Ben Webster (1959)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "consensus_core",
+    "priority": "strong",
+    "case_for": "The dossier reports exceptional cross-reference acclaim: top ratings from AllMusic, DownBeat, Rolling Stone and the Encyclopedia of Popular Music, near-top Penguin recognition, and NPR Basic Jazz Record Library selection, although these citations are mediated through S1. Mulligan's contrapuntal baritone and Webster's swing-rooted tenor make an unusually lucid bridge between cool jazz and the Hawkins\u2013Ellington tradition, supported by Jimmy Rowles, Leroy Vinnegar and Mel Lewis (S1\u2013S3). \"Chelsea Bridge\" supplies an immediately compelling discovery entry point, while four Mulligan or Mulligan\u2013Webster compositions among the six original tracks establish that this is more than a standards encounter (S1).",
+    "case_against": "The album consolidates established languages rather than documenting a defining breakthrough or a demonstrable change in jazz's subsequent direction. Its cross-generational summit format also overlaps with already represented encounters, making its distinctive structural contribution less obvious than its musical pleasure. The breadth of acclaim needs stronger direct documentation: all quoted ratings and canon-list appearances arrive through Wikipedia, while S3 is label-affiliated promotional editorial rather than independent criticism.",
+    "disagreement": null,
+    "recommendation": "The council proposes John give this strong-priority consideration as a consensus-core cool/swing bridge, with direct verification of a major review or NPR citation to strengthen the evidence.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
