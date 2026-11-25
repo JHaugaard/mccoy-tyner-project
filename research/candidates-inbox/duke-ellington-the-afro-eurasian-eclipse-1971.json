@@ -1,0 +1,538 @@
+{
+  "id": "duke-ellington-the-afro-eurasian-eclipse-1971",
+  "artist": "Duke Ellington",
+  "album": "The Afro-Eurasian Eclipse",
+  "year": 1971,
+  "label": "Fantasy",
+  "apple_album_id": 1442949556,
+  "musicbrainz_release_group_mbid": "2289ee31-5aba-30c9-b958-210c55cde4de",
+  "style_primary": "post-bop",
+  "style_tags": [],
+  "rationale": "The strongest consensus signal short of a consensus list: the Penguin Guide's crown (core collection) alongside four stars from Rolling Stone and AllMusic, and NPR's David Brent Johnson naming it, with New Orleans Suite, one of Ellington's 'late-period masterpieces'. It is a late suite that keeps the tradition's own thread — the eight-part structure, the orchestra-as-instrument, the 1920s 'jungle' colouring turned outward — rather than founding a new idiom, which makes it a continuity record, not a boundary case. The canon's Ellington currently stops at New Orleans Suite (1970) and the Far East Suite (1967); this is the last of the great world-music suites he recorded with the working orchestra and the record that shows what the suite form had become. Session gravity: the final working orchestra — Procope, Carney, Gonsalves, Ashby, Turney, Cootie Williams, Connors, Joe Benjamin, Rufus Jones — with Harold Ashby's 'Chinoiserie' solo as the signature. It still plays: 'Tang' and 'Chinoiserie' are as strange and as danceable as anything in the collection.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: The Afro-Eurasian Eclipse — suite in eight parts, Fantasy F-9498, 1975 release, recorded 1971 at National Recording Studio NYC, producer Mercer Ellington, personnel and track list, ratings table (Penguin Guide four stars + crown, AllMusic four stars, Rolling Stone four stars)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/The_Afro-Eurasian_Eclipse"
+    },
+    "S2": {
+      "title": "AllMusic: The Afro-Eurasian Eclipse (mw0000675528) — four-star Rovi Staff review ('Compelling, cosmopolitan, and organic'), full credits list, recording location National Recording Studio, New York, NY",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/the-afro-eurasian-eclipse-mw0000675528"
+    },
+    "S3": {
+      "title": "jazzdisco.org Pablo Records discography 1961-1972 — two Ellington orchestra sessions, National Studio NYC, 11 and 17 February 1971, with the track-to-session split and the orchestra personnel listing",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/pablo-records/discography-1961-1972/"
+    },
+    "S4": {
+      "title": "NPR, A Blog Supreme: 'Duke Ellington: Highlights Of His Twilight' (David Brent Johnson, 2013) — names The New Orleans Suite and The Afro-Eurasian Eclipse as Ellington's 'late-period masterpieces' and discusses 'Chinoiserie'",
+      "type": "web",
+      "url": "https://www.npr.org/sections/ablogsupreme/2013/05/23/186303823/duke-ellington-highlights-of-his-twilight"
+    },
+    "S5": {
+      "title": "Apple Music / iTunes Search API: Duke Ellington — The Afro-Eurasian Eclipse (collectionId 1442949556, 8 tracks, Fantasy)",
+      "type": "other",
+      "url": "https://music.apple.com/us/album/the-afro-eurasian-eclipse/1442949556"
+    },
+    "S6": {
+      "title": "MusicBrainz release group: The Afro-Eurasian Eclipse (Duke Ellington and His Orchestra)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/2289ee31-5aba-30c9-b958-210c55cde4de"
+    },
+    "S7": {
+      "title": "Cover Art Archive: front cover, release 057014ed-034f-33c1-be66-67402aef5864",
+      "type": "other",
+      "url": "https://coverartarchive.org/release/057014ed-034f-33c1-be66-67402aef5864/20655869084.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1971-02-11",
+      "1971-02-17"
+    ],
+    "multi_session": true,
+    "studio": "National Recording Studio, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1971-02-11",
+        "site_raw": "National Studio, NYC",
+        "site_slug": "national-recording-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1971-02-17",
+        "site_raw": "National Recording Studio, New York, NY",
+        "site_slug": "national-recording-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Mercer Ellington",
+    "engineer": "Roger Rhodes",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Duke Ellington",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "composer of all eight parts; spoken introduction on 'Chinoiserie'"
+      },
+      {
+        "name": "Russell Procope",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles clarinet (S1, S2)"
+      },
+      {
+        "name": "Norris Turney",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles clarinet and flute (S1, S2); S3 also lists tenor saxophone"
+      },
+      {
+        "name": "Paul Gonsalves",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Harold Ashby",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles clarinet (S3); featured solo on 'Chinoiserie' (S2, S4)"
+      },
+      {
+        "name": "Harry Carney",
+        "instrument": "baritone saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles clarinet and bass clarinet (S3)"
+      },
+      {
+        "name": "Mercer Ellington",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "also producer and 1975 remix supervisor (S1)"
+      },
+      {
+        "name": "Money Johnson",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Harold \"Money\" Johnson"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Eddie Preston",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Cootie Williams",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic lists him as guest artist"
+      },
+      {
+        "name": "Malcolm Taylor",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Booty Wood",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Chuck Connors",
+        "instrument": "bass trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic credits 'Trombone, Trombone (Bass)'; Wikipedia lists bass trombone"
+      },
+      {
+        "name": "Joe Benjamin",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Rufus Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-02-11",
+          "1971-02-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Rufus \"Speedy\" Jones"
+        ],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Chinoiserie",
+        "track_number": 1,
+        "side": null,
+        "duration": "8:12",
+        "session_date": "1971-02-11",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Didjeridoo",
+        "track_number": 2,
+        "side": null,
+        "duration": "3:37",
+        "session_date": "1971-02-11",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Afrique",
+        "track_number": 3,
+        "side": null,
+        "duration": "5:24",
+        "session_date": "1971-02-11",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Acht O'Clock Rock",
+        "track_number": 4,
+        "side": null,
+        "duration": "3:04",
+        "session_date": "1971-02-11",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Gong",
+        "track_number": 5,
+        "side": null,
+        "duration": "4:43",
+        "session_date": "1971-02-17",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Tang",
+        "track_number": 6,
+        "side": null,
+        "duration": "4:47",
+        "session_date": "1971-02-17",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "True",
+        "track_number": 7,
+        "side": null,
+        "duration": "3:36",
+        "session_date": "1971-02-11",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Hard Way",
+        "track_number": 8,
+        "side": null,
+        "duration": "4:10",
+        "session_date": "1971-02-17",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "2289ee31-5aba-30c9-b958-210c55cde4de",
+    "apple_album_id": "1442949556",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/057014ed-034f-33c1-be66-67402aef5864/20655869084.jpg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "front image from the Cover Art Archive release in MB release group 2289ee31; title+year match, pressing unverified"
+      }
+    ],
+    "notes": "Recording dates conflict and both are kept. Wikipedia and AllMusic give a single date, 17 February 1971, at National Recording Studio, New York; jazzdisco's sessionography splits the suite across two sessions in the same room — 11 February 1971 ('Chinoiserie', 'Didjeridoo', 'Afrique', 'Acht O'Clock Rock', 'True') and 17 February 1971 ('Gong', 'Tang', 'Hard Way'). Both dates are recorded here; the place is the same either way. The album was released in 1975 on Fantasy F-9498 (reissued as OJC-645 / OJCCD-645-2 in 1991); the canon year is the recording year, consistent with how the database dates other delayed releases (e.g. Tijuana Moods). Producer Mercer Ellington, recording engineer Roger Rhodes, 1975 remix at Fantasy Studios by Jim Stern under Mercer Ellington's supervision (S1, S2). One personnel caveat preserved rather than smoothed: S3's listing for the two February sessions reads 'same personnel' with its 3 February 1971 date, whose roster also included Wild Bill Davis (organ) and vocalists Nell Brookshire and Tony Watkins — neither AllMusic nor Wikipedia credits organ or voice on this album, so those names are not entered as personnel. LP side divisions are not documented, so sides are null; the suite was premiered at the Monterey Jazz Festival in 1970, the year before it was recorded."
+  },
+  "ballot": {
+    "album": "Duke Ellington — The Afro-Eurasian Eclipse (1971)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in 1971 and released in 1975; the recording-year convention places it before the late-window continuity band. The references differ on whether its Ellingtonian swing-orchestral idiom raises a substantive post-bebop scope concern or merely requires correcting the post-bop/hard-bop tags; neither finds it out of scope."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "NPR's David Brent Johnson calls it one of Ellington's late-period masterpieces (S4), while AllMusic awards four stars (S2) and the dossier reports a Penguin Guide crown and Rolling Stone four-star rating through S1. Its eight-part suite makes the orchestra itself the expressive instrument, connecting Ellington's foundational compositional language to modern large-ensemble jazz through a distinctive late-career statement rather than a retrospective exercise. Carney, Gonsalves, Procope, Williams, Ashby and their colleagues supply exceptional session gravity (S1–S3), while Ashby's featured work on 'Chinoiserie' gives the discovery case a concrete listening anchor (S2, S4).",
+    "case_against": "The dossier establishes critical esteem more securely than load-bearing influence: it documents no specific downstream adoption or repeated independent canon-list appearances, and the Penguin and Rolling Stone judgments remain secondhand through Wikipedia. Its posthumous release and Mercer-supervised remix complicate claims that this particular album was Ellington's definitive intended closing statement; the dossier also does not substantiate the stronger claim that it was his final orchestral suite. The substantive question is whether this suite offers a sufficiently distinct discovery beyond Far East Suite and New Orleans Suite, not whether Ellington has too many entries; its mislabeled style and unresolved session/personnel details also warrant correction.",
+    "disagreement": "Reference 1 judges the critical endorsements and orchestra's stature sufficient for consensus_core/strong, treating taxonomy as a tagging issue. Reference 2 judges it contested/consider, giving substantially greater weight to indirect sourcing, posthumous presentation and its peripheral relationship to the post-bebop center; both acknowledge its musical quality and temporal eligibility.",
+    "recommendation": "The council proposes that John give it strong-priority listening consideration as a contested candidate, while requesting direct verification of the Penguin distinction and correction of the taxonomy and unsupported final-suite claim.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

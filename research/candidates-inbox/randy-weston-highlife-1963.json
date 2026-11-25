@@ -1,0 +1,482 @@
+{
+  "id": "randy-weston-highlife-1963",
+  "artist": "Randy Weston",
+  "album": "Highlife",
+  "year": 1963,
+  "label": "Colpix",
+  "apple_album_id": 1440551651,
+  "musicbrainz_release_group_mbid": "814a4fb0-8afa-41d2-8204-932e913cde39",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "hard-bop"
+  ],
+  "rationale": "AllMusic gives the sessions five stars — the rating is for the 1990 combined 'Uhuru Africa/Highlife' two-fer, so it endorses the pair rather than Highlife alone — and Scott Yanow calls them 'among the recorded highpoints of Randy Weston's productive career'. Highlife is the record where Weston's African research becomes a working American big-band language rather than a concept. Weston is currently represented in the canon by a single album (Uhuru Afrika, 1960) — the direct predecessor — so this is the missing second step in an arc the canon already carries, arranged by Melba Liston as Uhuru Afrika was. Session gravity is real: Booker Ervin (who had accompanied Weston on the 1961 Lagos tour), Budd Johnson, Ray Copeland, Julius Watkins, Quentin Jackson, Aaron Bell, Charlie Persip and Frankie Dunlop in a stripped-down twelve-piece band. Lineage runs forward to the African-rhythm wing of the music; discovery value is high because the Colpix catalogue is the least-circulated stretch of Weston's best work.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Highlife (Randy Weston album) — full title, label, April 1963 date, Webster Hall, personnel, track list, ratings table (AllMusic 5 stars)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Highlife_(Randy_Weston_album)"
+    },
+    "S2": {
+      "title": "Randy Weston Discography: HIGHLIFE (randyweston.info) — original LP listing (Colpix CP 456, 1963, April 1963, Webster Hall New York), full personnel, producer Jack Lewis, Melba Liston arrangements, complete liner-note text",
+      "type": "liner-notes",
+      "url": "http://www.randyweston.info/randy-weston-discography-pages/1963highlife.html"
+    },
+    "S3": {
+      "title": "jazzdisco.org Randy Weston catalog — session entry for Colpix CP 456: Webster Hall, NYC, April 1963, full 13-piece personnel, seven titles",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/randy-weston/catalog/"
+    },
+    "S4": {
+      "title": "AllMusic: Uhuru Africa/Highlife (mw0000317308) — 1990 combined two-fer; Scott Yanow's five-star review, 'stripped-down 12-piece ensemble', 'among the recorded highpoints of Randy Weston's productive career'",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/uhuru-africa-highlife-mw0000317308"
+    },
+    "S5": {
+      "title": "Apple Music / iTunes Search API: Randy Weston — Music From The New African Nations Featuring The Highlife (collectionId 1440551651, 7 tracks, 1963)",
+      "type": "other",
+      "url": "https://music.apple.com/us/album/music-from-the-new-african-nations-featuring-the-highlife/1440551651"
+    },
+    "S6": {
+      "title": "MusicBrainz release group: Music From the New African Nations featuring The Highlife (1963)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/814a4fb0-8afa-41d2-8204-932e913cde39"
+    },
+    "S7": {
+      "title": "Cover Art Archive: front cover, release d4ebad90-06d9-42a3-8925-1494eeff4ca1",
+      "type": "other",
+      "url": "https://coverartarchive.org/release/d4ebad90-06d9-42a3-8925-1494eeff4ca1/16960728214.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1963-04"
+    ],
+    "multi_session": false,
+    "studio": "Webster Hall, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1963-04",
+        "site_raw": "Webster Hall, New York City",
+        "site_slug": "webster-hall",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Jack Lewis",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Randy Weston",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "leader, composer of five of seven themes"
+      },
+      {
+        "name": "Ray Copeland",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "also flugelhorn (S2, S3)"
+      },
+      {
+        "name": "Jimmy Cleveland",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S2's column listing omits Cleveland, but S2's own liner-note text names him ('Jimmy Cleveland and Quentin Jackson, trombones'); S3 lists him — counted obs on the strength of both S2 passages plus S3"
+      },
+      {
+        "name": "Quentin Jackson",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Julius Watkins",
+        "instrument": "French horn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Aaron Bell",
+        "instrument": "tuba",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Budd Johnson",
+        "instrument": "soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles tenor saxophone (S2, S3)"
+      },
+      {
+        "name": "Booker Ervin",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S2 liner notes: Ervin accompanied Weston on the 1961 African tour"
+      },
+      {
+        "name": "Peck Morrison",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "John A. \"Peck\" Morrison"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Charlie Persip",
+        "instrument": "drums",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S2 liner notes: 'Charlie Persip or Frankie Dunlop, conventional percussion'; which drummer plays which title is not documented, hence scope unknown"
+      },
+      {
+        "name": "Frankie Dunlop",
+        "instrument": "drums",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "shares the drum chair with Persip per S2 ('or'); assignment per title undocumented"
+      },
+      {
+        "name": "Frankie Dunlop",
+        "instrument": "percussion",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "special percussion (wrist bells, timbales, tympani, marimbas, bongos, congas, gourd, shakera, bottle)"
+      },
+      {
+        "name": "Archie Lee",
+        "instrument": "congas",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "also percussion (S2, S3)"
+      },
+      {
+        "name": "George Young",
+        "instrument": "percussion",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "special percussion; not the saxophonist of the same name"
+      },
+      {
+        "name": "Melba Liston",
+        "instrument": "arranger",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1963-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "orchestral arrangements; S2 liner notes credit her settings for the whole album"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Caban Bamboo Highlife",
+        "track_number": 1,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Randy Weston"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Niger Mambo",
+        "track_number": 2,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Bobby Benson"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Zulu",
+        "track_number": 3,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Randy Weston"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "In Memory Of",
+        "track_number": 4,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Randy Weston"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Congolese Children",
+        "track_number": 5,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Randy Weston"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Blues to Africa",
+        "track_number": 6,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Randy Weston"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Mystery of Love",
+        "track_number": 7,
+        "side": null,
+        "duration": null,
+        "session_date": "1963-04",
+        "composers": [
+          "Guy Warren"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "814a4fb0-8afa-41d2-8204-932e913cde39",
+    "apple_album_id": "1440551651",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/d4ebad90-06d9-42a3-8925-1494eeff4ca1/16960728214.jpg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "front image of the only release in MB release group 814a4fb0 (release title carries the original full title); title+year match, pressing detail unverified"
+      }
+    ],
+    "notes": "Full title on the original LP: 'Music from the New African Nations featuring the Highlife' (Colpix CP 456, 1963); the canon record uses the short title. Recorded April 1963 at Webster Hall, New York — all sources give month-level date only, so the session carries no day and the place report prints it as (undated). Producer Jack Lewis (S2); no engineer is credited in any source, so engineer is null rather than inferred. AllMusic has no standalone Highlife entry: its only page (S4) is the 1990 combined Uhuru Africa/Highlife two-fer, whose five-star rating and Yanow review cover both the 1960 and 1963 sessions and whose credit list in fact reflects the Uhuru Afrika session (no Booker Ervin, Copeland, Morrison, Bell, Dunlop or Lee listed). Highlife personnel therefore rest on S2 (the label-side discography with liner notes) and S3 (sessionography), which agree except that S2's column listing omits Jimmy Cleveland while its own prose names him. Drum chair is shared 'Persip or Dunlop' per S2; no per-title assignment is documented, so both carry scope unknown and track_assignments_complete is false. S2 lists 13 players plus Weston; AllMusic calls it a 'stripped-down 12-piece ensemble'."
+  },
+  "ballot": {
+    "album": "Randy Weston — Highlife (1963)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Highlife makes a distinctive Weston–Melba Liston statement by integrating Weston's compositions with Bobby Benson's \"Niger Mambo\" and Guy Warren's \"Mystery of Love,\" grounding its African connection in repertoire and orchestral practice rather than concept alone (S2, S3). Booker Ervin, who accompanied Weston to Africa in 1961, joins Budd Johnson, Ray Copeland, Julius Watkins and a substantial percussion contingent, giving that synthesis genuine session gravity (S2, S3). Its compact, dance-rooted program offers an inviting discovery route into African-rooted post-bop and a substantive next chapter after Uhuru Afrika; Yanow's description of the paired sessions as career highpoints supplies qualified critical support (S4).",
+    "case_against": "The dossier establishes little independent canonical consensus: its principal critical endorsement is Yanow's review of the combined Uhuru Africa/Highlife reissue, so neither the five-star rating nor the praise establishes Highlife's standalone standing (S4). Wikipedia repeats that rating, while the artist-hosted liner notes and sessionography establish the recording's contents rather than its historical reception; no independent canon-list evidence is supplied (S1–S3). The musical bridge is persuasive, but documented downstream influence remains thin, leaving a real question whether this is a load-bearing statement or an excellent follow-up whose discovery value exceeds its canonical necessity.",
+    "disagreement": "Both references judge the album contested and fully in scope, but they split on priority: Reference 1 favors strong because the Weston–Liston synthesis substantially strengthens an established arc; Reference 2 favors consider because standalone critical consensus and indispensability remain unverified.",
+    "recommendation": "The council proposes that John give Highlife strong-priority listening consideration as a Weston–Liston statement, while reserving judgment on its canonical place pending broader independent critical evidence.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
