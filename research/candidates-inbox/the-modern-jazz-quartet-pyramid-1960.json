@@ -1,0 +1,362 @@
+{
+  "id": "the-modern-jazz-quartet-pyramid-1960",
+  "artist": "The Modern Jazz Quartet",
+  "album": "Pyramid",
+  "year": 1960,
+  "label": "Atlantic",
+  "catalog_number": "Atlantic 1325 (mono) / SD 1325 (stereo)",
+  "style_primary": "cool-jazz",
+  "rationale": "The MJQ at their arranging peak, and the record that shows what the group was for: John Lewis's composed frameworks ('Vendome', the 10:46 'Pyramid (Blues for Junior)', a re-made 'Django') set against the quartet's own improvising, with Milt Jackson's vibraphone as the solo voice. Consensus is documented and broad in the Wikipedia reception table (S1): AllMusic 4.5/5, DownBeat 5/5 (Don DeMichael, 26 May 1960), The Rolling Stone Jazz Record Guide 5/5, The Penguin Guide to Jazz Recordings 3.5/4 - and AllMusic's own notice says the quartet 'never lost their creative edge' (S2, quoted in S1). Lineage is direct: the third-stream project the MJQ had been building with Gunther Schuller and John Lewis reaches its most listenable form here, and the group's Atlantic run (Fontessa 1956 and Django 1955 are already in this canon) is the bridge from cool jazz to the composed jazz of the 1960s. Session gravity is modest by design - four fixed members, no guests - but the two rooms tell the story: two tunes cut live at the Music Inn in Lenox in August 1959, where the quartet held its summer residency, and four at Capitol's New York studio in December 1959 and January 1960 (S3, S2). AllMusic tags it Cool, Third Stream and Bop (S2); cool-jazz carries it, with the chamber/jazz-composition side noted rather than claimed as a separate style. Released 1960 on Atlantic (S1, S2, S3).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia - Pyramid (Modern Jazz Quartet album) (recording dates and venues, track list with composers and durations, personnel, reception table incl. AllMusic 4.5/5, DownBeat 5/5, Rolling Stone Jazz Record Guide 5/5, Penguin Guide 3.5/4, and the quoted AllMusic review)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_(Modern_Jazz_Quartet_album)"
+    },
+    "S2": {
+      "title": "AllMusic - The Modern Jazz Quartet, Pyramid (album page: review text, full credits tab with Nesuhi Ertegun producer and Earle Brown / John Cue / Tom Dowd engineers, recording dates 'August 22, 1959 & January 15, 1960', recording locations Capitol Studios New York and The Music Inn Lenox MA, styles Cool / Third Stream / Bop)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/pyramid-mw0000649654"
+    },
+    "S3": {
+      "title": "jazzdisco.org - The Modern Jazz Quartet Catalog, Atlantic LP 1325 (per-session breakdown: Music Inn Lenox MA 1959-08-22 Django; Music Inn 1959-08-25 Romaine; Capitol Studios NYC 1959-12-21 It Don't Mean A Thing + Pyramid; Capitol Studios NYC 1960-01-15 Vendome + How High The Moon)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/the-modern-jazz-quartet/catalog/#atlantic-lp-1325"
+    },
+    "S4": {
+      "title": "Discogs - The Modern Jazz Quartet, Pyramid (master 154862: track list with durations, credits listing Percy Heath bass, Connie Kay drums, Earle Brown / Johnny Cue / Tom Dowd engineer [recording], Susanne Schapowalow photography)",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/154862-The-Modern-Jazz-Quartet-Pyramid"
+    },
+    "S5": {
+      "title": "iTunes Search API - The Modern Jazz Quartet, Pyramid (collectionId 299066244, 6 tracks, Atlantic, releaseDate 1960-01-01)",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Modern+Jazz+Quartet+Pyramid&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz release group 863bc81c-c182-36e3-9fd6-0b80f64f6efb with Cover Art Archive front image link",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/863bc81c-c182-36e3-9fd6-0b80f64f6efb"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1959-08-22",
+      "1959-08-25",
+      "1959-12-21",
+      "1960-01-15"
+    ],
+    "multi_session": true,
+    "studio": "Music Inn, Lenox, MA",
+    "recording_sites": [
+      {
+        "session_date": "1959-08-22",
+        "site_raw": "Music Inn, Lenox, MA",
+        "site_slug": null,
+        "site_new": {
+          "name": "Music Inn",
+          "city": "Lenox, MA",
+          "kind": "other",
+          "address": null,
+          "lat": 42.357,
+          "lon": -73.285,
+          "location_epistemic": "inf",
+          "location_source": "Music Inn, Lenox, MA - venue named for this session by jazzdisco.org (Atlantic LP 1325 session listing) and by AllMusic's recording-location field; the MJQ held summer residencies there and recorded several Atlantic albums on the premises. No street address is documented in any consulted source, so the pin is a city centroid: coords: city centroid (OSM Nominatim: Lenox, MA), 3-decimal precision - no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-08-25",
+        "site_raw": "Music Inn, Lenox, MA",
+        "site_slug": null,
+        "site_new": {
+          "name": "Music Inn",
+          "city": "Lenox, MA",
+          "kind": "other",
+          "address": null,
+          "lat": 42.357,
+          "lon": -73.285,
+          "location_epistemic": "inf",
+          "location_source": "Music Inn, Lenox, MA - venue named for this session by jazzdisco.org (Atlantic LP 1325 session listing) and by AllMusic's recording-location field. No street address documented; coords: city centroid (OSM Nominatim: Lenox, MA), 3-decimal precision"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-12-21",
+        "site_raw": "Capitol Studios, New York City",
+        "site_slug": "capitol-studios-151-west-46th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1960-01-15",
+        "site_raw": "Capitol Studios, New York City",
+        "site_slug": "capitol-studios-151-west-46th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Nesuhi Ertegun",
+    "engineer": "Tom Dowd, Earle Brown, Johnny Cue",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Milt Jackson",
+        "instrument": "vibraphone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Milt Jackson (vibraharp)"
+        ],
+        "notes": "Sources print the instrument as 'vibraphone' (S1, S2) and 'vibraharp' (S4, and jazzdisco elsewhere in its MJQ listings); taxonomy form is vibraphone. Composer of no track on this album."
+      },
+      {
+        "name": "John Lewis",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Musical director and composer of 'Vendome' and 'Django'; wrote the original liner notes (S2)."
+      },
+      {
+        "name": "Percy Heath",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Connie Kay",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Vendome",
+        "track_number": 1,
+        "side": null,
+        "duration": "2:30",
+        "session_date": "1960-01-15",
+        "composers": [
+          "John Lewis"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Pyramid (Blues for Junior)",
+        "track_number": 2,
+        "side": null,
+        "duration": "10:46",
+        "session_date": "1959-12-21",
+        "composers": [
+          "Ray Brown"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "It Don't Mean a Thing (If It Ain't Got That Swing)",
+        "track_number": 3,
+        "side": null,
+        "duration": "5:02",
+        "session_date": "1959-12-21",
+        "composers": [
+          "Duke Ellington",
+          "Irving Mills"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Django",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:36",
+        "session_date": "1959-08-22",
+        "composers": [
+          "John Lewis"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "How High the Moon",
+        "track_number": 5,
+        "side": null,
+        "duration": "6:15",
+        "session_date": "1960-01-15",
+        "composers": [
+          "Nancy Hamilton",
+          "Morgan Lewis"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Romaine",
+        "track_number": 6,
+        "side": null,
+        "duration": "7:28",
+        "session_date": "1959-08-25",
+        "composers": [
+          "Jim Hall"
+        ],
+        "personnel": [
+          "Milt Jackson",
+          "John Lewis",
+          "Percy Heath",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "863bc81c-c182-36e3-9fd6-0b80f64f6efb",
+    "apple_album_id": "299066244",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/863bc81c-c182-36e3-9fd6-0b80f64f6efb/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image available for release-group 863bc81c-c182-36e3-9fd6-0b80f64f6efb (served from release 56b8099b-fb5d-4674-9b8a-96f2e6a95c1c), matched by artist/title/year; the exact pressing is unverified, so is_original_cover is left null rather than asserted."
+      }
+    ],
+    "notes": "Four sessions in two rooms, per jazzdisco (S3): Music Inn, Lenox, MA on 1959-08-22 ('Django', the mono take) and 1959-08-25 ('Romaine'); Capitol Studios, New York City on 1959-12-21 ('It Don't Mean a Thing', 'Pyramid') and 1960-01-15 ('Vendome', 'How High the Moon'). AllMusic (S2) lists only 'August 22, 1959 & January 15, 1960' - an incomplete summary, not a conflict: its two venue fields (Capitol Studios, New York / The Music Inn, Lenox, MA) match S3, and Wikipedia (S1) lists all four dates. Capitol is the ambiguous family name, and the date plus city settle it: this is Capitol's New York studio at 151 West 46th Street, NOT the Melrose Avenue or Capitol Tower rooms in Hollywood - the four Capitol dates are within the canonical capitol-studios-151-west-46th-street row, which is why they are not newly minted. The Music Inn is a genuine miss from the canonical place set: the quartet's summer residency venue in Lenox, Massachusetts, documented for these sessions by S3 and by AllMusic's recording-location field (S2), with no street address published in any source - hence a complete site_new at city-centroid precision (inf), created once and shared by the two August dates. Production: Nesuhi Ertegun producer (S1, S2, S4); engineers Earle Brown, John Cue and Tom Dowd [recording] (S2, and S4 which spells him 'Johnny Cue'; AllMusic's artist page calls him 'John Cue' - same engineer, variant spelling recorded). CONFLICT preserved on 'Django': Wikipedia and AllMusic give 4:36, Discogs (S4) gives 5:23. jazzdisco identifies this as the 'Django (mono take)' cut at the Music Inn in August 1959, so the two timings very likely reflect a mono/stereo edit difference between pressings rather than two different performances - but that is inference, so the track is labelled epistemic_track unk and the dossier does not assert one timing as wrong. Personnel: the four-piece is identical in S1, S2, S3 and S4 with no guests (Ray Brown and Jim Hall appear only as composers, not players, on 'Pyramid' and 'Romaine' respectively - worth stating because both are likely misreadings for a session credit). Sides are null: no consulted source publishes the original Atlantic 1325 side split. Catalogue Atlantic 1325 mono / SD 1325 stereo (S1, S3, S4). iTunes (S5) collectionId 299066244, 6 tracks, releaseDate 1960-01-01. No alternates or bonus tracks on the original programme."
+  },
+  "ballot": {
+    "album": "The Modern Jazz Quartet — Pyramid (1960)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Pyramid has substantial cross-era critical support: the dossier reports DownBeat and Rolling Stone Jazz Record Guide ratings of 5/5, AllMusic 4.5/5, and Penguin 3.5/4 (S1; AllMusic also S2). Its strongest defining-statement claim is the mature quartet's integration of John Lewis's composed architecture in “Vendome” and “Django” with Milt Jackson's blues improvisation on Ray Brown's extended title composition (track credits: S1, S3, S4). Rather than merely illustrating chamber-jazz refinement, this balance offers an accessible demonstration of how formal composition, bebop fluency, and swing could coexist in a durable post-bebop ensemble.",
+    "case_against": "Excellent reviews do not by themselves establish load-bearing canonical status: most of the cited critical judgments are transmitted through Wikipedia's reception table, and the dossier supplies no Penguin Core designation, independent canon-list placements, or specific musician testimony establishing this album's influence. With “Vendome” and “Django” revisiting earlier signature repertoire, a substantive objection is that Pyramid perfects an established conception rather than documenting a uniquely consequential advance. That is an album-specific distinction, not an artist-concentration penalty, and the dossier's claims of an arranging peak and a bridge into 1960s composed jazz remain more interpretive than directly demonstrated.",
+    "disagreement": "Reference 1 assigns consensus_core, treating the four publications' high ratings as overwhelming independent critical agreement and the mature ensemble balance as sufficient defining-statement evidence. Reference 2 assigns contested, distinguishing strong review scores from demonstrated canon-list consensus and giving greater weight to the repertoire's consolidating rather than breakthrough character; both agree on strong priority and an unambiguous scope pass.",
+    "recommendation": "The council proposes that John give Pyramid strong consideration as a mature MJQ statement, while treating its claim to core canonical status as genuinely contested.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
