@@ -1,0 +1,398 @@
+{
+  "id": "miles-davis-a-tribute-to-jack-johnson-1971",
+  "artist": "Miles Davis",
+  "album": "A Tribute to Jack Johnson",
+  "year": 1971,
+  "label": "Columbia",
+  "apple_album_id": "394930066",
+  "musicbrainz_release_group_mbid": "0ecf90fb-59ad-3194-b96b-57ad00e8bf1e",
+  "style_primary": "jazz-rock",
+  "style_tags": [
+    "fusion",
+    "jazz-funk"
+  ],
+  "rationale": "This is a scope_call, and the boundary it sits on is the fusion gate. A Tribute to Jack Johnson (original Columbia title Jack Johnson, S 30455; retitled on later pressings) is the rock-most record Miles Davis ever released and, on the ratings record, one of the most acclaimed: Wikipedia's ratings table carries AllMusic 5/5, Rolling Stone 5/5, The Guardian 5/5, Blender 5/5, DownBeat 4.5/5 and a four-star Penguin Guide entry, and Christgau's Record Guide gives it an A+. JazzTimes, quoted on the same page, calls it the record that 'blew the fusion floodgates wide open'. The bridge test decides this one rather than the genre label: the canon already holds In a Silent Way and Bitches Brew, so Miles' electric turn is documented up to 1970 and stops there, leaving the most influential single step of that arc - the hard, backbeat-driven jazz-rock that launched a hundred bands - as a hole a browsing listener would notice. Lineage is unusually explicit: McLaughlin's playing here is the direct ancestor of the Mahavishnu Orchestra record the canon already carries (The Inner Mounting Flame, 1971), and Wikipedia records the album's reach outside jazz into Iggy Pop's Stooges. Case against, stated plainly: the organizing idea is a rock groove, not a jazz one - electric guitar, backbeat and funk vamp carry the music, which is exactly what the rubric's anti-drift note says still counts against a record - and Leonard Feather's contemporary review dismissed it as a 'letdown after the unflawed triumph' of Bitches Brew, a verdict some listeners still share. It is also a producer's construction: Teo Macero cut and spliced two long studio jams, the February 1970 participants went uncredited on the original LP, and the album is a film soundtrack rather than a statement Miles convened. The council should weigh whether that is a load-bearing link in the lineage or the first step of drift.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic: A Tribute to Jack Johnson (mw0000311307) \u2014 full Credits tab (Davis trumpet/composer; Grossman soprano sax; McLaughlin electric guitar; Hancock organ/keyboards; Henderson bass (electric); Cobham drums; Peters spoken word; Maupin bass clarinet; Sharrock guitar; Corea electric piano; Holland bass (electric); DeJohnette drums; Teo Macero producer/engineer/audio production; Stanley Tonkel engineer), Thom Jurek review ('purest electric jazz record'), styles (Fusion, Jazz-Funk, Jazz-Rock), release date February 24 1971, recording location 'Columbia Studio B, New York, NY', track list with durations",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/a-tribute-to-jack-johnson-mw0000311307"
+    },
+    "S2": {
+      "title": "Wikipedia: Jack Johnson (album) \u2014 recorded February 18 and April 7, 1970, 30th Street Studio, New York; released February 24, 1971 on Columbia; producer Teo Macero; two session line-ups listed separately (April 7 band: Davis, Grossman, McLaughlin, Hancock organ, Henderson, Cobham, Peters narration, Tonkel engineering; February 18 band uncredited on the LP, heard on 'Yesternow' 14:00-23:55: Davis, Maupin bass clarinet, McLaughlin, Sharrock, Corea electric piano, Holland, DeJohnette); ratings table (AllMusic 5/5, Blender 5/5, DownBeat 4.5/5, Guardian 5/5, Rolling Stone 5/5, Penguin Guide four stars, Christgau's Record Guide A+); JazzTimes 'blew the fusion floodgates wide open' quote; Leonard Feather's 'Miles Ahead and Miles Behind' dismissal; Iggy Pop influence; track listing with side/timing",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Jack_Johnson_(album)"
+    },
+    "S3": {
+      "title": "milesdavis.com: A Tribute To Jack Johnson official album page \u2014 musicians and arrangers list (Davis trumpet; Grossman soprano saxophone; McLaughlin electric guitar; Hancock organ; Henderson electric bass; Cobham drums; Macero conductor; Peters narration; Maupin bass clarinet; Sharrock guitar; Corea electric piano; Holland electric bass; DeJohnette drums) and producers/engineers (Macero; Stan Tonkel engineer)",
+      "type": "liner-notes",
+      "url": "https://www.milesdavis.com/albums/a-tribute-to-jack-johnson/"
+    },
+    "S4": {
+      "title": "Discogs master 8364 'Jack Johnson (Original Soundtrack Recording)' \u2014 year 1971, styles Jazz-Rock / Fusion, Columbia Masterworks S 30455 first US issue plus the many 1971 variants (A Tribute To Jack Johnson, KC 30455; CBS S 70089 UK/Europe)",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/8364-Miles-Davis-Jack-Johnson-Original-Soundtrack-Recording"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 0ecf90fb-59ad-3194-b96b-57ad00e8bf1e 'Jack Johnson' \u2014 first-release-date 1971, primary type Album with secondary type Soundtrack, tags jazz / fusion / jazz fusion",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/0ecf90fb-59ad-3194-b96b-57ad00e8bf1e"
+    },
+    "S6": {
+      "title": "iTunes Search API (term=Miles Davis Jack Johnson, entity=album) \u2014 collectionId 394930066 'A Tribute To Jack Johnson', 2 tracks, releaseDate 1971-02-24, primaryGenreName Jazz, copyright originally released 1971 Sony Music Entertainment",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Miles+Davis+Jack+Johnson&entity=album&limit=25"
+    },
+    "S7": {
+      "title": "Cover Art Archive: release-group 0ecf90fb-59ad-3194-b96b-57ad00e8bf1e front image (served from member release 127e021c-6d87-4c36-9e2b-17233913de4d)",
+      "type": "web",
+      "url": "https://coverartarchive.org/release-group/0ecf90fb-59ad-3194-b96b-57ad00e8bf1e/front"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1970-02-18",
+      "1970-04-07"
+    ],
+    "multi_session": true,
+    "studio": "CBS 30th Street Studio (Columbia Studio B), New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1970-02-18",
+        "site_raw": "Columbia Studios, New York (30th Street Studio), February 18, 1970",
+        "site_slug": "cbs-30th-street-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1970-04-07",
+        "site_raw": "Columbia Studio B, New York, NY",
+        "site_slug": "cbs-30th-street-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Teo Macero",
+    "engineer": "Stan Tonkel",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Miles Davis",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-02-18",
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "leader and composer of both pieces; 'Right Off' also carries a solo Davis recorded in November 1969 (S2)"
+      },
+      {
+        "name": "John McLaughlin",
+        "instrument": "electric guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-02-18",
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "the only player on both session line-ups besides Davis"
+      },
+      {
+        "name": "Steve Grossman",
+        "instrument": "soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "April 7 sextet; solos on 'Yesternow' noted by AllMusic's review"
+      },
+      {
+        "name": "Herbie Hancock",
+        "instrument": "organ",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "uncredited, unannounced visitor on a Hammond organ per the liner quotation in S2; AllMusic credits 'Keyboards, Organ'. Whether he is present through both pieces is not documented"
+      },
+      {
+        "name": "Michael Henderson",
+        "instrument": "electric bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic lists him under both 'Bass (Electric)' and a stray 'Guitar' credit"
+      },
+      {
+        "name": "Billy Cobham",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Brock Peters",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-04-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "spoken narration, closing 'Yesternow'; taxonomised as vocals because the contract has no narration term"
+      },
+      {
+        "name": "Bennie Maupin",
+        "instrument": "bass clarinet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-02-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "February 18 band, uncredited on the original LP, heard on 'Yesternow' 14:00-23:55 ('Willie Nelson')"
+      },
+      {
+        "name": "Sonny Sharrock",
+        "instrument": "electric guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-02-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "February 18 band; AllMusic credits 'Guitar'"
+      },
+      {
+        "name": "Chick Corea",
+        "instrument": "electric piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-02-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "February 18 band"
+      },
+      {
+        "name": "Dave Holland",
+        "instrument": "electric bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-02-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "February 18 band"
+      },
+      {
+        "name": "Jack DeJohnette",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Yesternow"
+        ],
+        "session_dates": [
+          "1970-02-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "February 18 band; AllMusic spells him 'Jack Dejohnette'"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Right Off",
+        "track_number": 1,
+        "side": "A",
+        "duration": "26:53",
+        "session_date": "1970-04-07",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Steve Grossman",
+          "John McLaughlin",
+          "Herbie Hancock",
+          "Michael Henderson",
+          "Billy Cobham"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Yesternow",
+        "track_number": 2,
+        "side": "B",
+        "duration": "25:34",
+        "session_date": "1970-04-07",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Steve Grossman",
+          "John McLaughlin",
+          "Herbie Hancock",
+          "Michael Henderson",
+          "Billy Cobham",
+          "Brock Peters",
+          "Bennie Maupin",
+          "Sonny Sharrock",
+          "Chick Corea",
+          "Dave Holland",
+          "Jack DeJohnette"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "0ecf90fb-59ad-3194-b96b-57ad00e8bf1e",
+    "apple_album_id": "394930066",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/127e021c-6d87-4c36-9e2b-17233913de4d/18349327187.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "front image of member release 127e021c-6d87-4c36-9e2b-17233913de4d in release group 0ecf90fb; S2 records that early copies carried Paul Davis's Johnson illustration and later pressings the Davis photograph, so which cover this is could not be confirmed"
+      }
+    ],
+    "notes": "Two documented sessions supply the released album: February 18, 1970 (the 'Willie Nelson' sextet heard on 'Yesternow' 14:00-23:55) and April 7, 1970 (the main sextet, including the whole of 'Right Off'). Both are at CBS 30th Street Studio - Wikipedia calls it 30th Street, AllMusic prints 'Columbia Studio B', and the canon's alias list rules 'Columbia Recording Studio B' equivalent to cbs-30th-street-studio. AllMusic's review says the album was 'assembled out of no less than four recording sessions between February 18, 1970 and June 4, 1970'; the other two dates fed outtakes released later (Big Fun, Directions, The Complete Jack Johnson Sessions), so only the two documented on-album sessions are recorded here. One Discogs user-submitted release note prints the main session as April 6, 1970; Wikipedia, Sony's own personnel listing and AllMusic all give April 7, so April 7 is used. 'Right Off' also contains a Davis solo recorded in November 1969 (S2). Producer and engineer are sourced from S2/S3 rather than inferred. Track-level coverage for Herbie Hancock across both pieces is undocumented, hence track_assignments_complete false. Title: original US issue 'Jack Johnson (Original Soundtrack Recording)' on Columbia Masterworks S 30455; later pressings and the CD era use 'A Tribute to Jack Johnson', which AllMusic and Apple Music both use and which this record adopts."
+  },
+  "ballot": {
+    "album": "Miles Davis \u2014 A Tribute to Jack Johnson (1971)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recording and release fall within 1945\u20131985; fusion is admissible, but the fusion gate's bridge test and anti-drift rule apply: does rock-backbeat-organized jazz extend the canon's post-bebop lineage or shift its center toward rock-first fusion?"
+    },
+    "tier": "scope_call",
+    "priority": "strong",
+    "case_for": "This is a defining distillation of Davis's electric music into lean, riff-driven jazz-rock: AllMusic awards five stars and calls it the 'purest electric jazz record' (S1), while S2 reports exceptional ratings across jazz guides and general music criticism, although those citations are mediated through Wikipedia. Its strongest bridge argument is audible and personnel-based: McLaughlin and Cobham connect Davis's electric experiments to Mahavishnu Orchestra's The Inner Mounting Flame, already in the canon alongside In a Silent Way and Bitches Brew (lineage inference supported by personnel in S1\u2013S3). The assembled musicians unite major strands of the era, including Hancock, Henderson, Corea, Holland, DeJohnette, Maupin and Sharrock (S1\u2013S3). 'Right Off' also offers an immediate discovery route through its propulsive groove and Davis's incisive trumpet, making the stylistic bridge something a listener can hear rather than merely read about.",
+    "case_against": "The rock/funk backbeat and electric-guitar riffs organize the music rather than merely color it, so the rubric's anti-drift objection applies directly: this could extend a fusion narrative without being necessary to explain the canon's post-bebop center. With Bitches Brew and The Inner Mounting Flame already providing the bookends, the question is whether this intervening statement is load-bearing rather than simply an excellent additional chapter. Its two side-long soundtrack constructions, assembled by Teo Macero from multiple sessions, may offer a less persuasive discovery experience for listeners seeking developing ensemble dialogue rather than sustained vamps; Leonard Feather's contemporary disappointment supplies documented dissent (S2). The acclaim establishes broad esteem more securely than canonical necessity: several endorsements are available here only through Wikipedia, and the reported Penguin Guide four-star rating alone does not establish Core Collection status.",
+    "disagreement": "Both references recommend scope_call at strong priority and identify the same fusion boundary. They differ on discovery value: the first regards the long rock/funk vamps as a substantial obstacle to explaining why jazz matters, while the second hears 'Right Off' as an unusually immediate entry point.",
+    "recommendation": "The council proposes that John give this strong-priority record a focused listening review and rule whether its Davis-to-Mahavishnu bridge outweighs the rock-first anti-drift concern.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

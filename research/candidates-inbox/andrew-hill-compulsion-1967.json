@@ -1,0 +1,363 @@
+{
+  "id": "andrew-hill-compulsion-1967",
+  "artist": "Andrew Hill",
+  "album": "Compulsion!!!!!",
+  "year": 1967,
+  "label": "Blue Note",
+  "apple_album_id": "716695022",
+  "musicbrainz_release_group_mbid": "5db21284-a2d1-3b61-8da3-68032d9a43eb",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "avant-garde-jazz"
+  ],
+  "rationale": "Compulsion!!!!! is the last of Andrew Hill's classic Blue Note run and the one where his large-ensemble colour writing arrives: a quintet (Hubbard, Gilmore, McBee, Chambers) thickened by two percussionists, Nadi Qamar on African drums and thumb piano and Renaud Simmons on congas, with Richard Davis joining McBee for a two-bass 'Premonition'. The canon already carries Black Fire, Smoke Stack, Judgment! and Point of Departure; this is the missing terminal date of that arc, recorded October 8, 1965, six months after Point of Departure and with Gilmore on holiday from Sun Ra's Arkestra. Session gravity is high: Hubbard, Gilmore, McBee and Chambers were all inside the mid-60s Blue Note circle the canon documents, and the percussion-heavy palette is the bridge from Hill's post-bop to the freer territory Cecil Taylor and the AACM would occupy. Case against, stated honestly: AllMusic's own review is qualified \u2014 'Compulsion doesn't hold together as well as Black Fire or Point of Departure' \u2014 and its AllMusic style tags straddle Avant-Garde Jazz and Post-Bop, with Wikipedia filing it simply as free jazz. Discovery value is real but narrower than the four Hill records already in: it is a record for someone who has heard Point of Departure and wants to know how far Hill pushed the same language.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic: Compulsion (mw0000477833) \u2014 full Credits tab (Hill piano/composer; Hubbard trumpet+flugelhorn; Gilmore tenor sax; McBee bass; Richard Davis bass; Chambers drums; Qamar African drums/percussion/thumb piano; Alfred Lion producer; Rudy Van Gelder remastering), Stephen Thomas Erlewine review incl. the qualified 'doesn't hold together as well as Black Fire or Point of Departure', styles (Avant-Garde Jazz, Post-Bop), recording location 'Van Gelder Studios, Englewood Cliffs, NJ', track list with durations",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/compulsion-mw0000477833"
+    },
+    "S2": {
+      "title": "Wikipedia: Compulsion (album) \u2014 release 'end of February 1967', recorded October 8, 1965 at Van Gelder Studio, Englewood Cliffs, NJ, Blue Note BST 84217, producer Alfred Lion, genre free jazz, track list with durations, personnel (Hubbard and Gilmore 'except track 2'), ratings table",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Compulsion_(album)"
+    },
+    "S3": {
+      "title": "Discogs release 1726590 (Blue Note BLP 4217, US 1967, first mono pressing) \u2014 side/track map A1 Compulsion, A2 Legacy, B1 Premonition (Richard Davis bass), B2 Limbo; credit list incl. Cecil McBee bass (A1, A2, B2), Renaud Simmons congas, Joe Chambers drums, Nadi Qamar African drums/thumb piano, John Gilmore tenor sax/bass clarinet, Freddie Hubbard trumpet/flugelhorn, Andrew Hill piano/composed, Alfred Lion producer, 'Recorded By \u2013 Rudy Van Gelder'; 'Recorded on October 8, 1965'",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1726590-Andrew-Hill-Compulsion"
+    },
+    "S4": {
+      "title": "All About Jazz: Andrew Hill, Compulsion!!!!! review (Norman Weinstein) \u2014 'Year Released: 1967', track listing (Compulsion; Legacy; Premonition; Limbo), personnel incl. Richard Davis bass on track 3, Qamar and Simmons percussion",
+      "type": "web",
+      "url": "https://www.allaboutjazz.com/compulsion-andrew-hill-blue-note-records-review-by-norman-weinstein"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 5db21284-a2d1-3b61-8da3-68032d9a43eb 'Compulsion' \u2014 first-release-date 1967-03, primary type Album, tags jazz / avant-garde jazz / free jazz",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/5db21284-a2d1-3b61-8da3-68032d9a43eb"
+    },
+    "S6": {
+      "title": "iTunes Search API (term=Andrew Hill Compulsion, entity=album) \u2014 collectionId 716695022, 'Compulsion (The Rudy Van Gelder Edition Remastered)', 4 tracks, releaseDate 1965-10-08, primaryGenreName Avant-Garde Jazz, copyright 2007 The Blue Note Label Group",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Andrew+Hill+Compulsion&entity=album&limit=25"
+    },
+    "S7": {
+      "title": "Cover Art Archive: release-group 5db21284-a2d1-3b61-8da3-68032d9a43eb front image (served from member release 75632470-2532-4821-b398-38a586aeb341)",
+      "type": "web",
+      "url": "https://coverartarchive.org/release-group/5db21284-a2d1-3b61-8da3-68032d9a43eb/front"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1965-10-08"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1965-10-08",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, New Jersey",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Andrew Hill",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "leader; composer of all four titles"
+      },
+      {
+        "name": "Freddie Hubbard",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Compulsion",
+          "Premonition",
+          "Limbo"
+        ],
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "also flugelhorn. Wikipedia says Hubbard is absent from track 2 ('Legacy'); Discogs and AllMusic list him for the whole session with no restriction \u2014 per-track coverage unresolved, so scope kept to the three titles Wikipedia credits him on and labelled unk"
+      },
+      {
+        "name": "John Gilmore",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Compulsion",
+          "Premonition",
+          "Limbo"
+        ],
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "also bass clarinet. Same Wikipedia 'except track 2' restriction against Discogs' unrestricted session credit \u2014 labelled unk for track coverage"
+      },
+      {
+        "name": "Cecil McBee",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Compulsion",
+          "Legacy",
+          "Limbo"
+        ],
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits McBee on A1, A2 and B2; Richard Davis takes B1"
+      },
+      {
+        "name": "Richard Davis",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Premonition"
+        ],
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "second bass on 'Premonition' only (A-side/B-side mapping per Discogs; 'track 3' per All About Jazz)"
+      },
+      {
+        "name": "Joe Chambers",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Nadi Qamar",
+        "instrument": "percussion",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "African drums and thumb piano (kalimba) per Discogs and AllMusic; per-title percussion breakdown not documented"
+      },
+      {
+        "name": "Renaud Simmons",
+        "instrument": "congas",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1965-10-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "congas; AllMusic and Discogs also credit him with percussion"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Compulsion",
+        "track_number": 1,
+        "side": "A",
+        "duration": "14:15",
+        "session_date": "1965-10-08",
+        "composers": [
+          "Andrew Hill"
+        ],
+        "personnel": [
+          "Andrew Hill",
+          "Freddie Hubbard",
+          "John Gilmore",
+          "Cecil McBee",
+          "Joe Chambers",
+          "Nadi Qamar",
+          "Renaud Simmons"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Legacy",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:50",
+        "session_date": "1965-10-08",
+        "composers": [
+          "Andrew Hill"
+        ],
+        "personnel": [
+          "Andrew Hill",
+          "Cecil McBee",
+          "Joe Chambers",
+          "Nadi Qamar",
+          "Renaud Simmons"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S2"
+        ]
+      },
+      {
+        "title": "Premonition",
+        "track_number": 3,
+        "side": "B",
+        "duration": "10:32",
+        "session_date": "1965-10-08",
+        "composers": [
+          "Andrew Hill"
+        ],
+        "personnel": [
+          "Andrew Hill",
+          "Freddie Hubbard",
+          "John Gilmore",
+          "Cecil McBee",
+          "Richard Davis",
+          "Joe Chambers",
+          "Nadi Qamar",
+          "Renaud Simmons"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Limbo",
+        "track_number": 4,
+        "side": "B",
+        "duration": "10:17",
+        "session_date": "1965-10-08",
+        "composers": [
+          "Andrew Hill"
+        ],
+        "personnel": [
+          "Andrew Hill",
+          "Freddie Hubbard",
+          "John Gilmore",
+          "Cecil McBee",
+          "Joe Chambers",
+          "Nadi Qamar",
+          "Renaud Simmons"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "5db21284-a2d1-3b61-8da3-68032d9a43eb",
+    "apple_album_id": "716695022",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/5db21284-a2d1-3b61-8da3-68032d9a43eb/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "release-group front image; the archive served the front of member release 75632470 (a Blue Note edition in the group), so original-pressing status is unverified"
+      }
+    ],
+    "notes": "Single session, October 8, 1965, Van Gelder Studio, Englewood Cliffs (Discogs S3 gives 'Recorded By - Rudy Van Gelder', so the engineer is sourced rather than inferred). Year conflict, stated openly: Wikipedia (S2), Discogs (S3, US BLP 4217 dated 1967) and All About Jazz (S4) put first release in February/March 1967, while AllMusic (S1) prints 'Release Date October 8, 1965' - the recording date - and its LP listing says 1965. The record here uses 1967, the release year. Personnel conflict: Wikipedia says Hubbard and Gilmore sit out track 2 ('Legacy'); Discogs and AllMusic list both for the session without restriction, so their track coverage is labelled unk and track_assignments_complete is false. Qamar and Simmons are credited without track restriction anywhere; no per-title percussion split exists in the sources. Title: the LP is styled 'Compulsion!!!!!' on reissues and 'Compulsion' on the original covers and AllMusic."
+  },
+  "ballot": {
+    "album": "Andrew Hill \u2014 Compulsion!!!!! (1967)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Both the 1965 recording and 1967 release fall within the window. The live boundary is post-bop versus avant-garde/free jazz: AllMusic pairs Post-Bop with Avant-Garde Jazz (S1), while Wikipedia and MusicBrainz identify free jazz (S2, S5); the opened-gate bridge test applies, not automatic exclusion."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest claim is a distinctive expansion of Hill's composed post-bop language through African drums, thumb piano and congas, supported by exceptional session gravity: Hubbard, Gilmore, McBee, Davis and Chambers alongside Hill, Qamar and Simmons (S1, S3, S4). Gilmore's presence and the percussion-rich ensemble make this a persuasive listening bridge between mid-1960s Blue Note post-bop and freer ensemble practice, rather than merely an album carrying an avant-garde label. Its discovery value lies in demonstrating how jazz could loosen rhythmic and timbral conventions without abandoning compositional identity.",
+    "case_against": "The dossier establishes substantial discographical documentation but supplies no independent canon-list consensus or musician testimony demonstrating load-bearing influence. Its principal cited critical assessment is explicitly qualified: AllMusic says it \"doesn't hold together as well as Black Fire or Point of Departure\" (S1), challenging cohesion rather than merely accessibility. That matters for a discovery canon: the album's strongest audience may be listeners already invested in Hill, while the asserted influence on Cecil Taylor or the AACM remains unsubstantiated by the supplied sources.",
+    "disagreement": "Both references favor contested, but Reference 1 assigns strong priority on session gravity and distinctive ensemble texture, whereas Reference 2 assigns consider because consensus and cohesion remain insufficiently established. They also differ on scope emphasis: Reference 1 hears an essentially central post-bop record with an avant-garde edge; Reference 2 treats the post-bop/free-jazz boundary as directly operative and requiring John's ruling.",
+    "recommendation": "The council proposes that John audition it as a consider-priority, contested bridge record, weighing whether its percussion-driven ensemble language supplies the coherence and discovery value its critical reception leaves in doubt.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
