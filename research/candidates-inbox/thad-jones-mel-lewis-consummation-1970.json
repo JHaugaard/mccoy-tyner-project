@@ -1,0 +1,837 @@
+{
+  "id": "thad-jones-mel-lewis-consummation-1970",
+  "artist": "Thad Jones & Mel Lewis",
+  "album": "Consummation",
+  "year": 1970,
+  "label": "Solid State",
+  "style_primary": "post-bop",
+  "rationale": "The consensus case is unusually clean for a big-band record. The Penguin Guide to Jazz gives it four stars and lists it in the Core Collection (S1); DownBeat gave it 5/5 on release (S1); AllMusic rates it 4.5/5 (S1, S3); it was nominated for a 1970 Grammy in the Best Jazz Performance - Large Group category (S1); and Cook & Morton's own line, quoted on the album article, is the rubric's first signal in plain words: 'one of the best big-band records of its day and some kind of proof that the bands weren't completely dead' (S1). The canon holds no Thad Jones/Mel Lewis orchestra record at all right now - Presenting Thad Jones/Mel Lewis (1966) is staged as a candidate but not yet included - so this is the defining statement of a band that ran Monday nights at the Village Vanguard for a decade and became the house band for a generation of New York writers and players. Session gravity is the second argument: Jerome Richardson, Jerry Dodgion, Billy Harper, Eddie Daniels, Pepper Adams, Richie Kamuca and Joe Farrell in the reeds; Snooky Young, Al Porcino, Marvin Stamm and the leader in the trumpets; Jimmy Knepper, Benny Powell, Eddie Bert and Cliff Heather in the trombones; Roland Hanna and Richard Davis with Mel Lewis behind them; four French horns and Howard Johnson's tuba on the two bookend tracks (S1, S2, S4). Thad Jones's writing is the lineage: 'A Child Is Born' became a jazz standard from this record, and the modern big-band vocabulary of the 1970s - the one Maria Schneider and the Vanguard Jazz Orchestra inherited - is audible here in finished form. It still plays: these are dance-band charts with a hard-bop rhythmic spine, not a museum reconstruction.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article - Consummation (The Thad Jones/Mel Lewis Orchestra album): recording dates, A&R Studios, Solid State/Blue Note label, producer Sonny Lester, full personnel with per-track section assignments, track listing with durations, reception (AllMusic 4.5/5, DownBeat 5/5, Penguin Guide 4/4 Core Collection), 1970 Grammy nomination, Cook & Morton quotation",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Consummation_(The_Thad_Jones/Mel_Lewis_Orchestra_album)"
+    },
+    "S2": {
+      "title": "Discogs release r1052579 (Blue Note BST 84346, gatefold): credits listing producer Sonny Lester, engineer Don Hahn, 'Recorded January 20, 21, 28 & May 25, 1970 at A&R Studios', and per-track baritone saxophone assignments (Kamuca A1/A3/B3; Adams A4-B2; Farrell A2)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1052579"
+    },
+    "S3": {
+      "title": "AllMusic album page and review (Scott Yanow): AllMusic rating 4.5/5, styles (Bop, Hard Bop, Post-Bop, Mainstream Jazz, Modern Big Band, Progressive Jazz), Recording Date January 20 1970 - May 25 1970, Recording Location A&R Studios, New York, NY",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/consummation-mw0000221310"
+    },
+    "S4": {
+      "title": "All About Jazz review by Jack Bowers: full personnel list with section assignments (Kamuca tracks 1-3, 8; Pepper Adams 4-6; Joe Farrell 7; French horns and tuba on 1 and 8; David Spinozza on 5 and 6)",
+      "type": "review",
+      "url": "https://www.allaboutjazz.com/consummation-thad-jones-blue-note-records-review-by-jack-bowers"
+    },
+    "S5": {
+      "title": "iTunes Search API lookup: collectionId 724838639, 'Consummation', Mel Lewis & Thad Jones, 8 tracks, (P) 2002 Blue Note Records",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Thad+Jones+Mel+Lewis+Consummation&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz release group b013db65-8d8e-33af-a4e7-528fabefbf00 (Consummation, Thad Jones/Mel Lewis Orchestra, first release 1970) and Cover Art Archive front image",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/b013db65-8d8e-33af-a4e7-528fabefbf00"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1970-01-20",
+      "1970-01-21",
+      "1970-01-28",
+      "1970-05-25"
+    ],
+    "multi_session": true,
+    "studio": "A&R Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1970-01-20",
+        "site_raw": "A&R Studios, New York City",
+        "site_slug": "a-r-recording-112-west-48th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1970-01-21",
+        "site_raw": "A&R Studios, New York City",
+        "site_slug": "a-r-recording-112-west-48th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1970-01-28",
+        "site_raw": "A&R Studios, New York City",
+        "site_slug": "a-r-recording-112-west-48th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1970-05-25",
+        "site_raw": "A&R Studios, New York City",
+        "site_slug": "a-r-recording-112-west-48th-street",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Sonny Lester",
+    "engineer": "Don Hahn",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Thad Jones",
+        "instrument": "flugelhorn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Leader, composer and arranger of all eight charts."
+      },
+      {
+        "name": "Snooky Young",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Lead trumpet."
+      },
+      {
+        "name": "Danny Moore",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Al Porcino",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Marvin Stamm",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Eddie Bert",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Benny Powell",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Knepper",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Cliff Heather",
+        "instrument": "bass trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jerome Richardson",
+        "instrument": "soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Lead soprano; also alto saxophone, flute and alto flute (S1)."
+      },
+      {
+        "name": "Jerry Dodgion",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Also clarinet, flute and alto flute (S1)."
+      },
+      {
+        "name": "Billy Harper",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Also flute (S1). Harper's tenure with the band, 1970-74."
+      },
+      {
+        "name": "Eddie Daniels",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Also clarinet and flute (S1)."
+      },
+      {
+        "name": "Richie Kamuca",
+        "instrument": "baritone saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "It Only Happens Every Time",
+          "Tiptoe",
+          "Us",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Track coverage is a three-way source conflict, preserved. Wikipedia (S1) credits Kamuca on A1, A2, A3, A5, B3 = tracks 1, 2, 3, 5, 8. All About Jazz (S4) credits him on 1-3 and 8 only, giving 'Us' to Pepper Adams. Discogs (S2) credits him on A1, A3, B3 = tracks 1, 3, 8 only. All three agree he anchors the baritone book; the individual tracks beyond 1, 3 and 8 are uncertain."
+      },
+      {
+        "name": "Pepper Adams",
+        "instrument": "baritone saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "A Child Is Born",
+          "Us",
+          "Ahunk Ahunk",
+          "Fingers"
+        ],
+        "session_dates": null,
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Guesting with the band he had co-led dates with in the 1950s. Coverage conflict: Wikipedia (S1) gives him A4 and B1 = tracks 4 and 6; All About Jazz (S4) gives 4-6, adding 'Us'; Discogs (S2) gives A4 to B2 = tracks 4-7, adding 'Fingers'. Track 4 is agreed by all three."
+      },
+      {
+        "name": "Joe Farrell",
+        "instrument": "baritone saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "It Only Happens Every Time",
+          "Fingers"
+        ],
+        "session_dates": null,
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Coverage conflict: Wikipedia (S1) and All About Jazz (S4) give Farrell track B2 = 'Fingers' (7); Discogs (S2) gives him A2 = 'It Only Happens Every Time' (2) instead. The two claims do not overlap, so both are recorded here and neither is asserted as complete."
+      },
+      {
+        "name": "Roland Hanna",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Also electric piano (S1)."
+      },
+      {
+        "name": "Richard Davis",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Also electric bass (S1)."
+      },
+      {
+        "name": "Mel Lewis",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader; wrote the original liner notes (S2)."
+      },
+      {
+        "name": "Jimmy Buffington",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [
+          "Jim Buffington"
+        ],
+        "notes": "Horn section added on A1 and B3 (S1, S4). Discogs prints the name as 'Jim Buffington*' (S2)."
+      },
+      {
+        "name": "Earl Chapin",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Horn section on A1 and B3 (S1, S4)."
+      },
+      {
+        "name": "Dick Berg",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [
+          "Richard Berg"
+        ],
+        "notes": "Horn section on A1 and B3 (S1, S4); Discogs credits him as Richard Berg (S2)."
+      },
+      {
+        "name": "Julius Watkins",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Horn section on A1 and B3 (S1, S4)."
+      },
+      {
+        "name": "Howard Johnson",
+        "instrument": "tuba",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dedication",
+          "Consummation"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Tuba on A1 and B3 only (S1, S4)."
+      },
+      {
+        "name": "David Spinozza",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Us",
+          "Ahunk Ahunk"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Guitar on A5 and B1 = tracks 5 and 6; all three sources agree."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Dedication",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:13",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Richie Kamuca",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis",
+          "Jimmy Buffington",
+          "Earl Chapin",
+          "Dick Berg",
+          "Julius Watkins",
+          "Howard Johnson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "It Only Happens Every Time",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:07",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Richie Kamuca",
+          "Joe Farrell",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Tiptoe",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:42",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Richie Kamuca",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "A Child Is Born",
+        "track_number": 4,
+        "side": "A",
+        "duration": "4:09",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Pepper Adams",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Us",
+        "track_number": 5,
+        "side": "A",
+        "duration": "3:37",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Richie Kamuca",
+          "Pepper Adams",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis",
+          "David Spinozza"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Ahunk Ahunk",
+        "track_number": 6,
+        "side": "B",
+        "duration": "7:57",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Pepper Adams",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis",
+          "David Spinozza"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Fingers",
+        "track_number": 7,
+        "side": "B",
+        "duration": "10:38",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Pepper Adams",
+          "Joe Farrell",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Consummation",
+        "track_number": 8,
+        "side": "B",
+        "duration": "5:09",
+        "session_date": null,
+        "composers": [
+          "Thad Jones"
+        ],
+        "personnel": [
+          "Thad Jones",
+          "Snooky Young",
+          "Danny Moore",
+          "Al Porcino",
+          "Marvin Stamm",
+          "Eddie Bert",
+          "Benny Powell",
+          "Jimmy Knepper",
+          "Cliff Heather",
+          "Jerome Richardson",
+          "Jerry Dodgion",
+          "Billy Harper",
+          "Eddie Daniels",
+          "Richie Kamuca",
+          "Roland Hanna",
+          "Richard Davis",
+          "Mel Lewis",
+          "Jimmy Buffington",
+          "Earl Chapin",
+          "Dick Berg",
+          "Julius Watkins",
+          "Howard Johnson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "b013db65-8d8e-33af-a4e7-528fabefbf00",
+    "apple_album_id": "724838639",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/b013db65-8d8e-33af-a4e7-528fabefbf00/front",
+        "is_original_cover": null,
+        "epistemic": "obs",
+        "notes": "Front image exists for the release group (verified via release b39908ae-f01f-4d2c-beb6-c95dd8d35bc3 within that group); whether this scan is the 1970 gatefold sleeve rather than a later Blue Note reissue is not established."
+      }
+    ],
+    "notes": "Four sessions: 20, 21 and 28 January 1970 and 25 May 1970, all at A&R Studios, New York (S1, S2). No source assigns specific tracks to specific session dates, so every track session_date is null rather than guessed. The baritone saxophone book is the one real conflict in the record: Wikipedia, Discogs and All About Jazz agree that Kamuca, Pepper Adams and Joe Farrell split it, and disagree on which tracks each took - details in the personnel notes and flagged unk. Durations follow the Wikipedia track listing (S1); Discogs lists close but slightly shorter timings (5:09 / 3:03 / 6:38 / 4:04 / 3:33 / 7:54 / 10:35 / 5:08), a pressing-level difference. All compositions and arrangements are Thad Jones (S1). Label: original issue on Solid State (Blue Note), US catalogue BST 84346, Japan SR 3110 (S1). AllMusic additionally classifies the record Modern Big Band and Progressive Jazz; post-bop is the closest single style in the canon vocabulary."
+  },
+  "ballot": {
+    "album": "Thad Jones & Mel Lewis — Consummation (1970)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "consensus_core",
+    "priority": "strong",
+    "case_for": "Penguin Guide Core Collection status and a contemporary DownBeat 5/5 review, reported through S1, converge with AllMusic's directly cited 4.5/5 rating (S3): unusually strong recognition for a modern big-band studio album. With all eight compositions and arrangements credited to Thad Jones, including the standard \"A Child Is Born,\" Consummation offers a defining statement of the orchestra's synthesis of sophisticated ensemble writing and post-bop swing (S1). Its personnel—among them Mel Lewis, Roland Hanna, Richard Davis, Billy Harper, Snooky Young and Jimmy Knepper—make the session a substantial meeting point in the tradition, while its melodic accessibility gives that historical importance immediate discovery value (S1, S2, S4).",
+    "case_against": "The strongest musical objection is that the expanded studio palette and occasional electric textures may convey the band's identity less directly than its Vanguard performances: listeners seeking its conversational ensemble swing might prefer a live document. Its standing as an exceptional big-band record also does not automatically establish the broader, load-bearing centrality of a foundational post-bop landmark. The consensus case needs firmer documentation because Penguin, DownBeat and the Grammy nomination are cited second-hand through S1, while the proposed downstream influence on Maria Schneider is not independently established in the dossier; unresolved baritone assignments limit personnel precision without undermining the album's musical claim.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John prioritize Consummation for review as a strong consensus-core candidate, while seeking direct confirmation of the Penguin and DownBeat citations.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

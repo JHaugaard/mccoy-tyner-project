@@ -1,0 +1,361 @@
+{
+  "id": "charles-mingus-changes-two-1974",
+  "artist": "Charles Mingus",
+  "album": "Changes Two",
+  "year": 1974,
+  "label": "Atlantic",
+  "style_primary": "post-bop",
+  "rationale": "This is the other half of a two-record statement the canon has already half-accepted: Changes One (1974, Atlantic) is included, drawn from the same 27, 28 and 30 December 1974 sessions at Atlantic Recording Studios with the same quintet (S1, S2, S4). Where Changes One is the tighter, more famous disc, Changes Two carries the record's two most durable pieces - the seventeen-minute 'Orange Was the Color of Her Dress, Then Silk Blue' and the vocal 'Duke Ellington's Sound of Love', with Jackie Paris singing Sy Johnson's arrangement and Marcus Belgrave added on trumpet (S1, S4) - plus 'For Harry Carney', Mingus's elegy for Ellington's baritone saxophonist, composed by Johnson and premiered here (S1). Critical standing is solid and independent: AllMusic 4.5/5, The Penguin Guide to Jazz 3.5/4, The Rolling Stone Jazz Record Guide 4/5 (S1). Session gravity is the strongest argument in this canon's terms: this is Mingus's last great working band - Don Pullen, George Adams, Jack Walrath, Dannie Richmond - the group that later became the Pullen/Adams quartet and that carries the Mingus lineage into the 1970s and 80s (S2, S5). It still plays: these are late-Mingus compositions at full stretch, not a reissue artifact. It is 1974, inside the window, and the continuity question against the rubric's 1973+ band is answered by the personnel and the repertoire rather than argued at the boundary.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article - Changes Two: recorded 27, 28 and 30 December 1974 at Atlantic Studios, New York City; released 1 October 1975 (Atlantic); producer Ilhan Mimaroglu; full track listing with durations and composers; personnel including Marcus Belgrave and Jackie Paris on 'Duke Ellington's Sound of Love' and Sy Johnson as arranger; technical personnel; ratings AllMusic 4.5/5, Penguin Guide 3.5/4, Rolling Stone Jazz Record Guide 4/5",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Changes_Two"
+    },
+    "S2": {
+      "title": "Discogs master 176885 (Charles Mingus - Changes Two, Atlantic SD 1678, US 1975): credits listing Gene Paul as engineer, Bobby Warner and Ilhan Mimaroglu as remix engineers, Paula Scher album design, Dannie Richmond drums, Charles Mingus bass",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/176885-Charles-Mingus-Changes-Two"
+    },
+    "S3": {
+      "title": "AllMusic album page and review: AllMusic rating 4.5/5, styles (Bop, Hard Bop, Post-Bop, Progressive Jazz, Avant-Garde Jazz), Recording Date December 27 1974 - December 30 1974, Recording Location Atlantic Recording Studios, New York, NY, five-track listing",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/changes-two-mw0000100046"
+    },
+    "S4": {
+      "title": "charlesmingus.com session note: 'Recorded at Atlantic Recording Studios, New York City, on December 27, 28 & 30, 1974' - Charles Mingus bass, Jack Walrath trumpet, George Adams tenor saxophone, Don Pullen piano, Dannie Richmond drums, Marcus Belgrave trumpet and Jackie Paris vocals on 'Duke Ellington's Sound of Love', Sy Johnson arranger on the same track",
+      "type": "label-or-estate",
+      "url": "https://www.charlesmingus.com/blog/recorded-at-atlantic-recording-studios-new-york-city-on-december-27-28-amp-30-1974-charles-mingus-changes-one-amp-changes-two"
+    },
+    "S5": {
+      "title": "Qobuz credits for 'Changes: The Complete 1970s Atlantic Studio Recordings' box: Gene Paul recording engineer; Nesuhi Ertegun producer; Ilhan Mimaroglu production coordinator / remixing engineer; George Adams credited on flute as well as tenor saxophone",
+      "type": "label-or-estate",
+      "url": "https://www.qobuz.com/us-en/album/changes-the-complete-1970s-atlantic-studio-recordings-charles-mingus/ykbx5kt0tu80b"
+    },
+    "S6": {
+      "title": "iTunes Search API lookup: collectionId 298831539, 'Changes Two', Charles Mingus, 5 tracks, (P) 2005 Atlantic Recording Corp.",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Charles+Mingus+Changes+Two&entity=album"
+    },
+    "S7": {
+      "title": "MusicBrainz release group d3d650e0-aa43-36d5-bbde-6a67d50c221a (from the album article's authority control) and Cover Art Archive front image",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/d3d650e0-aa43-36d5-bbde-6a67d50c221a"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1974-12-27",
+      "1974-12-28",
+      "1974-12-30"
+    ],
+    "multi_session": true,
+    "studio": "Atlantic Recording Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1974-12-27",
+        "site_raw": "Atlantic Recording Studios, New York City",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1974-12-28",
+        "site_raw": "Atlantic Recording Studios, New York City",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1974-12-30",
+        "site_raw": "Atlantic Recording Studios, New York City",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Ilhan Mimaroglu",
+    "engineer": "Gene Paul",
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Charles Mingus",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Charlie Mingus"
+        ],
+        "notes": "Leader and composer of four of the five pieces."
+      },
+      {
+        "name": "Jack Walrath",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Black Bats and Poles' (S1)."
+      },
+      {
+        "name": "George Adams",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Credited on flute as well as tenor saxophone in the later Atlantic box-set credits (S5)."
+      },
+      {
+        "name": "Don Pullen",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Dannie Richmond",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Marcus Belgrave",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Duke Ellington's Sound of Love"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Added on the short vocal version only (S1, S4)."
+      },
+      {
+        "name": "Jackie Paris",
+        "instrument": "voice",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Duke Ellington's Sound of Love"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Vocal on the brief 'Duke Ellington's Sound of Love' (S1, S4)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Free Cell Block F, 'Tis Nazi U.S.A.",
+        "track_number": 1,
+        "side": null,
+        "duration": "6:56",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Charles Mingus",
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Orange Was the Color of Her Dress, Then Silk Blue",
+        "track_number": 2,
+        "side": null,
+        "duration": "17:32",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Charles Mingus",
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Black Bats and Poles",
+        "track_number": 3,
+        "side": null,
+        "duration": "6:22",
+        "session_date": null,
+        "composers": [
+          "Jack Walrath"
+        ],
+        "personnel": [
+          "Charles Mingus",
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Duke Ellington's Sound of Love",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:15",
+        "session_date": null,
+        "composers": [
+          "Charles Mingus"
+        ],
+        "personnel": [
+          "Charles Mingus",
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Dannie Richmond",
+          "Marcus Belgrave",
+          "Jackie Paris"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "For Harry Carney",
+        "track_number": 5,
+        "side": null,
+        "duration": "7:59",
+        "session_date": null,
+        "composers": [
+          "Sy Johnson"
+        ],
+        "personnel": [
+          "Charles Mingus",
+          "Jack Walrath",
+          "George Adams",
+          "Don Pullen",
+          "Dannie Richmond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "d3d650e0-aa43-36d5-bbde-6a67d50c221a",
+    "apple_album_id": "298831539",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/d3d650e0-aa43-36d5-bbde-6a67d50c221a/front",
+        "is_original_cover": null,
+        "epistemic": "obs",
+        "notes": "Front image exists for the release group (verified via release 62a15b52-d1b3-4e68-9185-139214f01031 within that group); whether the scan is the 1975 Atlantic sleeve rather than the Rhino CD is not established."
+      }
+    ],
+    "notes": "Recorded 27, 28 and 30 December 1974 at Atlantic Recording Studios, New York City - the same sessions that produced Changes One (S1, S4). Year is given as 1974, the recording year, matching the canon's existing Changes One row (1974, Atlantic); Atlantic actually issued the LP on 1 October 1975 (S1). No source assigns tracks to individual dates, so every track session_date is null. Production credits carry a documented conflict and are marked unk at block level: Wikipedia's infobox names Ilhan Mimaroglu as producer and its technical list gives Nesuhi Ertegun as 'engineer, executive producer' (S1); Discogs credits Gene Paul as engineer with Mimaroglu and Bobby Warner on remix (S2); the later Atlantic box credits Gene Paul as recording engineer, Nesuhi Ertegun as producer and Mimaroglu as production coordinator / remixing engineer (S5). Producer 'Ilhan Mimaroglu' and engineer 'Gene Paul' are recorded as the best-attested pair; the Ertegun claims are preserved here rather than dropped. Sy Johnson wrote the arrangement of 'Duke Ellington's Sound of Love' and composed 'For Harry Carney' (S1, S4); he is a composer/arranger credit, not a performer, so he carries no personnel row. Track sides are null because the LP side split is not documented in any source consulted."
+  },
+  "ballot": {
+    "album": "Charles Mingus — Changes Two (1974)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in December 1974 and released in 1975, both within the window; the 1973–1985 continuity boundary applies. The music extends Mingus's established compositional and ensemble tradition, but the references disagree over whether the acceptance of the same-session Changes One effectively settles that boundary."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest case is a distinctive document of Mingus's late working quintet: Don Pullen, George Adams, Jack Walrath, and Dannie Richmond give these compositions exceptional ensemble gravity, documented by the estate's session listing (S4). The 17:32 treatment of \"Orange Was the Color of Her Dress, Then Silk Blue,\" Walrath's \"Black Bats and Poles,\" and Sy Johnson's \"For Harry Carney\" offer substantial repertoire beyond the already-canonical Changes One (S1, S3). This is a persuasive continuation of Mingus's earlier blues-rooted, compositionally adventurous jazz, not merely an obligation to complete a pair. AllMusic's 4.5/5 rating directly supports its stature, alongside favorable Penguin Guide and Rolling Stone ratings reported through S1.",
+    "case_against": "With Changes One already representing the identical sessions and core quintet, Changes Two must establish independent album-level necessity rather than inherit it from shared personnel; the companion relationship is evidence of continuity, not automatic canonical standing. Its extended centerpiece and brief vocal treatment of \"Duke Ellington's Sound of Love\" also leave a legitimate question about its coherence and discovery value beside the first volume. The dossier supplies favorable ratings but no major canon-list placements, sources Penguin and Rolling Stone secondhand, and cites credit databases that do not substantiate its claimed Pullen–Adams quartet lineage.",
+    "disagreement": "Reference 1 judges consensus_core/strong, treating Changes One as a decisive continuity precedent and this album as the substantial second half of a defining session. Reference 2 judges contested/consider, insisting that the 1973+ boundary remains formally applicable and that same-session redundancy, uneven album presentation, and limited direct critical sourcing prevent core status. Both recognize strong musical continuity and session gravity; they disagree over whether those establish independent canonical necessity.",
+    "recommendation": "The council proposes that John weigh Changes Two as a contested companion candidate, listening for whether its extended ensemble performances earn an independent place beyond Changes One.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
