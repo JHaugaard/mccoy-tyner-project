@@ -1,0 +1,329 @@
+{
+  "id": "mccoy-tyner-enlightenment-1973",
+  "artist": "McCoy Tyner",
+  "album": "Enlightenment",
+  "year": 1973,
+  "label": "Milestone",
+  "apple_album_id": "1433849864",
+  "musicbrainz_release_group_mbid": null,
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz",
+    "post-bop",
+    "spiritual-jazz"
+  ],
+  "rationale": "A 1973 arrival, so it carries the window-boundary question by default — and the argument is continuity, on ground the canon has already ruled for this artist. Trident (1975) is already in the collection, so post-1972 Tyner is not a new annexation; what the canon has is a hole in an arc it has already begun, and Enlightenment is the record that fills it. Recorded at the Montreux Jazz Festival on 7 July 1973 with Azar Lawrence, Juini Booth and Alphonse Mouzon, it is Tyner's signature concert and the home of 'Walk Spirit, Talk Spirit', the twenty-four-minute modal incantation that became his most-cited composition and the piece every later Tyner band was measured against. The ratings record is unusually strong for a live double: AllMusic 5/5 (Scott Yanow: 'one of the great McCoy Tyner recordings'), The Rolling Stone Jazz Record Guide 5/5, The Penguin Guide three-and-a-half stars (Cook and Morton: 'The Enlightenment set, cut at Montreux, is marginally superior' to Atlantis, 'if only for the pile-driving Walk Spirit, Talk Spirit'), the All Music Guide to Jazz first edition calling it a 'landmark recording', and a DownBeat review by Steve Metalitz that reads it as the pianists' epoch after Coltrane's death. Case against, stated plainly: this is seventy minutes of relentless modal intensity, and the same Penguin entry warns that Tyner's concert recordings of this period 'will drain most listeners' — the record asks a lot of a newcomer. It is a live set rather than a studio statement, and the saxophonist is a follower, not a peer: Metalitz says Lawrence 'sometimes seems overwhelmed by the energy emanating from the keyboard'. Above all it stands on the 1973 edge, which the rubric says to flag rather than argue away; the council should rule on whether this extends the modal tradition the canon is built on or simply repeats it at greater length.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic: Enlightenment (mw0000308785) — full Credits tab (Alphonse Mouzon drums; Azar Lawrence sax soprano/tenor; Joony Booth bass; McCoy Tyner composer, percussion, piano, synthesizer, remixing; Orrin Keepnews producer; Carlos Olms engineer and remixing; Chris Penycate engineer; Jim Stern remixing), Scott Yanow review ('one of the great McCoy Tyner recordings'), styles (Modal Music, Post-Bop, Progressive Jazz, Piano Jazz), release date 1973, Recording Date July 7 1973, Recording Location Montreux Jazz Festival, Switzerland, full track list with durations",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/enlightenment-mw0000308785"
+    },
+    "S2": {
+      "title": "Wikipedia: Enlightenment (McCoy Tyner album) — recorded July 7 1973 at the Montreux Jazz Festival, Casino de Montreux, Switzerland; released 1973 on Milestone; producer Orrin Keepnews; personnel (Tyner piano and percussion, Azar Lawrence tenor and soprano saxophone, Juni Booth bass, Alphonse Mouzon drums); track listing with durations; ratings table (AllMusic 5/5, Penguin Guide three-and-a-half stars, All Music Guide to Jazz 1st ed. 'Landmark recording', Rolling Stone Jazz Record Guide 5/5) with quoted Yanow, Cook & Morton and Steve Metalitz (DownBeat) reviews",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Enlightenment_(McCoy_Tyner_album)"
+    },
+    "S3": {
+      "title": "Jazz Messengers (label-specialist retailer) album page: Enlightenment, Milestone — '5 STARS ALL MUSIC GUIDE', personnel listed as Azar Lawrence soprano and tenor sax, McCoy Tyner piano, Joony Booth bass, Alphonse Mouzon drums; recorded Montreux Jazz Festival, Montreux, Switzerland, July 7, 1973",
+      "type": "discography",
+      "url": "https://www.jazzmessengers.com/en/45219/mccoy-tyner/enlightenment"
+    },
+    "S4": {
+      "title": "iTunes Search API (term=McCoy Tyner Enlightenment, entity=album) — collectionId 1433849864 'Enlightenment', 7 tracks, releaseDate 1973-07-01, primaryGenreName Jazz, copyright '1990 Fantasy, Inc.'",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=McCoy+Tyner+Enlightenment&entity=album&limit=10"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1973-07-07"
+    ],
+    "multi_session": false,
+    "studio": "Montreux Jazz Festival, Casino de Montreux, Switzerland",
+    "recording_sites": [
+      {
+        "session_date": "1973-07-07",
+        "site_raw": "Montreux Jazz Festival, Casino De Montreux, Switzerland",
+        "site_slug": "montreux-jazz-festival-casino-de-montreux",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Carlos Olms, Chris Penycate",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1973-07-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "composer of the whole programme (except the spoken introduction); AllMusic also credits him with percussion and synthesizer, and with remixing the released tapes"
+      },
+      {
+        "name": "Azar Lawrence",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1973-07-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles soprano saxophone throughout; only saxophonist on the date"
+      },
+      {
+        "name": "Juini Booth",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1973-07-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Juni Booth",
+          "Juney Booth",
+          "Joony Booth"
+        ],
+        "notes": "spelled Juni Booth (S2), Juney Booth (S1) and Joony Booth (S1 credits, S3); Juini Booth is the form used in his own discography"
+      },
+      {
+        "name": "Alphonse Mouzon",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1973-07-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Al Mouzon"
+        ],
+        "notes": "DownBeat review calls him 'Al Mouzon'"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Presenting the McCoy Tyner Quartet",
+        "track_number": 1,
+        "side": null,
+        "duration": "1:19",
+        "session_date": "1973-07-07",
+        "composers": [],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Enlightenment Suite, Part 1: Genesis",
+        "track_number": 2,
+        "side": null,
+        "duration": "10:02",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Enlightenment Suite, Part 2: The Offering",
+        "track_number": 3,
+        "side": null,
+        "duration": "4:00",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Enlightenment Suite, Part 3: Inner Glimpse",
+        "track_number": 4,
+        "side": null,
+        "duration": "10:04",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Presence",
+        "track_number": 5,
+        "side": null,
+        "duration": "10:35",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Nebula",
+        "track_number": 6,
+        "side": null,
+        "duration": "9:39",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Walk Spirit, Talk Spirit",
+        "track_number": 7,
+        "side": null,
+        "duration": "24:04",
+        "session_date": "1973-07-07",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Azar Lawrence",
+          "Juini Booth",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1433849864",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/23/5d/03/235d033f-5ebd-ff25-2068-a41b07f302af/100x100bb.jpg",
+        "is_original_cover": false,
+        "epistemic": "inf",
+        "notes": "streaming-edition artwork served by the iTunes lookup; the original 1973 Milestone double-LP sleeve is not confirmed from this source"
+      }
+    ],
+    "notes": "Single session: one live set at the Montreux Jazz Festival, 7 July 1973, released as a two-LP set on Milestone (later a single CD). Track 1 is a spoken introduction by French radio DJ Pierre Lattès, not an instrumental performance — no personnel are recorded on it, and for that reason track_assignments_complete is false even though all four players are documented across the whole set. Track-level personnel for tracks 2-7 are assigned by session membership (inf), not by per-track credits: no source consulted lists a different lineup on any selection. AllMusic's edition runs 47:40 with the same seven titles while the Wikipedia/CD running order totals 69:44, i.e. an abridged LP sequencing versus the full CD; durations above follow S2's full-length listing. Engineer credits are the Montreux festival engineering pair (Carlos Olms, Chris Penycate) per AllMusic credits; Olms is also credited with remixing alongside Tyner and Jim Stern. AllMusic's synthesizer credit for Tyner is recorded here but no source places it on a specific track."
+  },
+  "ballot": {
+    "album": "McCoy Tyner — Enlightenment (1973)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1973–1985 continuity rule applies: does this extend the 1960s modal/post-bop lineage or repeat it at greater length? Modal jazz is admissible without an opened-genre exception; Trident (1975) supplies precedent for later Tyner, not an automatic ruling."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "This is a major document of Tyner carrying the Coltrane quartet's modal language into his own 1970s working band, with the three-part title suite and 24-minute 'Walk Spirit, Talk Spirit' giving the concert defining-statement weight (S1, S2). AllMusic awards five stars and calls it 'one of the great McCoy Tyner recordings' (S1); Rolling Stone's five stars, Penguin's favorable comparison with Atlantis, and the All Music Guide to Jazz's 'landmark recording' designation strengthen the acclaim, though those judgments are reported secondhand through S2. Its strongest discovery argument is the music itself: an extended demonstration of how modal repetition, rhythmic propulsion, and Tyner's pianistic force can generate ecstatic intensity.",
+    "case_against": "The same sustained intensity can undermine discovery value: Penguin warns that these concert recordings 'will drain most listeners,' while Metalitz observes that Lawrence sometimes sounds overwhelmed by Tyner (both quoted in S2). Those criticisms raise a substantive question beyond the calendar boundary: whether the expansive performances develop the modal language enough to justify their length, rather than merely magnifying an established approach. The evidentiary breadth also needs qualification: several print assessments are mediated by Wikipedia, AllMusic and its associated guide are not independent critical traditions, and the dossier's claims that this is Tyner's most-cited composition and the benchmark for every subsequent band are not substantiated by the supplied citations.",
+    "disagreement": "Reference 1 favors scope_call, treating the 1973 continuity boundary as decisive and the quality case as strongly established; Reference 2 favors contested because listener fatigue, ensemble imbalance, and qualified sourcing create substantive reservations beyond scope. Both regard the album as in-window and assign strong priority.",
+    "recommendation": "The council proposes that John give Enlightenment a focused listening review, using 'Walk Spirit, Talk Spirit' and the complete set to judge whether its modal continuity and concert force outweigh the endurance and repetition concerns.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

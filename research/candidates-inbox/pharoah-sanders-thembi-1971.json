@@ -1,0 +1,531 @@
+{
+  "id": "pharoah-sanders-thembi-1971",
+  "artist": "Pharoah Sanders",
+  "album": "Thembi",
+  "year": 1971,
+  "label": "Impulse!",
+  "apple_album_id": "1443825067",
+  "musicbrainz_release_group_mbid": "8bd24a5d-b8cb-3610-815f-ac81d95d9fc6",
+  "style_primary": "spiritual-jazz",
+  "style_tags": [
+    "spiritual-jazz",
+    "free-jazz",
+    "modal-jazz"
+  ],
+  "rationale": "The canon holds Karma (1969), Alice Coltrane's Ptah and Journey in Satchidananda (both 1970) and Tyner's Sahara (1972) — the spiritual-jazz thread is present but stops at its loudest, longest statements, and Thembi is the record that shows the same circle working at short form and small scale. It is Sanders' most approachable album and, more importantly, a lineage document: this is where Lonnie Liston Smith first touched a Fender Rhodes, invented 'Astral Travelling' on it in the studio, and where the electric keyboard enters the Coltrane-Sanders line that runs on through Smith's own bands into 1970s jazz-funk — the bridge test, not the genre label. The session gravity is real and already canon-linked: Smith and Cecil McBee and Nathaniel Bettis all play on Karma, Michael White's violin is the sound of Alice Coltrane's records, and both drummers on the date, Clifford Jarvis and Roy Haynes, are elsewhere in the collection. Ratings are respectable without being triumphant: AllMusic 4/5 (Steve Huey: 'an intriguingly wide range of relatively concise ideas, making it something of an anomaly in Sanders' prime period'), The Penguin Guide three stars, The Rolling Stone Jazz & Blues Album Guide three-and-a-half, and All About Jazz's later review calls 'Astral Travelling' an 'exquisite performance'. Case against, stated plainly: three Penguin stars is the weakest rating on any Sanders record the canon might argue for, and the album's admirers praise it precisely for being atypical — 'an anomaly', concise, varied — which is a thin basis for a defining statement when Karma already carries that role in the collection. John has also said free jazz does not yet resonate with him; Thembi is the gentlest possible door into that idiom but it is still that idiom, and the record is two sessions in two cities with an African-percussion section bolted onto two tracks rather than one convened band. Priority is left at consider for that reason.",
+  "priority": "consider",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Thembi — released May 1971 on Impulse!; recorded November 15 1970 (infobox) / 'Tracks 1-4 were recorded at the Record Plant in Los Angeles on November 25, 1970' (body), tracks 5-6 at the Record Plant, New York City, January 12, 1971; producers Ed Michel and Bill Szymczyk; assistant engineer Lillian Davis Douma; track 4 'Love' is an unaccompanied bass solo; full personnel list (Sanders tenor and soprano saxophones, alto flute, koto, bells, balafon, maracas, cow horn, fifes; Lonnie Liston Smith piano and Fender Rhodes, claves, percussion; Michael White violin, percussion; Cecil McBee double bass, finger cymbals, percussion; Roy Haynes drums; Clifford Jarvis drums, maracas, bells, percussion; Nathaniel/Nat Bettis, Chief Bey, Majid Shabazz, Anthony Wiles African percussion; James Jordan ring cymbal); ratings table (AllMusic 4/5, Penguin Guide 3 stars, Rolling Stone Jazz & Blues Album Guide three-and-a-half) with quoted Huey and Chris May (All About Jazz) reviews; track listing with durations",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Thembi"
+    },
+    "S2": {
+      "title": "JazzDisco: Impulse! Records Discography 1969-1970 — Pharoah Sanders session 'The Record Plant, Los Angeles, CA, November 25, 1970': Sanders soprano and tenor sax, bells, percussion; Michael White violin, percussion; Lonnie Liston Smith piano, Fender Rhodes electric piano, claves, percussion; Cecil McBee bass, finger cymbals, percussion; Clifford Jarvis drums, maracas, bells, percussion; James Jordan ring cymbals — with matrix numbers 91187-5 (Astral Traveling), 91188 (Thembi), 91189 (Red, Black & Green) all released on Impulse! AS-9206",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/impulse-records/discography-1969-1970/"
+    },
+    "S3": {
+      "title": "JazzDisco: Impulse! Records Discography 1971-1972 — Pharoah Sanders session 'The Record Plant, NYC, January 12, 1971': Sanders tenor sax, alto flute, koto, brass bell, bailophone, maracas, cow horn, fifes; Lonnie Liston Smith piano, ring cymbals, shouts, bailophone; Cecil McBee bass, bird effects; Roy Haynes drums; Nat Bettis, James ('Chief') Bey, Majid Shabazz, Anthony Wiles African percussion — tracks 'Morning Prayer' and 'Bailophone Dance' on Impulse! AS-9206",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/impulse-records/discography-1971-1972/"
+    },
+    "S4": {
+      "title": "Discogs master 54127 'Pharoah Sanders - Thembi' — 22 credits including Cecil McBee (bass solo; bass, bird effects; bass, finger cymbals, percussion), James Jordan (ring cymbal), Roy Haynes (drums), Clifford Jarvis (drums, maracas, bells, percussion); original US issue Impulse! AS-9206 / ABC Records AS-9206, 1971, stereo gatefold",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/54127-Pharoah-Sanders-Thembi"
+    },
+    "S5": {
+      "title": "iTunes Search API (term=Pharoah Sanders Thembi, entity=album) — collectionId 1443825067 'Thembi', 6 tracks, releaseDate 1971-05-01, primaryGenreName Jazz, copyright '1998 UMG Recordings, Inc.'",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Pharoah+Sanders+Thembi&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "LondonJazzCollector: 'Pharoah Sanders: Thembi (1970) Impulse' — sleeve/liner-note reading: 'Tracks A1-3 recorded at The Record Plant (West), Los Angeles, California, November 25, 1970. Tracks B2-3 add Roy Haynes, drums; Nat Bettis, Chief Bey, Majid Shabazz, Anthony Wiles - African percussion; recorded Record Plant (East), New York City, January 12, 1971; Ed Michel, Bill Szymczyk, producers; released May 1971'; vinyl Impulse AS 9206",
+      "type": "liner-notes",
+      "url": "https://londonjazzcollector.wordpress.com/2023/06/02/pharoah-sanders-thembi-1970-impulse/"
+    },
+    "S7": {
+      "title": "Wikipedia: Record Plant — studio addresses (1032 N. Sycamore Ave, Los Angeles, California 90038; 321 W 44th St, New York City, New York 10036), New York studio founded 1968 and Los Angeles branch opened 1969; used only for the two new place rows' addresses and coordinates",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Record_Plant"
+    },
+    "S8": {
+      "title": "Cover Art Archive index for MusicBrainz release group 8bd24a5d-b8cb-3610-815f-ac81d95d9fc6 (Thembi) — one approved front image, served from release 95ff4ba8-0bbd-3adc-a22d-b00cfa1afce0 (image 19360718376)",
+      "type": "web",
+      "url": "https://coverartarchive.org/release-group/8bd24a5d-b8cb-3610-815f-ac81d95d9fc6"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1970-11-25",
+      "1971-01-12"
+    ],
+    "multi_session": true,
+    "studio": "The Record Plant, Los Angeles, CA (November 25, 1970); The Record Plant, New York, NY (January 12, 1971)",
+    "recording_sites": [
+      {
+        "session_date": "1970-11-25",
+        "site_raw": "The Record Plant (West), Los Angeles, California",
+        "site_slug": null,
+        "site_new": {
+          "name": "Record Plant (Los Angeles)",
+          "city": "Los Angeles, CA",
+          "kind": "studio",
+          "address": "1032 N. Sycamore Ave, Los Angeles, CA 90038",
+          "lat": 34.08994,
+          "lon": -118.34267,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Record_Plant (infobox address) | coords: OSM Nominatim: 1032 N. Sycamore Ave, Los Angeles, CA 90038, Los Angeles, CA — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S6"
+      },
+      {
+        "session_date": "1971-01-12",
+        "site_raw": "The Record Plant, New York City, New York",
+        "site_slug": null,
+        "site_new": {
+          "name": "Record Plant (New York)",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": "321 W 44th St, New York, NY 10036",
+          "lat": 40.75911,
+          "lon": -73.98994,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Record_Plant (infobox address) | coords: OSM Nominatim: 321 W 44th St, New York, NY 10036, New York, NY — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Ed Michel, Bill Szymczyk",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Pharoah Sanders",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-11-25",
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "doubles soprano saxophone, alto flute, koto, balafon, bells and percussion across the two dates (S1, S2, S3); on 'Red, Black & Green' the saxophones are overdubbed (S1 review)"
+      },
+      {
+        "name": "Lonnie Liston Smith",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-11-25",
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Lonnie L. Smith Jr."
+        ],
+        "notes": "Fender Rhodes electric piano on the Los Angeles date (his first use of the instrument, per S1's interview quote); also claves, ring cymbals and percussion. His last recording with Sanders (S1)"
+      },
+      {
+        "name": "Cecil McBee",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1970-11-25",
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "unaccompanied on 'Love', his own composition; also finger cymbals, percussion and 'bird effects' (S4)"
+      },
+      {
+        "name": "Michael White",
+        "instrument": "violin",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Astral Travelling",
+          "Red, Black & Green",
+          "Thembi"
+        ],
+        "session_dates": [
+          "1970-11-25"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Los Angeles date only; also percussion"
+      },
+      {
+        "name": "Clifford Jarvis",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Astral Travelling",
+          "Red, Black & Green",
+          "Thembi"
+        ],
+        "session_dates": [
+          "1970-11-25"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Los Angeles date only; also maracas, bells, percussion"
+      },
+      {
+        "name": "James Jordan",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Astral Travelling",
+          "Red, Black & Green",
+          "Thembi"
+        ],
+        "session_dates": [
+          "1970-11-25"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "ring cymbal only, per S4's credit line"
+      },
+      {
+        "name": "Roy Haynes",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Morning Prayer",
+          "Bailophone Dance"
+        ],
+        "session_dates": [
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": "New York date only — the source note reads 'tracks B2-3 add Roy Haynes, drums'"
+      },
+      {
+        "name": "Nathaniel Bettis",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Morning Prayer",
+          "Bailophone Dance"
+        ],
+        "session_dates": [
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ],
+        "name_variants": [
+          "Nat Bettis"
+        ],
+        "notes": "credited as Nat Bettis on this record and listed as Nathaniel Bettis by the library catalog (S1 personnel note); the canon already carries him as Nathaniel Bettis on Karma"
+      },
+      {
+        "name": "Chief Bey",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Morning Prayer",
+          "Bailophone Dance"
+        ],
+        "session_dates": [
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ],
+        "name_variants": [
+          "James \"Chief\" Bey",
+          "James Bey"
+        ],
+        "notes": "African percussion, New York date"
+      },
+      {
+        "name": "Majid Shabazz",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Morning Prayer",
+          "Bailophone Dance"
+        ],
+        "session_dates": [
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ],
+        "name_variants": [
+          "Majid Shabbaz"
+        ],
+        "notes": "African percussion, New York date; the Wikipedia body spells him Shabbaz, the personnel list Shabazz"
+      },
+      {
+        "name": "Anthony Wiles",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Morning Prayer",
+          "Bailophone Dance"
+        ],
+        "session_dates": [
+          "1971-01-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": "African percussion, New York date"
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Astral Travelling",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:48",
+        "session_date": "1970-11-25",
+        "composers": [
+          "Lonnie Liston Smith"
+        ],
+        "personnel": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith",
+          "Michael White",
+          "Cecil McBee",
+          "Clifford Jarvis",
+          "James Jordan"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2",
+          "S6"
+        ]
+      },
+      {
+        "title": "Red, Black & Green",
+        "track_number": 2,
+        "side": "A",
+        "duration": "8:56",
+        "session_date": "1970-11-25",
+        "composers": [
+          "Pharoah Sanders"
+        ],
+        "personnel": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith",
+          "Michael White",
+          "Cecil McBee",
+          "Clifford Jarvis",
+          "James Jordan"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2",
+          "S6"
+        ]
+      },
+      {
+        "title": "Thembi",
+        "track_number": 3,
+        "side": "A",
+        "duration": "7:02",
+        "session_date": "1970-11-25",
+        "composers": [
+          "Pharoah Sanders"
+        ],
+        "personnel": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith",
+          "Michael White",
+          "Cecil McBee",
+          "Clifford Jarvis",
+          "James Jordan"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2",
+          "S6"
+        ]
+      },
+      {
+        "title": "Love",
+        "track_number": 4,
+        "side": "B",
+        "duration": "5:12",
+        "session_date": "1970-11-25",
+        "composers": [
+          "Cecil McBee"
+        ],
+        "personnel": [
+          "Cecil McBee"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S6"
+        ]
+      },
+      {
+        "title": "Morning Prayer",
+        "track_number": 5,
+        "side": "B",
+        "duration": "9:11",
+        "session_date": "1971-01-12",
+        "composers": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith"
+        ],
+        "personnel": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith",
+          "Cecil McBee",
+          "Roy Haynes",
+          "Nathaniel Bettis",
+          "Chief Bey",
+          "Majid Shabazz",
+          "Anthony Wiles"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "title": "Bailophone Dance",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:43",
+        "session_date": "1971-01-12",
+        "composers": [
+          "Pharoah Sanders"
+        ],
+        "personnel": [
+          "Pharoah Sanders",
+          "Lonnie Liston Smith",
+          "Cecil McBee",
+          "Roy Haynes",
+          "Nathaniel Bettis",
+          "Chief Bey",
+          "Majid Shabazz",
+          "Anthony Wiles"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S3",
+          "S6"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "8bd24a5d-b8cb-3610-815f-ac81d95d9fc6",
+    "apple_album_id": "1443825067",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/95ff4ba8-0bbd-3adc-a22d-b00cfa1afce0/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "front image attached to the release group's single approved entry; pressing association not independently confirmed"
+      }
+    ],
+    "notes": "Two sessions in two cities: Los Angeles, Record Plant (West), 25 November 1970 — tracks 1-4; New York, Record Plant (East), 12 January 1971 — tracks 5-6, which add Roy Haynes and the four-man African percussion section. Date conflict preserved: the Wikipedia infobox gives 'November 15, 1970' while the same article's body, JazzDisco and the liner-note reading in S6 all give November 25, 1970; the 25th is recorded as the session date with the alternate noted here. Track personnel for tracks 1-3 and 5-6 are assigned by session membership (inf), not by per-track credits; 'Love' is documented as an unaccompanied bass solo (obs) and carries only McBee. No engineer is documented for either session — Ed Michel and Bill Szymczyk are credited as producers, and Lillian Davis Douma as assistant engineer (S1); engineer therefore null rather than inferred. Duration for 'Astral Travelling' differs by source (5:48 on S1's listing, 6:43 in the NYPL catalog entry); S1's figure is recorded. Two new canonical places are minted for this album (Record Plant, Los Angeles, and Record Plant, New York); both are complete rows with coordinates geocoded from the addresses documented in S7."
+  },
+  "ballot": {
+    "album": "Pharoah Sanders — Thembi (1971)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "No year boundary applies. The references disagree on whether the free-jazz elements constitute an opened-gate arrival or secondary colors within an established spiritual/modal lineage, and whether the Fender Rhodes warrants a fusion-boundary flag; neither identifies electric-rock backbeat as the organizing principle."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest argument is a specific lineage bridge: Smith's account, reproduced in S1, places his first Fender Rhodes exploration and the creation of 'Astral Travelling' here, connecting the Coltrane–Sanders spiritual tradition to his subsequent electric jazz. Concise performances offer an approachable route between modal lyricism, free improvisation, and percussion-centered music rather than another extended spiritual-jazz epic. Session discographies document substantial musical gravity through Smith, Cecil McBee, Michael White, Clifford Jarvis, Roy Haynes, and the percussion ensemble (S2–S3), while favorable reviews reported in S1 support its continuing discovery value.",
+    "case_against": "The reported ratings—Penguin three stars, Rolling Stone three-and-a-half, and AllMusic four—establish admiration rather than overwhelming canonical consensus, while Huey's description of an 'anomaly' leaves its defining-statement claim uncertain (S1). Its changing ensembles, solo-bass interlude, and contrasting free-blowing and percussion pieces create a legitimate cohesion question, although two sessions alone do not establish artistic patchwork. Crucially, the reviews and Rhodes-origin account are mediated through S1 rather than directly supplied sources; the personnel record also contradicts the documented bass solo by marking Sanders and Smith 'all-tracks,' and the cited session evidence does not securely establish the recording date of 'Love.'",
+    "disagreement": "Both references choose contested/consider, but they genuinely split on scope: Reference 1 treats Thembi as continuity within an already-established spiritual-jazz lineage, whereas Reference 2 requires explicit free-jazz and acoustic-to-electric boundary scrutiny. They also differ over evidentiary strength: Reference 1 broadly endorses the sourcing, while Reference 2 distinguishes solid session documentation from indirectly sourced critical and influence claims and identifies additional metadata contradictions.",
+    "recommendation": "The council proposes that John consider Thembi as a lineage-focused discovery candidate, with direct verification of its central historical claims and correction of the personnel metadata before his decision.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
