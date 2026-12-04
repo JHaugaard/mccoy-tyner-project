@@ -1,0 +1,541 @@
+{
+  "id": "clifford-brown-clifford-brown-with-strings-1955",
+  "artist": "Clifford Brown",
+  "album": "Clifford Brown with Strings",
+  "year": 1955,
+  "label": "EmArcy",
+  "style_primary": "hard-bop",
+  "rationale": "This is the record that fixed Clifford Brown's tone as a thing people could buy and study in a ballad setting, and it is the one Brown album the canon does not have: Clifford Brown and Max Roach (1954), Study in Brown (1955) and At Basin Street (1956) are all included, and the with-strings date - the best-selling record of his short career and the definitive hard-bop answer to Charlie Parker with Strings - is missing (S1, S2). It was recorded over three sessions, 18-20 January 1955, at Fine Sound Studios in New York, released the same year on EmArcy MG 36005, and it is Brown with his working quintet - Richie Powell, George Morrow and Max Roach, plus Barry Galbraith on guitar - inside Neal Hefti's arrangements for a string nonet (S1, S3, S4, S5). Critical standing is real but not unanimous, and the disagreement is worth preserving rather than smoothing: The Penguin Guide to Jazz 3.5/4 and The Rolling Stone Jazz & Blues Album Guide 3/5, AllMusic 3/5 with Scott Yanow writing that the arrangements 'border on muzak' and that the trumpeter's tone is the only reason to acquire the disc, against Chris May in All About Jazz calling it 'surely among the most beautiful of jazz discs ever to be made with strings' (S1). Discovery value is the strongest part of the case - put this on for someone who has heard Brown only in the hard-bop quintet and the tone itself is the lesson - and session gravity is modest but genuine: this is the Powell-Morrow-Roach rhythm section, all three already in the canon, on a date that also put Barry Galbraith and Hefti's writing in the room (S1, S3, S4). The case against is that a strings album is a commercial gesture, that twelve ballads at three minutes each leave little room for the improviser, and that the modest ratings above are not a canon-list consensus; the council should weigh that rather than treat Brown's presence in the canon as self-evidently extending to this record.",
+  "priority": "consider",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article - Clifford Brown with Strings: recorded 18-20 January 1955, New York; released 1955 on EmArcy MG 36005; string arrangements by Neal Hefti; full 12-track listing with durations and composers; personnel (Brown trumpet, Richie Powell piano, Max Roach drums, George Morrow double bass, Barry Galbraith guitar, Neal Hefti arranger/conductor, uncredited string nonet); review ratings AllMusic 3/5, Penguin Guide 3.5/4, Rolling Stone Jazz & Blues Album Guide 3/5; Yanow's AllMusic review quoted in full and Chris May's All About Jazz review quoted",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Clifford_Brown_with_Strings"
+    },
+    "S2": {
+      "title": "AllMusic album page and review - Clifford Brown with Strings (mw0000602972): release 1955, duration 40:06, styles Hard Bop / Bop / Jazz Instrument / Trumpet Jazz, recording date 18-20 January 1955, recording location 'New York, NY', twelve-track listing",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/clifford-brown-with-strings-mw0000602972"
+    },
+    "S3": {
+      "title": "jazzdisco.org Clifford Brown catalog (after Tom Lord): Clifford Brown With Strings, EmArcy MG-36005, 1955 - personnel Clifford Brown trumpet, Richie Powell piano, Barry Galbraith guitar, George Morrow bass, Max Roach drums, 6 violins, 2 violas, 1 cello, Neal Hefti arranger/conductor; sessions at Fine Sound, NYC on 18, 19 and 20 January 1955 with matrix numbers and exact track assignments per date",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/clifford-brown/catalog/"
+    },
+    "S4": {
+      "title": "microgroove.jp Mercury Records Collection, EmArcy MG-36005 (personnel, dates and master numbers confirmed against Ruppli and Novitsky, 'The Mercury Labels - A Discography', Greenwood Press 1993): 'Recorded at Fine Sound Studios, New York City on January 18, 1955' (A-1, A-3, B-4, B-5); 19 January 1955 (A-2, A-5, B-2, B-3); 20 January 1955 (A-4, A-6, B-1, B-6); 6 violins, 2 violas, 1 violoncello, Neal Hefti arranger and conductor",
+      "type": "label-discography",
+      "url": "https://microgroove.jp/mercury/MG36005.shtml"
+    },
+    "S5": {
+      "title": "Discogs master 269219 (Clifford Brown - Clifford Brown With Strings, EmArcy MG 36005, US 1955): credits George Morrow bass, Neal Hefti conductor (strings), Max Roach drums, Barry Galbraith guitar, Richie Powell piano, Clifford Brown trumpet; style Bop; year 1955",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/269219-Clifford-Brown-Clifford-Brown-With-Strings"
+    },
+    "S6": {
+      "title": "iTunes Search API lookup: collectionId 1440921268, 'Clifford Brown with Strings', Clifford Brown, 12 tracks, (P) 1998 The Verve Music Group",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Clifford+Brown+with+Strings&entity=album"
+    },
+    "S7": {
+      "title": "MusicBrainz release group 535caf00-b9c8-3a2a-91aa-a3ebe9dedb70 (from the Wikipedia authority-control record) and Cover Art Archive front image for the group (release 2d9ef2f0-7371-3562-beb7-32f961d7a7e7)",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/535caf00-b9c8-3a2a-91aa-a3ebe9dedb70"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1955-01-18",
+      "1955-01-19",
+      "1955-01-20"
+    ],
+    "multi_session": true,
+    "studio": "Fine Sound Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1955-01-18",
+        "site_raw": "Fine Sound Studios, New York City",
+        "site_slug": "fine-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1955-01-19",
+        "site_raw": "Fine Sound Studios, New York City",
+        "site_slug": "fine-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1955-01-20",
+        "site_raw": "Fine Sound Studios, New York City",
+        "site_slug": "fine-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S4"
+      }
+    ],
+    "producer": null,
+    "engineer": null,
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Clifford Brown",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-01-18",
+          "1955-01-19",
+          "1955-01-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [
+          "Brownie"
+        ],
+        "notes": "Leader; plays the melody throughout, with short improvisations, per the AllMusic review (S1, S2)."
+      },
+      {
+        "name": "Richie Powell",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-01-18",
+          "1955-01-19",
+          "1955-01-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Bud Powell's younger brother; a member of the Brown-Roach quintet."
+      },
+      {
+        "name": "Barry Galbraith",
+        "instrument": "guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-01-18",
+          "1955-01-19",
+          "1955-01-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Studio guitarist added to the quintet for these dates (S1, S3, S4, S5)."
+      },
+      {
+        "name": "George Morrow",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-01-18",
+          "1955-01-19",
+          "1955-01-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Max Roach",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-01-18",
+          "1955-01-19",
+          "1955-01-20"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Yesterdays",
+        "track_number": 1,
+        "side": "A",
+        "duration": "2:59",
+        "session_date": "1955-01-18",
+        "composers": [
+          "Jerome Kern",
+          "Otto Harbach"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Laura",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:26",
+        "session_date": "1955-01-19",
+        "composers": [
+          "David Raksin",
+          "Johnny Mercer"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "What's New?",
+        "track_number": 3,
+        "side": "A",
+        "duration": "3:23",
+        "session_date": "1955-01-18",
+        "composers": [
+          "Bob Haggart",
+          "Johnny Burke"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Blue Moon",
+        "track_number": 4,
+        "side": "A",
+        "duration": "3:13",
+        "session_date": "1955-01-20",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Can't Help Lovin' Dat Man",
+        "track_number": 5,
+        "side": "A",
+        "duration": "3:43",
+        "session_date": "1955-01-19",
+        "composers": [
+          "Jerome Kern",
+          "Oscar Hammerstein II"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Embraceable You",
+        "track_number": 6,
+        "side": "A",
+        "duration": "3:00",
+        "session_date": "1955-01-20",
+        "composers": [
+          "George Gershwin",
+          "Ira Gershwin"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Willow Weep for Me",
+        "track_number": 7,
+        "side": "B",
+        "duration": "3:24",
+        "session_date": "1955-01-20",
+        "composers": [
+          "Ann Ronell"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Memories of You",
+        "track_number": 8,
+        "side": "B",
+        "duration": "3:31",
+        "session_date": "1955-01-19",
+        "composers": [
+          "Eubie Blake",
+          "Andy Razaf"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Smoke Gets in Your Eyes",
+        "track_number": 9,
+        "side": "B",
+        "duration": "3:14",
+        "session_date": "1955-01-19",
+        "composers": [
+          "Jerome Kern",
+          "Otto Harbach"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Portrait of Jenny",
+        "track_number": 10,
+        "side": "B",
+        "duration": "3:24",
+        "session_date": "1955-01-18",
+        "composers": [
+          "J. Russel Robinson",
+          "Gordon Burdge"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Where or When",
+        "track_number": 11,
+        "side": "B",
+        "duration": "3:26",
+        "session_date": "1955-01-18",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Stardust",
+        "track_number": 12,
+        "side": "B",
+        "duration": "3:23",
+        "session_date": "1955-01-20",
+        "composers": [
+          "Hoagy Carmichael",
+          "Mitchell Parish"
+        ],
+        "personnel": [
+          "Clifford Brown",
+          "Richie Powell",
+          "Barry Galbraith",
+          "George Morrow",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "535caf00-b9c8-3a2a-91aa-a3ebe9dedb70",
+    "apple_album_id": "1440921268",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/535caf00-b9c8-3a2a-91aa-a3ebe9dedb70/front",
+        "is_original_cover": null,
+        "epistemic": "obs",
+        "notes": "Front image confirmed present for the release group (served from release 2d9ef2f0-7371-3562-beb7-32f961d7a7e7); whether the scan is the 1955 EmArcy sleeve rather than a later Verve CD cover is not established."
+      }
+    ],
+    "notes": "Three sessions, all at Fine Sound Studios, New York City: 18 January (A1 Yesterdays, A3 What's New, B4 Portrait of Jenny, B5 Where or When), 19 January (A2 Laura, A5 Can't Help Lovin' Dat Man, B2 Memories of You, B3 Smoke Gets in Your Eyes), 20 January (A4 Blue Moon, A6 Embraceable You, B1 Willow Weep for Me, B6 Stardust) - assignments per S3 and S4, which agree matrix number for matrix number (11116-11127). Studio and dates are documented by S4 (Ruppli's Mercury Labels discography) and S3; AllMusic gives only 'New York, NY' (S2) and Wikipedia only 'New York, NY' (S1), so the room rests on the two sessionographies and is marked obs on that basis. Neal Hefti wrote and conducted the arrangements for an uncredited string nonet - 6 violins, 2 violas, 1 cello (S1, S3, S4); no source consulted names the individual string players, so no string personnel rows exist and Hefti carries no performer row (arranger/conductor is not a personnel-contract instrument). Producer and engineer are null: no source consulted states either for these EmArcy dates, and nothing is inferred from the label's habits. Track title variants worth naming: 'Portrait of Jenny' is printed 'Portrait Of Jennie' in S3, and 'What's New?' appears as 'What's New' in S3 and S5. Sides follow the original LP matrix layout in S4 (A1-A6, B1-B6). Durations are Wikipedia's (S1); AllMusic total 40:06 agrees."
+  },
+  "ballot": {
+    "album": "Clifford Brown — Clifford Brown with Strings (1955)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "This is a defining showcase for Brown's ballad voice: his tone, melodic shaping, and lyrical concentration offer an immediately accessible lesson in why his trumpet playing matters. Chris May's description of it as among the most beautiful jazz recordings with strings supports that discovery case, while Penguin's 3.5/4 supplies substantial critical endorsement (S1). The documented Powell–Morrow–Roach rhythm section, supplemented by Barry Galbraith under Neal Hefti's string arrangements, connects the orchestral setting directly to Brown's working musical world (S3, S4); its relationship to Charlie Parker with Strings gives it a persuasive place in the bebop-to-hard-bop ballad lineage.",
+    "case_against": "The strongest rubric signal—independent canonical consensus—is not established: AllMusic and Rolling Stone award 3/5, and Scott Yanow argues that Hefti's arrangements border on 'muzak,' with Brown's tone the principal attraction (S1, S2). Twelve roughly three-minute standards, largely melody statements with brief improvisations, constrain both Brown's solo development and the rhythm section's conversational possibilities. The resulting record may be an exceptional demonstration of instrumental beauty without being a load-bearing statement of the post-bebop tradition; resemblance to Parker's strings project alone does not establish consequential influence.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John consider this through a focused listening session, weighing whether Brown's distinctive ballad expression makes the orchestral setting canon-worthy despite its limited improvisational scope and divided reception.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

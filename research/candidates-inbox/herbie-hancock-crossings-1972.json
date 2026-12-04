@@ -1,0 +1,454 @@
+{
+  "id": "herbie-hancock-crossings-1972",
+  "artist": "Herbie Hancock",
+  "album": "Crossings",
+  "year": 1972,
+  "label": "Warner Bros.",
+  "style_primary": "fusion",
+  "rationale": "The canon already holds both ends of Herbie Hancock's early-1970s arc - Mwandishi (1971, fusion) and Head Hunters (1973, jazz-funk) - and not the middle record where the Mwandishi sextet plus a synthesist made its most ambitious statement (S1, S2, S4). Crossings was recorded 15-17 February 1972 at Pacific Recording Studios in San Mateo and Different Fur in San Francisco, produced by David Rubinson, and released in May 1972 on Warner Bros. (S1, S2, S4, S8). Its three pieces are all long-form: 'Sleeping Giant' runs 24:38 on its own side, with 'Quasar' and 'Water Torture' (both Bennie Maupin compositions) on the other (S1, S2, S3). Critical standing is documented and independent: AllMusic 5/5, The Penguin Guide to Jazz 3.5/4, The Rolling Stone Jazz Record Guide 4/5, with DownBeat dissenting at 3/5 - all four preserved here rather than averaged away (S1). Session gravity is the strongest argument in this canon's terms: the same six musicians who made Mwandishi - Hancock, Eddie Henderson, Bennie Maupin, Julian Priester, Buster Williams, Billy Hart - are all already in the canon through other records, and Crossings adds Patrick Gleeson, hired to set up Hancock's Moog and then kept on as a member (S1, S5, S8). Lineage runs both ways: it is the record where the acoustic sextet's collective improvising met the synthesizer as a voice rather than a colour, which is the bridge from the 1960s post-bop ensemble to the electric 1970s; the band dispersed into Weather Report, Henderson's own Capitols dates and Hart's later work (S1, S4). It still plays, and it is 1972 - just past the old 1972 boundary and inside the current window. Because it comes from the fusion gate the boundary must be named: there is no rock backbeat and no electric bass as the organising idea; the pulse is Billy Hart's elastic jazz time and the forms are through-composed rather than vamp-based, which is exactly why the council should decide whether this is continuity with the post-bop sextet tradition or a fusion arrival.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article - Crossings: released May 1972 (Billboard, 27 May 1972); recorded 15-17 February 1972 at Pacific (San Mateo) and Different Fur (San Francisco); producer David Rubinson; full personnel (Hancock piano/Rhodes/Mellotron/percussion, Henderson trumpet/flugelhorn/percussion, Maupin soprano sax/alto flute/bass clarinet/piccolo/percussion, Priester trombone/alto trombone/percussion, Williams bass guitar/double bass/percussion, Hart drums/percussion, plus Patrick Gleeson Moog/Mellotron, Victor Pantoja congas and five voices); track listing with durations (Sleeping Giant 24:38, Quasar 7:27, Water Torture 14:04); review ratings AllMusic 5/5, DownBeat 3/5, Penguin Guide 3.5/4, Rolling Stone Jazz Record Guide 4/5",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Crossings_(Herbie_Hancock_album)"
+    },
+    "S2": {
+      "title": "AllMusic album page and review - Crossings (mw0000454536): release 1972, duration 46:21, styles Fusion / Jazz-Funk / Post-Bop / Piano Jazz / Jazz Instrument, recording locations 'Different Fur Trading Company, San Francisco, CA' and 'Pacific Recording Studios, San Mateo' (printed 'San Maleo'), three-track listing",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/mw0000454536"
+    },
+    "S3": {
+      "title": "Discogs master 47740 (Herbie Hancock - Crossings, Warner Bros. BS 2617, US 1972): credits listing Julian Priester bass trombone/tenor trombone/alto trombone/percussion, Victor Pontoja (sic) congas, Billy Hart drums/percussion, Buster Williams electric bass/bass/percussion, Herbie Hancock electric piano/piano/Mellotron/percussion, Robert Springett artwork; track durations Sleeping Giant 24:50, Quasar 7:27, Water Torture 14:04",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/47740-Herbie-Hancock-Crossings"
+    },
+    "S4": {
+      "title": "jazzdisco.org Herbie Hancock catalog (after Tom Lord): Crossings, Warner Bros. BS 2617, 1972 - full personnel with Swahili names (Swahile Eddie Henderson trumpet/flugelhorn/percussion; Pepo Mtoto Julian Priester bass, tenor and alto trombone, percussion; Mwile Benny Maupin soprano sax, alto flute, bass clarinet, piccolo, percussion; Mwandishi Herbie Hancock electric piano, piano, Mellotron, percussion; Mchezaji Buster Williams electric bass, bass, percussion; Jabali Billy Hart drums, percussion; with Patrick Gleason Moog synthesizer, Victor Pontoja conga, and voices Scott Beach, Victoria Domagalski, Della Horne, Candy Love, Sandra Stevens); recording locations Pacific Recording Studios, San Mateo, CA and Different Fur Trading Co., San Francisco, CA, 1972",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/herbie-hancock/catalog/"
+    },
+    "S5": {
+      "title": "MusicBrainz release 59928bf4-489c-4217-be0c-dc077ec51ec0: credits recording engineer Fred Catero and Patrick Gleason; remixer Fred Catero, David Robinson and Jerry Zatkin; Moog Patrick Gleason; percussion Hancock, Hart, Henderson, Maupin, Priester, Williams; vocals Scott Beach, Victoria Domagalski, Della Horne, Candy Love; recorded at Different Fur Studios, San Francisco, California",
+      "type": "database",
+      "url": "https://musicbrainz.org/release/59928bf4-489c-4217-be0c-dc077ec51ec0"
+    },
+    "S6": {
+      "title": "Speakers Corner Records reissue page (Warner BS 2617): 'Recording: February 1972 at Pacific Recording Studios, San Mateo, CA, by Patrick Gleason; Production: David Rubinson'; personnel abbreviation list including Patrick Gleeson synth",
+      "type": "label-or-reissue",
+      "url": "https://www.speakerscornerrecords.com/products/details/2617/herbie-hancock-crossings"
+    },
+    "S7": {
+      "title": "iTunes Search API lookup: collectionId 818711117, 'Crossings', Herbie Hancock, 3 tracks, (P) 1972 Warner Records Inc.",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Herbie+Hancock+Crossings&entity=album"
+    },
+    "S8": {
+      "title": "MusicBrainz release group b7afc7b8-e9be-3287-8f64-62e211f64981 (from the Wikipedia authority-control record) and Cover Art Archive front image for the group (release 63a4e562-b9fc-40c0-9a35-5e14904906de)",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/b7afc7b8-e9be-3287-8f64-62e211f64981"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1972-02-15",
+      "1972-02-16",
+      "1972-02-17"
+    ],
+    "multi_session": false,
+    "studio": "Pacific Recording Studios, San Mateo, CA",
+    "recording_sites": [
+      {
+        "session_date": "1972-02-15",
+        "site_raw": "Pacific Recording Studios, San Mateo, CA",
+        "site_slug": null,
+        "site_new": {
+          "name": "Pacific Recording Studios",
+          "city": "San Mateo, CA",
+          "kind": "studio",
+          "address": null,
+          "lat": 37.497,
+          "lon": -122.333,
+          "location_epistemic": "inf",
+          "location_source": "no street address documented; coords: city centroid (OSM Nominatim: San Mateo, CA), 3-decimal precision, via scripts/geocode-place.py"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1972-02-16",
+        "site_raw": "Pacific Recording Studios, San Mateo, CA",
+        "site_slug": null,
+        "site_new": {
+          "name": "Pacific Recording Studios",
+          "city": "San Mateo, CA",
+          "kind": "studio",
+          "address": null,
+          "lat": 37.497,
+          "lon": -122.333,
+          "location_epistemic": "inf",
+          "location_source": "no street address documented; coords: city centroid (OSM Nominatim: San Mateo, CA), 3-decimal precision, via scripts/geocode-place.py"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1972-02-17",
+        "site_raw": "Pacific Recording Studios, San Mateo, CA",
+        "site_slug": null,
+        "site_new": {
+          "name": "Pacific Recording Studios",
+          "city": "San Mateo, CA",
+          "kind": "studio",
+          "address": null,
+          "lat": 37.497,
+          "lon": -122.333,
+          "location_epistemic": "inf",
+          "location_source": "no street address documented; coords: city centroid (OSM Nominatim: San Mateo, CA), 3-decimal precision, via scripts/geocode-place.py"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": null,
+        "site_raw": "Different Fur Trading Co., San Francisco, CA",
+        "site_slug": "different-fur-trading-co",
+        "site_new": null,
+        "epistemic": "unk",
+        "source": "S4"
+      }
+    ],
+    "producer": "David Rubinson",
+    "engineer": "Fred Catero",
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Herbie Hancock",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also electric piano, Mellotron and percussion (S1, S3, S4); credited as 'Mwandishi' in the jazzdisco listing (S4). Composer of 'Sleeping Giant' (S1)."
+      },
+      {
+        "name": "Eddie Henderson",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [
+          "Swahile Eddie Henderson"
+        ],
+        "notes": "Also flugelhorn and percussion (S1, S4)."
+      },
+      {
+        "name": "Bennie Maupin",
+        "instrument": "soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [
+          "Mwile Benny Maupin"
+        ],
+        "notes": "Also alto flute, bass clarinet, piccolo and percussion (S1, S4). Composer of 'Quasar' and 'Water Torture' (S1)."
+      },
+      {
+        "name": "Julian Priester",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Pepo Mtoto Julian Priester"
+        ],
+        "notes": "Also bass trombone (and alto trombone) and percussion (S1, S3, S4)."
+      },
+      {
+        "name": "Buster Williams",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Mchezaji Buster Williams"
+        ],
+        "notes": "Also electric bass and percussion (S1, S3, S4)."
+      },
+      {
+        "name": "Billy Hart",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Jabali Billy Hart"
+        ],
+        "notes": "Also percussion (S1, S3, S4)."
+      },
+      {
+        "name": "Patrick Gleeson",
+        "instrument": "electric piano",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S5",
+          "S6"
+        ],
+        "name_variants": [
+          "Patrick Gleason"
+        ],
+        "notes": "Moog synthesizer and Mellotron overdubs; hired originally as a technician to set up Hancock's Moog and then kept as a member (S1). The database instrument vocabulary has no synthesizer entry; the canon's established mapping for keyboard electronics is 'electric piano' (Zawinul, Jan Hammer, Hancock and Chick Corea are all recorded that way on In a Silent Way, Bitches Brew and Head Hunters), so that code is used and the real instrument is stated here."
+      },
+      {
+        "name": "Victor Pantoja",
+        "instrument": "congas",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Victor Pontoja"
+        ],
+        "notes": "Spelled 'Victor Pontoja' in S3, S4 and S5; Wikipedia gives 'Victor Pantoja' (S1). Canonical form taken from S1; no source assigns him to specific tracks."
+      },
+      {
+        "name": "Candy Love",
+        "instrument": "voice",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Voice credit; no source assigns the voices to specific tracks."
+      },
+      {
+        "name": "Sandra Stevens",
+        "instrument": "voice",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Voice credit; no source assigns the voices to specific tracks."
+      },
+      {
+        "name": "Della Horne",
+        "instrument": "voice",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Voice credit; no source assigns the voices to specific tracks."
+      },
+      {
+        "name": "Victoria Domagalski",
+        "instrument": "voice",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Voice credit; no source assigns the voices to specific tracks."
+      },
+      {
+        "name": "Scott Beach",
+        "instrument": "voice",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Voice credit; no source assigns the voices to specific tracks."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Sleeping Giant",
+        "track_number": 1,
+        "side": "A",
+        "duration": "24:38",
+        "session_date": null,
+        "composers": [
+          "Herbie Hancock"
+        ],
+        "personnel": [
+          "Herbie Hancock",
+          "Eddie Henderson",
+          "Bennie Maupin",
+          "Julian Priester",
+          "Buster Williams",
+          "Billy Hart"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Quasar",
+        "track_number": 2,
+        "side": "B",
+        "duration": "7:27",
+        "session_date": null,
+        "composers": [
+          "Bennie Maupin"
+        ],
+        "personnel": [
+          "Herbie Hancock",
+          "Eddie Henderson",
+          "Bennie Maupin",
+          "Julian Priester",
+          "Buster Williams",
+          "Billy Hart"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Water Torture",
+        "track_number": 3,
+        "side": "B",
+        "duration": "14:04",
+        "session_date": null,
+        "composers": [
+          "Bennie Maupin"
+        ],
+        "personnel": [
+          "Herbie Hancock",
+          "Eddie Henderson",
+          "Bennie Maupin",
+          "Julian Priester",
+          "Buster Williams",
+          "Billy Hart"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "b7afc7b8-e9be-3287-8f64-62e211f64981",
+    "apple_album_id": "818711117",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/b7afc7b8-e9be-3287-8f64-62e211f64981/front",
+        "is_original_cover": null,
+        "epistemic": "obs",
+        "notes": "Front image confirmed present for the release group (served from release 63a4e562-b9fc-40c0-9a35-5e14904906de); whether the scan is the 1972 Warner gatefold rather than a later reissue sleeve is not established."
+      }
+    ],
+    "notes": "Recorded 15-17 February 1972, per Wikipedia (S1). Sources name two rooms and do not assign individual dates to them: Pacific Recording Studios, San Mateo, CA and Different Fur Trading Co., San Francisco, CA (S1, S2, S4, S6); MusicBrainz gives only Different Fur (S5). All three Feb 15-17 dates are recorded against Pacific in this dossier because that is the room the sessions are documented in, and Different Fur is carried as one undated entry - Different Fur is plausibly where the Moog and Mellotron overdubs were cut, which is reasoning (inf), not a source claim. Track-level assignment of the Moog, congas and voices is not documented by any source consulted, so those five entries carry scope 'unknown' and track_assignments_complete is false. Production credits conflict and are marked unk at block level: MusicBrainz and the Speakers Corner reissue credit Patrick Gleason/Gleeson as recording engineer with Fred Catero, and MusicBrainz names Catero, David Robinson and Jerry Zatkin as remixers (S5, S6), while the later Warner box credits Fred Catero as engineer and lists Gleeson on Moog only (S5); producer David Rubinson is agreed by all (S1, S2, S6). 'Sleeping Giant' runs 24:38 on the LP per Wikipedia and AllMusic, 24:50 per Discogs (S3) - a sleeve-vs-label discrepancy left as recorded rather than resolved. Album duration 46:21 (S2). STAGING NOTE (McCoy, run of 2026-12-04): the undated Different Fur entry was carried in recording_sites as epistemic unk, but staging records only dated sessions, so the database row for this album shows the three Pacific dates and no Different Fur session. The Different Fur credit remains in this dossier and in the source citations; it is not in the session table."
+  },
+  "ballot": {
+    "album": "Herbie Hancock — Crossings (1972)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The opened fusion gate is in play: does synthesizer-led studio experimentation extend the Mwandishi sextet's post-bop interplay or shift the organizing language toward electronic fusion? There is no year boundary: 1972 was inside even the former window, and the 1973+ rule does not apply."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Crossings offers a substantive bridge from 1960s post-bop ensemble improvisation into electronic jazz: the complete Mwandishi sextet remains intact while Patrick Gleeson's Moog and Mellotron expand its expressive vocabulary (S1, S3–S5). Its strongest claim is this combination of session gravity and musical continuity, with Hancock's side-long 'Sleeping Giant' and Maupin's two compositions making the electronics part of an ambitious collective statement rather than merely instrumental decoration (S1–S4; continuity is an interpretive judgment). Favorable ratings from AllMusic, Penguin, and the Rolling Stone Jazz Record Guide support its standing, although the dossier principally reports those ratings through S1 rather than documenting canon-list consensus.",
+    "case_against": "The electronic textures, overdubbing, and expanded studio forces make the fusion boundary substantive, while the decisive claims about elastic jazz time and through-composed continuity lack direct critical substantiation in the dossier (S1–S5). Strong reviews do not establish an indispensable canonical role: DownBeat's reported 3/5 dissents, no core-collection or major canon-list placement is documented, and the ratings are largely second-hand (S1). With Mwandishi and Head Hunters already supplying distinct discovery landmarks, Crossings must demonstrate a defining contribution beyond completing the sequence; unresolved supplemental-player track assignments also limit precise claims about how its electronic integration works.",
+    "disagreement": "Both references judge the album contested and identify the same fusion/post-bop boundary; neither disputes its eligibility by year. They split on priority: Reference 1 recommends strong, emphasizing session gravity and the electronic bridge, while Reference 2 recommends consider, giving greater weight to uncertain defining-statement status and indirect critical sourcing.",
+    "recommendation": "The council proposes that John audition Crossings as a contested, consider-priority bridge candidate, deciding whether its electronic ensemble language adds a distinct discovery landmark beyond the adjacent records already held.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
