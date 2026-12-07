@@ -3,7 +3,7 @@
 Semantic search over A Jazz Canon (albums + people).
 
 Embeds the query with the SAME model that built the stored vectors
-(nomic-embed-text, 768-dim, via the vps4 Ollama tunnel) and ranks by
+(nomic-embed-text, 768-dim, via Ollama on vps4-storage) and ranks by
 cosine similarity against the HNSW-indexed embedding columns.
 
 Usage (from repo root, or anywhere with JAZZCANON_DB_URL set):
@@ -23,7 +23,7 @@ from pathlib import Path
 
 import psycopg2
 
-OLLAMA_URL = "http://172.18.0.1:11435/api/embeddings"
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://vps4-storage:11434/api/embeddings")
 MODEL = "nomic-embed-text"
 
 

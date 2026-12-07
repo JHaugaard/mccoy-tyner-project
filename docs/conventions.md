@@ -151,8 +151,9 @@ per `config/gather-mission.md`, the canon-council attaches a ballot, and
 ## Environment
 
 - **vps8** — Postgres 5433 (system of record), Hermes, Honcho, Syncthing, Caddy
-- **vps4** — Ollama, reached from vps8 at `172.18.0.1:11435`. Embeddings are
-  `nomic-embed-text` (768-dim) via `scripts/embed.py`, which runs as the `postgres` OS user.
+- **vps4** — Ollama, reached directly from vps8 over Tailscale at `http://vps4-storage:11434`
+  (override via `OLLAMA_URL`). Embeddings are `nomic-embed-text` (768-dim) via
+  `.venv/bin/python3 scripts/embed.py` using `_jazzcanon_app` (`JAZZCANON_APP_DB_URL`).
 - **Deploy target** — Cloudflare Pages via `scripts/ship.sh` (wrangler, not git). vps2 is no
   longer in this project's path.
 - **Secrets** — `.env.local` (gitignored); template in `.env.example`

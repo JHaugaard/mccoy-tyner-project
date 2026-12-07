@@ -8,14 +8,16 @@ Populates:
 
 Builds HNSW indexes after (they exist already; this just ensures up-to-date stats).
 
-Run as postgres user:
-  cp scripts/embed.py /tmp/ && chmod 644 /tmp/embed.py
-  sudo -u postgres /tmp/pg-venv/bin/python3 /tmp/embed.py [--dry-run]
+Run via the repo venv (connects via JAZZCANON_APP_DB_URL / .env.local):
+  .venv/bin/python3 scripts/embed.py [--dry-run]
 
 Idempotent: skips records where embedding IS NOT NULL (unless --force).
+Note: ANALYZE at the end is a harmless no-op under _jazzcanon_app (table owner
+is _jazzcanon_role); Postgres autovacuum updates stats automatically, or the
+table owner/postgres user can run ANALYZE manually.
 
 Targeted regeneration:
-  ... /tmp/embed.py --only-ids <album-id> [<album-id> ...]
+  .venv/bin/python3 scripts/embed.py --only-ids <album-id> [<album-id> ...]
 
   Re-embeds exactly those albums regardless of null-ness, and skips persons
   entirely. Use this after a content change to a handful of albums — --force
@@ -31,10 +33,12 @@ this script does not read it — see docs/follow-ups.md.
 """
 
 import json
+import os
 import sys
 import time
 import urllib.request
 import urllib.error
+from pathlib import Path
 import psycopg2
 
 DRY_RUN = "--dry-run" in sys.argv
@@ -51,10 +55,24 @@ if "--only-ids" in sys.argv:
     if FORCE:
         print("✗ --only-ids and --force are mutually exclusive", file=sys.stderr)
         sys.exit(1)
-OLLAMA_URL = "http://172.18.0.1:11435/api/embeddings"
+
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://vps4-storage:11434/api/embeddings")
 MODEL = "nomic-embed-text"
 
-conn = psycopg2.connect(host="/var/run/postgresql", port=5433, dbname="postgres", user="postgres")
+
+def db_url():
+    url = os.environ.get("JAZZCANON_APP_DB_URL")
+    if url:
+        return url
+    env = Path(__file__).resolve().parent.parent / ".env.local"
+    if env.exists():
+        for line in env.read_text().splitlines():
+            if line.startswith("JAZZCANON_APP_DB_URL="):
+                return line.split("=", 1)[1].strip().strip("'\"")
+    sys.exit("JAZZCANON_APP_DB_URL not set and .env.local not found")
+
+
+conn = psycopg2.connect(db_url())
 cur = conn.cursor()
 
 
@@ -217,6 +235,8 @@ if not DRY_RUN and (album_ok > 0 or person_ok > 0):
     cur.execute("ANALYZE _jazzcanon.album")
     cur.execute("ANALYZE _jazzcanon.person")
     conn.commit()
+    for notice in conn.notices:
+        print(f"  [pg] {notice.strip()}")
     print("Done.")
 
 if DRY_RUN:

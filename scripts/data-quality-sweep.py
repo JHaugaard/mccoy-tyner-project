@@ -7,12 +7,13 @@ Run as:
 """
 
 import difflib
+import os
 import re
 import json
 import urllib.request
 import psycopg2
 
-OLLAMA_URL = "http://172.18.0.1:11435/api/embeddings"
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://vps4-storage:11434/api/embeddings")
 OLLAMA_MODEL = "nomic-embed-text"
 
 
