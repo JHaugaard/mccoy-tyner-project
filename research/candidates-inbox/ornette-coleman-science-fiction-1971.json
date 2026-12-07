@@ -1,0 +1,544 @@
+{
+  "id": "ornette-coleman-science-fiction-1971",
+  "artist": "Ornette Coleman",
+  "album": "Science Fiction",
+  "year": 1971,
+  "label": "Columbia",
+  "apple_album_id": null,
+  "musicbrainz_release_group_mbid": "1f5ce9a4-6186-34d3-9424-475d7952a222",
+  "cover_art_url": "https://coverartarchive.org/release/705c372a-b045-40a4-93e0-72954d24ccdd/26557769215.jpg",
+  "style_primary": "free-jazz",
+  "style_tags": [
+    "avant-garde-jazz"
+  ],
+  "rationale": "Ornette Coleman's Columbia debut and the record that ended his late-1960s drift — three 1971 sessions at Columbia's Studio E that reunite the Atlantic-era quartet (Don Cherry on pocket trumpet, Haden, Higgins on 'Civilization Day' and 'Street Woman') with his working band of the moment (Redman, Blackwell) and add two trumpeters and a singer he had never used before (S1, S3, S4). The consensus is unusually broad for an avant-garde record: AllMusic five stars, with Steve Huey calling it Coleman's 'creative rebirth'; DownBeat five; The Rolling Stone Jazz Record Guide five; Pitchfork 9.5 in a 2024 retrospective (S1, S2). The bridge test is where this record earns its place, and it is the argument the rubric asks for at an opened gate: this is the meeting point of Coleman's past (the singable, blues-rooted melodic language of the Atlantic years) and his future (the electric, globally inflected music of 'Rock the Clock', with Redman on musette and Haden's bass through a wah-wah pedal), which is the road that runs on to the spiritual-jazz and loft-jazz records already in this canon (S2, S3). Against: it is free jazz, John has said the idiom does not yet resonate for him, and the title track — a septet blowout over David Henderson's echoed poetry — is the hardest listening on the programme (S2). Tier it as scope_call or contested and let him rule; the boundary is what is in question here, not the quality.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Science Fiction (Ornette Coleman album) — recorded 9, 10 September and 13 October 1971 at Columbia Studio E, New York; released February 1972 on Columbia; track listing with durations (What Reason Could I Give? 3:06, Civilization Day 6:04, Street Woman 4:50, Science Fiction 5:03, Rock the Clock 3:16, All My Life 3:56, Law Years 5:22, The Jungle Is a Skyscraper 5:26) and the per-date track mapping (2,3,7,8 on 9 Sept; 4 on 10 Sept; 1,5,6 on 13 Oct); personnel with track numbers; ratings table AllMusic 5, DownBeat 5, Rolling Stone Jazz Record Guide 5, Pitchfork 9.5/10; MusicBrainz release-group ID",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Science_Fiction_(Ornette_Coleman_album)"
+    },
+    "S2": {
+      "title": "AllMusic: Ornette Coleman — Science Fiction (mw0000537516) — release date February 1971, duration 37:03, styles Avant-Garde Jazz and Free Funk, recording date given as 9-13 September 1971 (conflicts with S1's October session — see notes); Steve Huey review, 5 stars, quoting 'creative rebirth ... a meeting ground between Coleman's past and future'",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/science-fiction-mw0000537516"
+    },
+    "S3": {
+      "title": "Discogs: Ornette Coleman — Science Fiction, release 1545635 (Columbia KC 31061, US 1972, Santa Maria pressing) — full per-track credits: A1 What Reason Could I Give (Coleman, Haden, Higgins+Blackwell, Redman, Fornarotto, Schwarz, Puthli), A2 Civilization Day and A3 Street Woman (Coleman, Haden, Higgins, Cherry pocket trumpet), A4 Science Fiction (Coleman, Haden, Higgins+Blackwell, Redman, Bradford, Cherry, David Henderson poet), B1 Rock the Clock (Coleman trumpet/violin, Redman tenor/musette, Haden, Blackwell), B2 All My Life, B3 Law Years, B4 The Jungle Is a Skyscraper; production credits James Jordan producer, Stan Tonkel engineer, Russ Payne mixing, Ed Lee cover design, Robert Amft photography, Bob Palmer liner notes",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1545635-Ornette-Coleman-Science-Fiction"
+    },
+    "S4": {
+      "title": "JazzDisco: Ornette Coleman catalog, Columbia KC 31061 — session sheet for the 1971 sextet sessions (Coleman alto sax; Dewey Redman tenor sax; Charlie Haden bass; Ed Blackwell drums, with Don Cherry pocket trumpet, Billy Higgins drums, Bobby Bradford trumpet) and the Columbia Studios, NYC session dates",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/ornette-coleman/catalog/"
+    },
+    "S5": {
+      "title": "Apple Music / iTunes Search API: the only current streaming edition of these sessions is 'The Complete Science Fiction Sessions' (collectionId 157384509, 19 tracks, ℗ Originally Recorded 1971, Originally Released 1972, 1982) — the eight-track 1972 LP is not offered separately, so no apple_album_id for the album itself is recorded",
+      "type": "metadata",
+      "url": "https://music.apple.com/us/album/the-complete-science-fiction-sessions/157384509"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1971-09-09",
+      "1971-09-10",
+      "1971-10-13"
+    ],
+    "multi_session": true,
+    "studio": "Columbia Studio E (CBS Studios, 49 East 52nd Street), New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1971-09-09",
+        "site_raw": "Columbia Studio E, New York",
+        "site_slug": "cbs-studios-new-york",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1971-09-10",
+        "site_raw": "Columbia Studio E, New York",
+        "site_slug": "cbs-studios-new-york",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1971-10-13",
+        "site_raw": "Columbia Studio E, New York",
+        "site_slug": "cbs-studios-new-york",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "James Jordan",
+    "engineer": "Stan Tonkel",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Ornette Coleman",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10",
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also trumpet and violin on 'Rock the Clock' (S3 credits him Trumpet, Violin on B1; S1 lists trumpet and violin among his instruments). Composer of all eight pieces."
+      },
+      {
+        "name": "Don Cherry",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          2,
+          3,
+          4
+        ],
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Pocket trumpet — not a taxonomy term, recorded as 'trumpet' with the doubling flagged here. 'Civilization Day', 'Street Woman' (9 Sept) and 'Science Fiction' (10 Sept)."
+      },
+      {
+        "name": "Bobby Bradford",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          4,
+          7,
+          8
+        ],
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "'Science Fiction' (10 Sept), 'Law Years' and 'The Jungle Is a Skyscraper' (9 Sept)."
+      },
+      {
+        "name": "Carmine Fornarotto",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          6
+        ],
+        "session_dates": [
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [
+          "Carmon Fornarotto"
+        ],
+        "notes": "Discogs (S3) spells the name 'Carmon Fornarotto' and links the same artist page as S1's 'Carmine Fornarotto'. 'What Reason Could I Give?' and 'All My Life'."
+      },
+      {
+        "name": "Gerard Schwarz",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          6
+        ],
+        "session_dates": [
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [
+          "Gerard Schwarg"
+        ],
+        "notes": "Discogs (S3) prints 'Gerard Schwarg' and links the same Gerard Schwarz artist page; S1 gives the correct spelling. 'What Reason Could I Give?' and 'All My Life'."
+      },
+      {
+        "name": "Dewey Redman",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10",
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also plays the musette (an Arabic double-reed instrument, outside the taxonomy) on 'Rock the Clock', per S3's 'Suona [Musette]' credit."
+      },
+      {
+        "name": "Charlie Haden",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10",
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S1 notes electric double bass with wah-wah pedal; S3's per-track credits put the amplified wah-wah bass on 'Rock the Clock' specifically."
+      },
+      {
+        "name": "Billy Higgins",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10",
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Absent from 'Rock the Clock', 'Law Years' and 'The Jungle Is a Skyscraper', which are Blackwell's."
+      },
+      {
+        "name": "Ed Blackwell",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "session_dates": [
+          "1971-09-09",
+          "1971-09-10",
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Shares 'What Reason Could I Give?', 'Science Fiction' and 'All My Life' with Higgins; sole drummer on 'Rock the Clock', 'Law Years' and 'The Jungle Is a Skyscraper'."
+      },
+      {
+        "name": "David Henderson",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          4
+        ],
+        "session_dates": [
+          "1971-09-10"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [
+          "David Henderson (5)"
+        ],
+        "notes": "Poet, not a singer: recites over the septet on the title track. 'Recitation' is not a taxonomy term, so 'vocals' is used and the distinction recorded here. This is the poet David Henderson (author of 'Felix of the Silent Forest'), a different person from any saxophonist of the same name — the person row will be created from this dossier."
+      },
+      {
+        "name": "Asha Puthli",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          1,
+          6
+        ],
+        "session_dates": [
+          "1971-10-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Wordless vocals on 'What Reason Could I Give?' and 'All My Life'."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "What Reason Could I Give?",
+        "track_number": 1,
+        "side": "A",
+        "duration": "3:06",
+        "session_date": "1971-10-13",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Carmine Fornarotto",
+          "Gerard Schwarz",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Billy Higgins",
+          "Ed Blackwell",
+          "Asha Puthli"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Civilization Day",
+        "track_number": 2,
+        "side": "A",
+        "duration": "6:04",
+        "session_date": "1971-09-09",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Don Cherry",
+          "Charlie Haden",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Street Woman",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:50",
+        "session_date": "1971-09-09",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Don Cherry",
+          "Charlie Haden",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Science Fiction",
+        "track_number": 4,
+        "side": "A",
+        "duration": "5:03",
+        "session_date": "1971-09-10",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Don Cherry",
+          "Bobby Bradford",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Billy Higgins",
+          "Ed Blackwell",
+          "David Henderson"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Rock the Clock",
+        "track_number": 5,
+        "side": "B",
+        "duration": "3:16",
+        "session_date": "1971-10-13",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Ed Blackwell"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "All My Life",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:56",
+        "session_date": "1971-10-13",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Carmine Fornarotto",
+          "Gerard Schwarz",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Billy Higgins",
+          "Ed Blackwell",
+          "Asha Puthli"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Law Years",
+        "track_number": 7,
+        "side": "B",
+        "duration": "5:22",
+        "session_date": "1971-09-09",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Bobby Bradford",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Ed Blackwell"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Jungle Is a Skyscraper",
+        "track_number": 8,
+        "side": "B",
+        "duration": "5:26",
+        "session_date": "1971-09-09",
+        "composers": [
+          "Ornette Coleman"
+        ],
+        "personnel": [
+          "Ornette Coleman",
+          "Bobby Bradford",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Ed Blackwell"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "notes": "Place: 'Columbia Studio E' is the sixth-floor room of Columbia/CBS's 49 East 52nd Street building (documented in the 1971 Record World studio directory and in CBS session accounts), which is the facility the canonical vocabulary holds as cbs-studios-new-york — a different building from the 30th Street church (cbs-30th-street-studio), so 30th Street would be wrong here. Recording-date conflict preserved: S1 gives 9-10 September and 13 October 1971 with a per-track mapping; AllMusic (S2) gives '9-13 September 1971' and does not mention October. Both are recorded; S1's mapping is used because it comes with the track assignment. Durations also differ slightly on Discogs (3:01, 6:02, 5:45, 5:05, 4:52, 4:00, 5:29, 5:25); the S1 durations are recorded and sum to the documented 37:03 total. Released February 1972; year recorded as 1971, the recording year. No apple_album_id: the eight-track album is not available separately on Apple Music, only within 'The Complete Science Fiction Sessions' compilation (S5)."
+  },
+  "ballot": {
+    "album": "Ornette Coleman — Science Fiction (1971)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in 1971 and released in 1972, both within the window; the active boundary is the opened free-jazz gate and John's standing taste calibration. The free-funk experimentation on 'Rock the Clock' is a secondary fusion-adjacent consideration, not the album's organizing principle."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Science Fiction makes an unusually concrete bridge between Coleman's blues-rooted Atlantic quartet language, reunited on 'Civilization Day' and 'Street Woman,' and the expanded timbres and electric experimentation of his subsequent work (S1, S3). Its cross-era personnel network—Cherry, Haden, Higgins, Redman, Blackwell and Bradford—gives that bridge exceptional session gravity, while the melodic quartet performances offer an intelligible route into free jazz. Steve Huey's five-star AllMusic review calls it a 'creative rebirth' and a meeting ground between Coleman's past and future; top ratings from DownBeat and the Rolling Stone Jazz Record Guide, plus Pitchfork's 9.5, are reported in S1, supporting substantial critical consensus even though those reviews are not directly supplied.",
+    "case_against": "The same stylistic breadth can register as fragmentation rather than a defining statement: quartet improvisation, vocal-and-brass settings, abrasive free-funk and the title track's dense ensemble with echoed poetry do not offer one consistent listening foothold. For John, whose engagement with free jazz remains exploratory, those contrasts may weaken its teaching value despite the accessible passages. The claimed downstream connection to loft and spiritual jazz is not demonstrated through specific influenced recordings, and most of the critical consensus is documented secondhand through S1 rather than primary reviews; unresolved timing and session-date discrepancies further qualify the dossier's apparent completeness.",
+    "disagreement": "Reference 1 firmly favors contested/strong, treating the listening and lineage reservations as substantive but the sourcing as adequate. Reference 2 leans scope_call/strong if quality is accepted, while allowing contested/consider if cohesion and documentation weaknesses carry greater weight; it also challenges Reference 1's confidence in the independently verified critical consensus. Both agree that the free-jazz boundary requires John's judgment and that consensus_core is unwarranted.",
+    "recommendation": "The council proposes that John give the original eight-track sequence a focused hearing as a strong, contested candidate, testing whether its melodic bridge outweighs its fragmentation and free-jazz friction.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
