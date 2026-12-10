@@ -1,0 +1,348 @@
+{
+  "id": "ben-webster-ben-webster-meets-oscar-peterson-1959",
+  "artist": "Ben Webster",
+  "album": "Ben Webster Meets Oscar Peterson",
+  "year": 1959,
+  "label": "Verve",
+  "style_primary": "hard-bop",
+  "rationale": "Ben Webster's defining small-group statement of the late 1950s: the tenor ballad master set against Norman Granz's house rhythm section at its peak — Oscar Peterson, Ray Brown, Ed Thigpen — on a single November 1959 date that both AllMusic's Stephen Cook (4.5 stars) and the Penguin Guide to Jazz (4 stars, S1) rate among Webster's best records, with the Encyclopedia of Popular Music giving it a full 5 stars (S1). It is the companion to Soulville (1957, already in the canon) and the record most often recommended as a first Ben Webster purchase (S1, S2). Its case rests on the rubric's defining-statement signal — for a tenor tradition this canon already carries through Coleman Hawkins, Lester Young and Ben Webster, this is the ballad clinic — and on session gravity: the Peterson trio of 1959 was the most-recorded working rhythm section in jazz, and this is one of its cleanest documents (S2, S3). It also still plays cold: seven standards at slow and medium tempo, no filler, the melody always in front.",
+  "priority": "strong",
+  "sources": {
+    "S1": {
+      "title": "Ben Webster Meets Oscar Peterson — Wikipedia album article (track list, personnel, producer Norman Granz, ratings table: AllMusic 4.5★, Encyclopedia of Popular Music 5★, Penguin Guide to Jazz 4★; infobox record date and studio)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Ben_Webster_Meets_Oscar_Peterson"
+    },
+    "S2": {
+      "title": "AllMusic album page — credits and review (Stephen Cook review, quoted as 4.5 stars; credits list Norman Granz as producer and the four personnel; recording date November 1959)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/ben-webster-meets-oscar-peterson-mw0000022556"
+    },
+    "S3": {
+      "title": "JazzDisco.org — Verve Records catalogue, 8300 series (MGV-8349 session listing: matrix numbers, titles, full quartet personnel, 'NYC, November 6, 1959')",
+      "type": "web",
+      "url": "https://www.jazzdisco.org/verve-records/catalog-8300-series/"
+    },
+    "S4": {
+      "title": "MusicBrainz release group — Ben Webster Meets Oscar Peterson (first release date 1959)",
+      "type": "web",
+      "url": "https://musicbrainz.org/release-group/bef61a9c-6bd6-319f-9424-4305908985a3"
+    },
+    "S5": {
+      "title": "iTunes Search API — Ben Webster Meets Oscar Peterson (collectionId 1443228004, 7 tracks, ℗ 2015 The Verve Music Group)",
+      "type": "api",
+      "url": "https://itunes.apple.com/search?term=Ben+Webster+Meets+Oscar+Peterson&entity=album"
+    },
+    "S6": {
+      "title": "Jazz Images Records LP notes (Verve Acoustic Sounds edition) — 'Los Angeles, November 6, 1959', side A/B running order including 'Where Are You?' as a 1957 bonus track, personnel",
+      "type": "web",
+      "url": "https://jazzimagesrecords.com/jean-pierre-leloir/73413-meets-oscar-peterson-8437016248126.html"
+    },
+    "S7": {
+      "title": "AudioSoundMusic product page for the Verve Acoustic Sounds Series reissue — 'Recorded November 6, 1959 at United Recorders, Hollywood, CA', produced by Norman Granz",
+      "type": "web",
+      "url": "https://www.audiosoundmusic.com/products/ben-webster-meets-oscar-peterson"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1959-11-06"
+    ],
+    "multi_session": false,
+    "studio": "United Recorders, Hollywood, CA (Wikipedia, Verve reissue notes) — JazzDisco gives New York City; unresolved",
+    "recording_sites": [
+      {
+        "session_date": "1959-11-06",
+        "site_raw": "United Recorders, Hollywood, CA (S1, S6, S7) / 'NYC' (S3) — two sources and a label reissue name a Hollywood studio, the Verve catalogue lists New York City",
+        "site_slug": null,
+        "site_new": null,
+        "epistemic": "unk",
+        "source": "S1, S3, S6, S7"
+      }
+    ],
+    "producer": "Norman Granz",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Ben Webster",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader; the album is billed to Ben Webster and Oscar Peterson jointly."
+      },
+      {
+        "name": "Oscar Peterson",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader. AllMusic credits him as 'Performer, Piano, Primary Artist'."
+      },
+      {
+        "name": "Ray Brown",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Member of the Oscar Peterson Trio."
+      },
+      {
+        "name": "Ed Thigpen",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Member of the Oscar Peterson Trio."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "The Touch of Your Lips",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:20",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Ray Noble"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "When Your Lover Has Gone",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:59",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Einar Aaron Swan"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Bye Bye Blackbird",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:45",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Mort Dixon",
+          "Ray Henderson"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "How Deep Is the Ocean?",
+        "track_number": 4,
+        "side": "A",
+        "duration": "2:36",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Irving Berlin"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "In the Wee Small Hours of the Morning",
+        "track_number": 5,
+        "side": "B",
+        "duration": "3:13",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Bob Hilliard",
+          "David Mann"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sunday",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:57",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Chester Conn",
+          "Benny Krueger",
+          "Ned Miller",
+          "Jule Styne"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "This Can't Be Love",
+        "track_number": 7,
+        "side": "B",
+        "duration": "9:51",
+        "session_date": "1959-11-06",
+        "composers": [
+          "Lorenz Hart",
+          "Richard Rodgers"
+        ],
+        "personnel": [
+          "Ben Webster",
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "bef61a9c-6bd6-319f-9424-4305908985a3",
+    "apple_album_id": "1443228004",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/bef61a9c-6bd6-319f-9424-4305908985a3/front",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "sources": [
+          "S4"
+        ],
+        "notes": ""
+      }
+    ],
+    "notes": "One session, November 6, 1959 (S1, S2, S3, S6, S7 all agree on the date). Seven titles on the original Verve LP MGV-8349 per JazzDisco's matrix listing (S3) and the LP running order (S6); all seven carry the same quartet, so track coverage is complete. 'Where Are You?' is NOT from this session — the Verve Acoustic Sounds reissue appends it as a bonus from the October 15, 1957 Soulville date with Stan Levey in place of Thigpen (S6), so it is excluded here. RECORDING PLACE CONFLICT, preserved: Wikipedia (S1) names 'United Recorders, Hollywood, CA', the Verve Acoustic Sounds product page (S7) repeats 'Recorded November 6, 1959 at United Recorders, Hollywood, CA', and the Jazz Images LP note (S6) gives 'Los Angeles, November 6, 1959'; JazzDisco's Verve catalogue (S3) gives 'NYC, November 6, 1959'. Since the city itself is disputed, no canonical place slug is asserted and no new place is minted — the session is recorded as unk, per the contract's rule 6. Producer Norman Granz is confirmed by S1 and S2. No engineer is credited in any source consulted (S1 credits tab, S2 credits, S3); engineer left null. Release year: Wikipedia gives 1960 (Verve MGV-8349), AllMusic and iTunes give 1959; the canon year here is the 1959 recording year."
+  },
+  "epistemic": "obs",
+  "epistemic_detail": {
+    "personnel": "obs",
+    "recording_date": "obs",
+    "studio": "unk",
+    "producer": "obs",
+    "style": "inf",
+    "priority": "inf",
+    "overall": "obs"
+  },
+  "ballot": {
+    "album": "Ben Webster — Ben Webster Meets Oscar Peterson (1959)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1959 recording is securely in the window. The stylistic question is whether this swing-rooted mainstream standards date, mislabeled hard bop in the dossier, is sufficiently central to a post-bebop canon; no style gate excludes it."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "This is a benchmark Webster recital: the tenderness of “In the Wee Small Hours of the Morning” and the relaxed swing of “This Can't Be Love” make his tenor style immediately legible to a newcomer. Oscar Peterson, Ray Brown, and Ed Thigpen give Webster’s swing-era ballad language a late-1950s small-group setting distinct from Soulville (S2, S3). AllMusic’s 4.5 stars and the four- and five-star ratings reported for the Penguin Guide and Encyclopedia of Popular Music show substantial critical esteem (S1, S2).",
+    "case_against": "The date preserves an older tenor language beautifully, but the dossier does not show that it materially shaped later post-bebop, and Soulville already teaches much of the same ballad tradition. The overlap is about what the albums teach, not how often Webster appears. The ratings establish acclaim rather than canon-list consensus: the Penguin and Encyclopedia ratings are relayed secondhand (S1), and four Penguin stars do not establish Core Collection status.",
+    "disagreement": "Reference 1 votes consensus_core/strong, treating the album as central small-group mainstream and the ratings, including its reading of Penguin’s four stars as a Core marker, as evidence of canon consensus. Reference 2 votes contested/consider, seeing a soft stylistic boundary and finding neither verified Core Collection status nor enough evidence of downstream influence to make the record indispensable.",
+    "recommendation": "John should correct the hard-bop tag and audition the album alongside Soulville to decide whether the Peterson trio makes it a distinct enough lesson in Webster’s tenor art.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}
