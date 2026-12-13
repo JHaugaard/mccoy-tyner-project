@@ -1,0 +1,1323 @@
+{
+  "id": "ella-fitzgerald-ella-fitzgerald-sings-the-duke-ellington-song-book-1957",
+  "artist": "Ella Fitzgerald",
+  "album": "Ella Fitzgerald Sings the Duke Ellington Song Book",
+  "year": 1957,
+  "label": "Verve",
+  "style_primary": "cool-jazz",
+  "style_tags": [],
+  "rationale": "The apex of Fitzgerald's Verve Song Book series and the only volume where the composer plays on it: Ellington's orchestra behind her, Strayhorn writing a four-movement 'Portrait of Ella Fitzgerald' for the occasion, and a small-group disc with Ben Webster, Oscar Peterson, Barney Kessel and Stuff Smith. Consensus is broad and independent — the Wikipedia ratings table (S1) records Penguin Guide 4 stars, Rolling Stone Jazz Record Guide 5 stars, Encyclopedia of Popular Music 4 stars and Disc 4 stars, AllMusic 4.5 stars (S1; page credits S2), and the performance won the first Grammy for Best Jazz Performance, Soloist (1958, per both S1 and AllMusic's awards tab, S2). It is a defining statement rather than a session record: the most scat-heavy of the Song Books, and the start of the Fitzgerald–Ellington partnership that ran to Ella at Duke's Place and the Côte d'Azur concerts. Lineage runs both directions — it is the Ellington songbook fixed as a sung repertory, and the model for every later composer-songbook project. It still plays: 'Day Dream', 'I Ain't Got Nothin' But the Blues', 'Lush Life' and 'Portrait of Ella' are as direct as vocal jazz gets.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Ella Fitzgerald Sings the Duke Ellington Song Book (track listing by side with durations and composers, personnel, infobox dates, ratings table: Penguin 4*, Rolling Stone 5*, Encyclopedia of Popular Music 4*, Disc 4*, AllMusic 4.5*)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Duke_Ellington_Song_Book"
+    },
+    "S2": {
+      "title": "AllMusic: Ella Fitzgerald — Sings the Duke Ellington Song Book (full credits tab: personnel, producer Norman Granz, no engineer credited; 1958 Grammy Best Jazz Performance, Soloist; recording locations Los Angeles and New York)",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/sings-the-duke-ellington-song-book-verve--mw0000602272"
+    },
+    "S3": {
+      "title": "JazzDisco: Verve Records Discography 1957 (session-level authority — Ellington/Ella sessions 1957-06-24, 06-25, 06-26, 06-27, 09-03 (NYC) and 10-17, with personnel and title-to-date assignment)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/verve-records/discography-1957/"
+    },
+    "S4": {
+      "title": "Apple Music / iTunes Search API: Ella Fitzgerald — Ella Fitzgerald Sings the Duke Ellington Song Book (collectionId 1469587305, 38 tracks incl. bonus material, release date 1957)",
+      "type": "metadata",
+      "url": "https://music.apple.com/us/album/ella-fitzgerald-sings-the-duke-ellington-song-book/1469587305"
+    },
+    "S5": {
+      "title": "MusicBrainz: Ella Fitzgerald Sings the Duke Ellington Song Book (release group 4b7758e9-6820-3f35-ab83-00ecadee2386, first release 1957; Cover Art Archive front cover exists)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/4b7758e9-6820-3f35-ab83-00ecadee2386"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1957-06-24",
+      "1957-06-25",
+      "1957-06-26",
+      "1957-06-27",
+      "1957-09-03",
+      "1957-10-17"
+    ],
+    "multi_session": true,
+    "studio": "Los Angeles, CA (studio undocumented)",
+    "recording_sites": [
+      {
+        "session_date": "1957-06-24",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-06-25",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-06-26",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-06-27",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-09-03",
+        "site_raw": "New York, NY",
+        "site_slug": "new-york-city-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-10-17",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Norman Granz",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Ella Fitzgerald",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "'Portrait of Ella Fitzgerald' (side eight) is an orchestral movement set written for her but without vocal (S3 credits the Ellington orchestra only for the 3 September session)."
+      },
+      {
+        "name": "Duke Ellington",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also arranger, conductor and narrator per S1; AllMusic credits Piano, Composer, Narrator, Guest Artist (S2)."
+      },
+      {
+        "name": "Billy Strayhorn",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Portrait of Ella Fitzgerald",
+          "The E and D Blues"
+        ],
+        "session_dates": [
+          "1957-09-03"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Piano and narrator on the Strayhorn-written 'Portrait of Ella' and 'The E and D Blues' (S2, S3). A Strayhorn–Ella piano/vocal duet on 'Lush Life' was recorded 27 June 1957 but remained unissued (S3); the issued 'Lush Life' is the 17 October small-group take."
+      },
+      {
+        "name": "Cat Anderson",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "William \"Cat\" Anderson"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Willie Cook",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Clark Terry",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Dizzy Gillespie",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Take the \"A\" Train"
+        ],
+        "session_dates": [
+          "1957-06-24"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Guest trumpet on the 24 June session only, soloing on 'Take the A Train' (S3 lists him as 'trumpet #2' of that two-title session; S1 and Vail/Johnson discographies agree)."
+      },
+      {
+        "name": "Ray Nance",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also violin (S1, S2)."
+      },
+      {
+        "name": "Quentin Jackson",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "John Sanders",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Britt Woodman",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Hamilton",
+        "instrument": "clarinet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Doubles tenor saxophone (S1, S2, S3)."
+      },
+      {
+        "name": "Johnny Hodges",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Russell Procope",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Doubles clarinet (S1, S2, S3)."
+      },
+      {
+        "name": "Paul Gonsalves",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S3 marks Gonsalves on titles 1-2 and 'probably Coleman Hawkins' on titles 3-5 of the 26 June session; the Hawkins possibility is not resolved and is recorded here as unk."
+      },
+      {
+        "name": "Frank Foster",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "All Too Soon",
+          "Caravan",
+          "Bli Blip",
+          "Chelsea Bridge",
+          "Perdido",
+          "The E and D Blues"
+        ],
+        "session_dates": [
+          "1957-06-27"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Sits in the section for the 27 June session in place of Gonsalves (S3)."
+      },
+      {
+        "name": "Harry Carney",
+        "instrument": "baritone saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Doubles clarinet and bass clarinet (S1, S2, S3)."
+      },
+      {
+        "name": "Jimmy Woode",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Orchestra bass; not on the 17 October small-group session, which uses Ray Brown."
+      },
+      {
+        "name": "Sam Woodyard",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Orchestra drums; the 17 October session uses Alvin Stoller."
+      },
+      {
+        "name": "Ben Webster",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "In a Mellow Tone",
+          "Love You Madly",
+          "Lush Life",
+          "Squatty Roo"
+        ],
+        "session_dates": [
+          "1957-10-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Small-group date, 17 October 1957; S3 lists him on session titles 1 and 3-5 ('Mood Indigo' is played without him)."
+      },
+      {
+        "name": "Oscar Peterson",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "In a Mellow Tone",
+          "Mood Indigo",
+          "Love You Madly",
+          "Lush Life",
+          "Squatty Roo"
+        ],
+        "session_dates": [
+          "1957-10-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Small-group date only."
+      },
+      {
+        "name": "Herb Ellis",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "In a Mellow Tone",
+          "Mood Indigo",
+          "Love You Madly",
+          "Lush Life",
+          "Squatty Roo"
+        ],
+        "session_dates": [
+          "1957-10-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Small-group date only (the Peterson trio rhythm section)."
+      },
+      {
+        "name": "Ray Brown",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "In a Mellow Tone",
+          "Mood Indigo",
+          "Love You Madly",
+          "Lush Life",
+          "Squatty Roo"
+        ],
+        "session_dates": [
+          "1957-10-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Small-group date only."
+      },
+      {
+        "name": "Alvin Stoller",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "In a Mellow Tone",
+          "Mood Indigo",
+          "Love You Madly",
+          "Lush Life",
+          "Squatty Roo"
+        ],
+        "session_dates": [
+          "1957-10-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Small-group date only."
+      },
+      {
+        "name": "Barney Kessel",
+        "instrument": "guitar",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Credited guitar on the set (S1, AllMusic guest artist guitar S2). S1 places him on disc 1 tracks 12-18 and disc 2 tracks 1-7 plus guitar duos on 'Solitude', 'Azure' and 'In a Sentimental Mood'; the sessions behind those titles are not itemized by S3, so coverage stays unknown rather than inferred."
+      },
+      {
+        "name": "Joe Mondragon",
+        "instrument": "double bass",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Credited bass (S1, S2) but no session assignment is documented in the sources consulted."
+      },
+      {
+        "name": "Paul Smith",
+        "instrument": "piano",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Paul Smith (pianist)"
+        ],
+        "notes": "Credited piano (S1, S2); session undocumented in the sources consulted."
+      },
+      {
+        "name": "Stuff Smith",
+        "instrument": "violin",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Credited violin (S1, S2); session undocumented in the sources consulted."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Rockin' in Rhythm",
+        "track_number": 1,
+        "side": null,
+        "duration": "5:17",
+        "session_date": "1957-06-26",
+        "composers": [
+          "Harry Carney",
+          "Duke Ellington",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Drop Me Off in Harlem",
+        "track_number": 2,
+        "side": null,
+        "duration": "3:48",
+        "session_date": "1957-06-25",
+        "composers": [
+          "Nick Kenny"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Day Dream",
+        "track_number": 3,
+        "side": null,
+        "duration": "3:56",
+        "session_date": "1957-06-24",
+        "composers": [
+          "John La Touche",
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Caravan",
+        "track_number": 4,
+        "side": null,
+        "duration": "3:51",
+        "session_date": "1957-06-27",
+        "composers": [
+          "Duke Ellington",
+          "Irving Mills",
+          "Juan Tizol"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Take the \"A\" Train",
+        "track_number": 5,
+        "side": null,
+        "duration": "6:37",
+        "session_date": "1957-06-24",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "I Ain't Got Nothin' But the Blues",
+        "track_number": 6,
+        "side": null,
+        "duration": "4:39",
+        "session_date": "1957-06-25",
+        "composers": [
+          "Duke Ellington",
+          "Don George"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Clementine",
+        "track_number": 7,
+        "side": null,
+        "duration": "2:37",
+        "session_date": "1957-06-26",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "I Didn't Know About You",
+        "track_number": 8,
+        "side": null,
+        "duration": "4:10",
+        "session_date": "1957-06-26",
+        "composers": [
+          "Bob Russell"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "I'm Beginning to See the Light",
+        "track_number": 9,
+        "side": null,
+        "duration": "3:24",
+        "session_date": "1957-06-26",
+        "composers": [
+          "Duke Ellington",
+          "Don George",
+          "Johnny Hodges",
+          "Harry James"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Lost in Meditation",
+        "track_number": 10,
+        "side": null,
+        "duration": "3:24",
+        "session_date": "1957-06-25",
+        "composers": [
+          "Irving Mills",
+          "Lou Singer",
+          "Juan Tizol"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Perdido",
+        "track_number": 11,
+        "side": null,
+        "duration": "6:10",
+        "session_date": "1957-06-27",
+        "composers": [
+          "Ervin Drake",
+          "Hans Lengsfelder",
+          "Juan Tizol"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Cotton Tail",
+        "track_number": 12,
+        "side": null,
+        "duration": "3:23",
+        "session_date": null,
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Do Nothin' Till You Hear from Me",
+        "track_number": 13,
+        "side": null,
+        "duration": "7:38",
+        "session_date": null,
+        "composers": [
+          "Bob Russell"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Just A-Sittin' and A-Rockin'",
+        "track_number": 14,
+        "side": null,
+        "duration": "3:30",
+        "session_date": null,
+        "composers": [
+          "Lee Gaines",
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "(In My) Solitude",
+        "track_number": 15,
+        "side": null,
+        "duration": "2:04",
+        "session_date": null,
+        "composers": [
+          "Eddie DeLange",
+          "Duke Ellington",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Rocks in My Bed",
+        "track_number": 16,
+        "side": null,
+        "duration": "3:56",
+        "session_date": null,
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Satin Doll",
+        "track_number": 17,
+        "side": null,
+        "duration": "3:26",
+        "session_date": null,
+        "composers": [
+          "Johnny Mercer",
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Sophisticated Lady",
+        "track_number": 18,
+        "side": null,
+        "duration": "5:18",
+        "session_date": null,
+        "composers": [
+          "Mitchell Parish"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Just Squeeze Me (But Please Don't Tease Me)",
+        "track_number": 19,
+        "side": null,
+        "duration": "4:13",
+        "session_date": null,
+        "composers": [
+          "Lee Gaines"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "It Don't Mean a Thing (If It Ain't Got That Swing)",
+        "track_number": 20,
+        "side": null,
+        "duration": "4:12",
+        "session_date": null,
+        "composers": [
+          "Duke Ellington",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Azure",
+        "track_number": 21,
+        "side": null,
+        "duration": "2:18",
+        "session_date": null,
+        "composers": [
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "I Let a Song Go Out of My Heart",
+        "track_number": 22,
+        "side": null,
+        "duration": "4:08",
+        "session_date": null,
+        "composers": [
+          "Irving Mills",
+          "Henry Nemo",
+          "John Redmond"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "In a Sentimental Mood",
+        "track_number": 23,
+        "side": null,
+        "duration": "2:44",
+        "session_date": null,
+        "composers": [
+          "Manny Kurtz",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Don't Get Around Much Anymore",
+        "track_number": 24,
+        "side": null,
+        "duration": "4:59",
+        "session_date": null,
+        "composers": [
+          "Bob Russell"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Prelude to a Kiss",
+        "track_number": 25,
+        "side": null,
+        "duration": "5:26",
+        "session_date": null,
+        "composers": [
+          "Irving Gordon",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Mood Indigo",
+        "track_number": 26,
+        "side": null,
+        "duration": "3:24",
+        "session_date": "1957-10-17",
+        "composers": [
+          "Barney Bigard",
+          "Irving Mills"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "In a Mellow Tone",
+        "track_number": 27,
+        "side": null,
+        "duration": "5:07",
+        "session_date": "1957-10-17",
+        "composers": [
+          "Milt Gabler"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Love You Madly",
+        "track_number": 28,
+        "side": null,
+        "duration": "4:37",
+        "session_date": "1957-10-17",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Lush Life",
+        "track_number": 29,
+        "side": null,
+        "duration": "3:37",
+        "session_date": "1957-10-17",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Squatty Roo",
+        "track_number": 30,
+        "side": null,
+        "duration": "3:38",
+        "session_date": "1957-10-17",
+        "composers": [
+          "Johnny Hodges"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "I'm Just a Lucky So-and-So",
+        "track_number": 31,
+        "side": null,
+        "duration": "4:12",
+        "session_date": "1957-06-26",
+        "composers": [
+          "Mack David"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "All Too Soon",
+        "track_number": 32,
+        "side": null,
+        "duration": "4:22",
+        "session_date": "1957-06-27",
+        "composers": [
+          "Carl Sigman"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Everything But You",
+        "track_number": 33,
+        "side": null,
+        "duration": "2:53",
+        "session_date": "1957-06-25",
+        "composers": [
+          "Don George",
+          "Harry James"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "I Got It Bad (And That Ain't Good)",
+        "track_number": 34,
+        "side": null,
+        "duration": "6:11",
+        "session_date": "1957-06-25",
+        "composers": [
+          "Paul Francis Webster"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Bli Blip",
+        "track_number": 35,
+        "side": null,
+        "duration": "3:01",
+        "session_date": "1957-06-27",
+        "composers": [
+          "Sid Kuller"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Chelsea Bridge",
+        "track_number": 36,
+        "side": null,
+        "duration": "3:20",
+        "session_date": "1957-06-27",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Portrait of Ella Fitzgerald (Royal Ancestry / All Heart / Beyond Category / Total Jazz)",
+        "track_number": 37,
+        "side": null,
+        "duration": "16:10",
+        "session_date": "1957-09-03",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "The E and D Blues (E for Ella, D for Duke)",
+        "track_number": 38,
+        "side": null,
+        "duration": "4:48",
+        "session_date": "1957-09-03",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": null,
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "4b7758e9-6820-3f35-ab83-00ecadee2386",
+    "apple_album_id": "1469587305",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/4b7758e9-6820-3f35-ab83-00ecadee2386/front",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Cover Art Archive front for the MusicBrainz release group (image confirmed present); pressing uncertain."
+      },
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/06/c1/fb/06c1fb01-cb98-0864-2f4d-1ba298398d04/00602557407747.rgb.jpg/600x600bb.jpg",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "notes": "Apple Music artwork for collectionId 1469587305 (2017 Verve digital edition)."
+      }
+    ],
+    "notes": "Four-LP set (Verve MGV 4010-4; issued as MGV 4008-2 Volume One and MGV 4009-2 Volume Two). Six documented sessions in the sources consulted: 24, 25, 26 and 27 June 1957 in Los Angeles; 3 September 1957 in New York (the Ellington/Strayhorn orchestra date that produced 'Portrait of Ella' and 'The E and D Blues'); 17 October 1957 in Los Angeles (the small-group date with Ben Webster, Oscar Peterson, Herb Ellis, Ray Brown and Alvin Stoller). Studio names are not documented by any source consulted — JazzDisco gives city only and AllMusic lists 'Los Angeles, CA; New York, NY' — so the sites are the city-level canonical rows, epistemic obs for the city, never a guessed studio. DATE CONFLICT PRESERVED: the Wikipedia infobox gives 'June 25 – October 17, 1957' and the track-listing preamble says 'June 15–October 27, 1957, Hollywood'; JazzDisco's session list (the session authority here) gives 24 June–17 October. Album year 1957 per all sources. Fifteen titles (Cotton Tail through Prelude to a Kiss) could not be tied to a documented session date in the sources consulted; their session is left null and epistemic unk rather than inferred from side order. Personnel coverage: Barney Kessel, Joe Mondragon, Paul Smith and Stuff Smith are AllMusic- and Wikipedia-credited but carry no documented session assignment here, so their scope is 'unknown'. Producer Norman Granz (S1, S2); no engineer is credited by AllMusic or Wikipedia, so engineer is null with production epistemic obs (the null is the absence of a credit, not a gap in searching). Side fields are null: the original issue is a four-LP set running sides A-H, and the database's track.side vocabulary admits only A-D (check constraint track_side_check), so no side is stored rather than a truncated or invented one."
+  },
+  "ballot": {
+    "album": "Ella Fitzgerald — Ella Fitzgerald Sings the Duke Ellington Song Book (1957)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "1957 passes the year gate and no style is barred; the disputed prose boundary is whether swing-rooted vocal jazz belongs alongside the bebop and post-bebop core. The dossier’s cool-jazz tag misdescribes the record."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "High marks from Penguin, Rolling Stone, and other guides, as compiled in S1, together with the inaugural Grammy for Best Jazz Performance, Soloist (S1–S2), make this a landmark of Fitzgerald’s Verve Song Books. It is the series’ only volume to feature the composer himself: Ellington brings his orchestra, Strayhorn contributes a four-movement portrait, and Fitzgerald turns their compositions into a sung repertory in performances as immediate as “Day Dream” and “Lush Life” (S1–S3). Dizzy Gillespie’s guest turn on “Take the ‘A’ Train” and the small-group date with Ben Webster and Oscar Peterson make the bridge between swing and bebop-era players audible (S3).",
+    "case_against": "The four-LP set is more directly a landmark of vocal interpretation and big-band swing than a defining statement of post-bebop, and its scale makes it a less focused first listen. The ratings compiled in S1 demonstrate broad acclaim but do not establish consensus across independent core lists. The dossier also needs substantive repair: 14 tracks lack session assignments, multiple all-tracks credits contradict the documented personnel, and Frank Foster’s credit for “The E and D Blues” conflicts with the track’s assigned date (S1–S3).",
+    "disagreement": "Reference 1 saw no genuine style boundary and voted consensus_core/strong, treating the vocal format and documentation gaps as secondary to the music’s stature and personnel links. Reference 2 voted contested, favoring consider, because it saw a substantive swing-to-post-bebop scope question and personnel contradictions that must be resolved before staging.",
+    "recommendation": "John should resolve the vocal-swing scope question by listening to both the orchestral and small-group performances, and require the style tag and personnel record to be corrected before any staging.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}

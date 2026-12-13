@@ -1,0 +1,379 @@
+{
+  "id": "mccoy-tyner-song-for-my-lady-1972",
+  "artist": "McCoy Tyner",
+  "album": "Song for My Lady",
+  "year": 1972,
+  "label": "Milestone",
+  "style_primary": "post-bop",
+  "style_tags": [],
+  "rationale": "Tyner's third Milestone album, recorded in two 1972 New York sessions and standing among his most persuasive leader dates of the decade. The ratings table on the Wikipedia article (S1) records Penguin Guide 3.5 stars, Rolling Stone Jazz Record Guide 4 stars and AllMusic 4 stars; AllMusic's own page (S2) tags it Post-Bop, and its critic called it one of Tyner's six best albums (quoted in S1). It is a lineage record as much as a leader statement: the septet session drafts Charles Tolliver, Michael White's violin and Mtume's congas into the modal-to-spiritual language Tyner had built with Coltrane, while the quartet date with Sonny Fortune, Calvin Hill and Alphonse Mouzon is the working band that would carry his Milestone years. Session gravity is real (Fortune and Mouzon both move through the post-Coltrane New York scene), and it still plays: 'The Old Country'-style lyricism on the title track beside the long vamps of 'Native Song' and 'Essence'.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Song for My Lady (track list, personnel, recording dates and studios, ratings table: Penguin Guide 3.5*, Rolling Stone 4*, AllMusic 4*)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Song_for_My_Lady"
+    },
+    "S2": {
+      "title": "AllMusic: McCoy Tyner — Song for My Lady (credits: personnel, producer, engineer, recording dates and location, Post-Bop style)",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/song-for-my-lady-mw0000198817"
+    },
+    "S3": {
+      "title": "JazzDisco: McCoy Tyner Discography (session-level authority — 1972-09-06 septet and 1972-11-27 quartet sessions, personnel and titles per date)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/mccoy-tyner/discography/"
+    },
+    "S4": {
+      "title": "Apple Music / iTunes Search API: McCoy Tyner — Song for My Lady (collectionId 1444126344, 5 tracks, ℗ 1973 Milestone Records)",
+      "type": "metadata",
+      "url": "https://music.apple.com/us/album/song-for-my-lady/1444126344"
+    },
+    "S5": {
+      "title": "MusicBrainz: Song for My Lady (release group c4a34d9b-1ee5-3f6b-ad68-651da76cae04, Milestone MSP 9044, date 1972)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/c4a34d9b-1ee5-3f6b-ad68-651da76cae04"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1972-09-06",
+      "1972-11-27"
+    ],
+    "multi_session": true,
+    "studio": "Mercury Sound Studios, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1972-09-06",
+        "site_raw": "Mercury Sound Studios, New York, NY",
+        "site_slug": null,
+        "site_new": {
+          "name": "Mercury Sound Studios",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": null,
+          "lat": 40.713,
+          "lon": -74.006,
+          "location_epistemic": "inf",
+          "location_source": "venue named by AllMusic (S2) record page ('Recording Location: Mercury Sound Studios, New York, NY') and Wikipedia (S1); no street address documented — coords: city centroid (OSM Nominatim: New York, NY), 3-decimal precision"
+        },
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1972-11-27",
+        "site_raw": "Mercury Sound Studios, New York, NY",
+        "site_slug": null,
+        "site_new": {
+          "name": "Mercury Sound Studios",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": null,
+          "lat": 40.713,
+          "lon": -74.006,
+          "location_epistemic": "inf",
+          "location_source": "venue named by AllMusic (S2) record page and Wikipedia (S1); no street address documented — coords: city centroid (OSM Nominatim: New York, NY), 3-decimal precision"
+        },
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Elvin Campbell",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also percussion on 'Native Song' and 'Essence' (S2, S3); bandleader and composer of all titles except track 2."
+      },
+      {
+        "name": "Sonny Fortune",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Doubles soprano saxophone and flute (S1, S2, S3)."
+      },
+      {
+        "name": "Calvin Hill",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Alphonse Mouzon",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Charles Tolliver",
+        "instrument": "flugelhorn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Native Song",
+          "Essence"
+        ],
+        "session_dates": [
+          "1972-09-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Guest artist on the 6 September septet session."
+      },
+      {
+        "name": "Michael White",
+        "instrument": "violin",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Native Song",
+          "Essence"
+        ],
+        "session_dates": [
+          "1972-09-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Guest artist on the 6 September septet session."
+      },
+      {
+        "name": "Mtume",
+        "instrument": "congas",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Native Song",
+          "Essence"
+        ],
+        "session_dates": [
+          "1972-09-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "James Mtume"
+        ],
+        "notes": "Credited as Mtume by Wikipedia and JazzDisco, as 'James Mtume' by AllMusic; also percussion."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Native Song",
+        "track_number": 1,
+        "side": null,
+        "duration": "13:00",
+        "session_date": "1972-09-06",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Sonny Fortune",
+          "Calvin Hill",
+          "Alphonse Mouzon",
+          "Charles Tolliver",
+          "Michael White",
+          "Mtume"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Night Has a Thousand Eyes",
+        "track_number": 2,
+        "side": null,
+        "duration": "8:17",
+        "session_date": "1972-11-27",
+        "composers": [
+          "Buddy Bernier",
+          "Jerry Brainin"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Sonny Fortune",
+          "Calvin Hill",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Song for My Lady",
+        "track_number": 3,
+        "side": null,
+        "duration": "7:37",
+        "session_date": "1972-11-27",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Sonny Fortune",
+          "Calvin Hill",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "A Silent Tear",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:30",
+        "session_date": "1972-11-27",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Sonny Fortune",
+          "Calvin Hill",
+          "Alphonse Mouzon"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Essence",
+        "track_number": 5,
+        "side": null,
+        "duration": "11:20",
+        "session_date": "1972-09-06",
+        "composers": [
+          "McCoy Tyner"
+        ],
+        "personnel": [
+          "McCoy Tyner",
+          "Sonny Fortune",
+          "Calvin Hill",
+          "Alphonse Mouzon",
+          "Charles Tolliver",
+          "Michael White",
+          "Mtume"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "c4a34d9b-1ee5-3f6b-ad68-651da76cae04",
+    "apple_album_id": "1444126344",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/c4a34d9b-1ee5-3f6b-ad68-651da76cae04/front",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Cover Art Archive front for the MusicBrainz release group; pressing uncertain."
+      },
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/da/98/ab/da98abac-97af-b63a-e706-0c4055b0606a/00025218631327.rgb.jpg/600x600bb.jpg",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "notes": "Apple Music artwork for collectionId 1444126344 (1991 OJC-era digital master)."
+      }
+    ],
+    "notes": "Two sessions: 6 September 1972 (septet — 'Native Song', 'Essence') and 27 November 1972 (quartet — 'The Night Has a Thousand Eyes', 'Song for My Lady', 'A Silent Tear'), per S1 and S3. Year conflict preserved: AllMusic (S2), iTunes (S4) and MusicBrainz (S5) date the release 1972; Wikipedia (S1) and JazzDisco (S3, Milestone MSP 9044) date the LP release to 1973 (Billboard, 3 March 1973). Dossier records 1972 — the recording year and the year given by three of five sources. JazzDisco gives city only for both dates ('NYC'); AllMusic names Mercury Sound Studios, so the studio is observed while the street address remains undocumented (city centroid, location_epistemic inf). A 27 November alternate take of 'A Silent Tear' exists (Prestige P-24052, per S3) but is not part of the original programme."
+  },
+  "ballot": {
+    "album": "McCoy Tyner — Song for My Lady (1972)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The two sessions make an audible bridge from Tyner’s Coltrane-era modal language to the richer textures of early-1970s spiritual jazz: Charles Tolliver’s flugelhorn, Michael White’s violin, and Mtume’s congas expand the working quartet on the long vamps of “Native Song” and “Essence” (S1–S3). The lyrical title track and the quartet’s reading of “The Night Has a Thousand Eyes” give a first-time listener a way into the same musical language at a different scale (S1, S3). The Penguin Guide’s 3.5 stars, four stars each from the Rolling Stone Jazz Record Guide and AllMusic, and an AllMusic critic’s placement of the album among Tyner’s six best establish broad critical respect, though the dossier reports those judgments secondhand (S1).",
+    "case_against": "Favorable reviews are not the same as canon-list consensus: S1 relays the ratings, but the dossier gives no independent core-list evidence or documented influence specific to this album. The expanded ensemble makes the strongest case for the record’s distinctiveness on only two tracks; the quartet material shows Tyner’s range but makes a less defining statement about his 1972 Milestone sound than Sahara.",
+    "disagreement": "Both references call it contested and see no scope barrier; Reference 1 rates it strong on the weight of the session personnel, favorable reviews, and discovery value, while Reference 2 rates it consider because the evidence for canon standing is thinner and Sahara makes a stronger claim to defining the period.",
+    "recommendation": "The council proposes that John compare it directly with Sahara, listening for whether the septet’s sound makes this album a distinct point of discovery rather than another strong document of the same period.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}

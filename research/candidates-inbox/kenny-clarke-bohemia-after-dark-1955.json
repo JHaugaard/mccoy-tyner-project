@@ -1,0 +1,476 @@
+{
+  "id": "kenny-clarke-bohemia-after-dark-1955",
+  "artist": "Kenny Clarke",
+  "album": "Bohemia After Dark",
+  "year": 1955,
+  "label": "Savoy",
+  "catalog_number": "Savoy MG 12017",
+  "style_primary": "hard-bop",
+  "rationale": "The session that introduced Cannonball Adderley to records - and, with him, the blues-rooted alto sound that would run through this canon for the next decade. Drummer Kenny Clarke is the nominal leader, but the personnel is the point: the Adderley brothers in their first recorded appearances, Donald Byrd and Jerome Richardson from the young Detroit/New York wing, Horace Silver and Hank Jones alternating on piano, Paul Chambers on bass (S1, S3, S4). Session gravity is the strongest signal here; AllMusic's own notice calls it 'a historic session that has often been reissued under Cannonball's name', and Scott Yanow's review says the Adderleys' work 'makes this a historic session' (S1, S2). Lineage is direct: Cannonball's own records (Somethin' Else, the San Francisco quintet, Mercy Mercy Mercy) are already in the canon, and this is where that voice enters the record. Critical reception is solid but not canon-level - AllMusic 4/5 and The Penguin Guide to Jazz Recordings 3/4 (S1). It still plays: 'Bohemia After Dark', 'Chasm' and 'Late Entry' are hard-swinging, unpretentious hard bop, and the date is a clean teaching record for what the idiom sounded like in 1955. Genre: AllMusic tags Hard Bop and Soul Jazz (S2); hard-bop carries it. Recorded 1955-06-28 and 1955-07-14, released September 1955 on Savoy (S1, S3).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia - Bohemia After Dark (recording dates and studio, label and September 1955 release, producer Ozzie Cadena, track list with composers and durations, personnel with track qualifiers, reception table incl. AllMusic 4/5 and Penguin Guide 3/4, and the quoted AllMusic review)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Bohemia_After_Dark"
+    },
+    "S2": {
+      "title": "AllMusic - Kenny Clarke, Bohemia After Dark (album page: 1955 release, styles Hard Bop / Soul Jazz, Mark Keresman review text naming the Adderley brothers' recording debut and the personnel; credits tab lists Cannonball Adderley, Nat Adderley, Donald Byrd, Hank Jones, Horace Silver, Paul Chambers, Kenny Clarke and Oscar Pettiford as composer)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/bohemia-after-dark-mw0000099767"
+    },
+    "S3": {
+      "title": "jazzdisco.org - Cannonball Adderley Catalog, Savoy MG 12017 (session-level discography: June 28, 1955 at Beltone Studios, NYC with Nat Adderley, Donald Byrd, Cannonball Adderley, Jerome Richardson, Horace Silver, Paul Chambers, Kenny Clarke and matrix numbers SKC6981-6986; July 14, 1955 at Van Gelder Studio, Hackensack, NJ with Nat Adderley, Hank Jones, Paul Chambers, Kenny Clarke for 'We'll Be Together Again', matrix SJA6993)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/cannonball-adderley/catalog/#savoy-mg-12017"
+    },
+    "S4": {
+      "title": "Discogs - Bohemia After Dark, US 1955 original Savoy LP MG-12017 (master 344719 / release 8843394: side and track numbers with durations, composers, per-instrument track qualifiers for Cannonball Adderley A1-B2, Horace Silver A1-B2, Hank Jones B3, Jerome Richardson A1-B2, Donald Byrd A1-B2, Paul Chambers and Kenny Clarke; release note that B3 'We'll Be Together Again' was added as a preview selection from the same 1955 sessions, drawn from Savoy MG 12021)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/8843394-Julian-Cannonball-Adderley-With-Horace-Silver-Paul-Chambers-3-Donald-Byrd-Nat-Adderley-Jerome-Richar"
+    },
+    "S5": {
+      "title": "iTunes Search API - Cannonball Adderley, Bohemia After Dark (collectionId 1421403444, 8 tracks, Savoy Records, releaseDate 1955-01-01)",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Cannonball+Adderley+Bohemia+After+Dark&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz release group 9267da4a-4e43-35ca-812f-e477cb54c680 'Bohemia After Dark' (Savoy MG-12017, 7-track US 1955 LP), with Cover Art Archive front image available (served from release 09d238f8-22b0-4d52-aa73-958f393dfab9)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/9267da4a-4e43-35ca-812f-e477cb54c680"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1955-06-28",
+      "1955-07-14"
+    ],
+    "multi_session": true,
+    "studio": "Beltone Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1955-06-28",
+        "site_raw": "Beltone Studios, NYC (jazzdisco session listing); Wikipedia's infobox gives a single studio for the whole album, 'Van Gelder Studio, Hackensack, NJ'",
+        "site_slug": "beltone-studios",
+        "site_new": null,
+        "epistemic": "unk",
+        "source": "S3, S1"
+      },
+      {
+        "session_date": "1955-07-14",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Ozzie Cadena",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Kenny Clarke",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-06-28",
+          "1955-07-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader and drummer; the album appears under his name on the original Savoy LP, though many reissues credit Cannonball Adderley (S2, S4)."
+      },
+      {
+        "name": "Cannonball Adderley",
+        "instrument": "alto saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Bohemia After Dark",
+          "Chasm",
+          "Willow Weep for Me",
+          "Late Entry",
+          "Hear Me Talkin' to Ya",
+          "With Apologies to Oscar"
+        ],
+        "session_dates": [
+          "1955-06-28"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Julian \"Cannonball\" Adderley",
+          "Julian Cannonball Adderley"
+        ],
+        "notes": "Recording debut (S1, S2). Not on 'We'll Be Together Again' (S1); Discogs gives A1-B2, matching. 'Willow Weep for Me' is his feature (S1)."
+      },
+      {
+        "name": "Nat Adderley",
+        "instrument": "cornet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Bohemia After Dark",
+          "Chasm",
+          "Late Entry",
+          "Hear Me Talkin' to Ya",
+          "With Apologies to Oscar",
+          "We'll Be Together Again"
+        ],
+        "session_dates": [
+          "1955-06-28",
+          "1955-07-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Recording debut (S1, S2). jazzdisco (S3) omits him from 'Willow Weep for Me' only; Discogs lists cornet without track qualification. 'We'll Be Together Again' is his feature (S1)."
+      },
+      {
+        "name": "Donald Byrd",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Bohemia After Dark",
+          "Chasm",
+          "Hear Me Talkin' to Ya",
+          "With Apologies to Oscar"
+        ],
+        "session_dates": [
+          "1955-06-28"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "CONFLICT: jazzdisco (S3) places Byrd on 'With Apologies to Oscar', 'Hear Me Talkin' to Ya', 'Bohemia After Dark' and 'Chasm'; Wikipedia (S1) lists tracks 1, 2 and 5 only, omitting 'With Apologies to Oscar'; Discogs (S4) gives trumpet without track qualification. Assigned per the session-level source, labelled unk because the sources disagree."
+      },
+      {
+        "name": "Jerome Richardson",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Bohemia After Dark",
+          "Chasm",
+          "With Apologies to Oscar",
+          "Late Entry"
+        ],
+        "session_dates": [
+          "1955-06-28"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on flute: jazzdisco (S3) has tenor on 'With Apologies to Oscar', 'Bohemia After Dark' and 'Chasm', flute on 'Late Entry'; Wikipedia (S1) lists tracks 1, 2 and 4 and describes him as playing 'tenor saxophone, or flute'. Assigned per S3 and labelled unk because the track lists disagree."
+      },
+      {
+        "name": "Horace Silver",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Bohemia After Dark",
+          "Chasm",
+          "Willow Weep for Me",
+          "Late Entry",
+          "Hear Me Talkin' to Ya",
+          "With Apologies to Oscar"
+        ],
+        "session_dates": [
+          "1955-06-28"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "The June 28 session; Hank Jones takes the piano chair on 'We'll Be Together Again' (S1, S3, S4)."
+      },
+      {
+        "name": "Hank Jones",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "We'll Be Together Again"
+        ],
+        "session_dates": [
+          "1955-07-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1955-06-28",
+          "1955-07-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Bohemia After Dark",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:06",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Oscar Pettiford"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Donald Byrd",
+          "Jerome Richardson",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Chasm",
+        "track_number": 2,
+        "side": "A",
+        "duration": "4:18",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Cannonball Adderley",
+          "Nat Adderley"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Donald Byrd",
+          "Jerome Richardson",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Willow Weep for Me",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:18",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Ann Ronell"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Late Entry",
+        "track_number": 4,
+        "side": "A",
+        "duration": "3:12",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Cannonball Adderley",
+          "Nat Adderley"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Jerome Richardson",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Hear Me Talkin' to Ya",
+        "track_number": 5,
+        "side": "B",
+        "duration": "9:06",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Cannonball Adderley",
+          "Nat Adderley"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Donald Byrd",
+          "Jerome Richardson",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "With Apologies to Oscar",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:42",
+        "session_date": "1955-06-28",
+        "composers": [
+          "Cannonball Adderley",
+          "Nat Adderley"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Donald Byrd",
+          "Jerome Richardson",
+          "Horace Silver",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "We'll Be Together Again",
+        "track_number": 7,
+        "side": "B",
+        "duration": "6:54",
+        "session_date": "1955-07-14",
+        "composers": [
+          "Carl T. Fischer",
+          "Frankie Laine"
+        ],
+        "personnel": [
+          "Kenny Clarke",
+          "Nat Adderley",
+          "Hank Jones",
+          "Paul Chambers"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "9267da4a-4e43-35ca-812f-e477cb54c680",
+    "apple_album_id": "1421403444",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/9267da4a-4e43-35ca-812f-e477cb54c680/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image available for release-group 9267da4a-4e43-35ca-812f-e477cb54c680 (served from release 09d238f8-22b0-4d52-aa73-958f393dfab9), matched by artist/title/year; pressing unverified, so is_original_cover is left null."
+      }
+    ],
+    "notes": "PLACE CONFLICT, preserved: jazzdisco's session listing (S3) puts the June 28, 1955 session at Beltone Studios, New York City, and the July 14 date at Van Gelder Studio, Hackensack, NJ; Wikipedia's infobox (S1) gives only 'Van Gelder Studio, Hackensack, NJ' for the whole album. The June 28 entry therefore records both claims and is labelled unk; the canonical beltone-studios row is used because the session-level source names it, and the July 14 Hackensack date is unaffected (1955 is well before Van Gelder's mid-1959 move to Englewood Cliffs, so the Hackensack row is correct on date alone). DATE CONFLICT, preserved: S3 assigns 'With Apologies to Oscar' to June 28 and 'We'll Be Together Again' to July 14 (matrix series SKC6981-6986 vs SJA6993, and the July 14 session is the one that adds Hank Jones); S1 has these two the other way round, June 28 for 'We'll Be Together Again' and July 14 for 'With Apologies to Oscar'. Track session dates follow S3; both tracks carry epistemic_track unk. PERSONNEL CONFLICTS: Byrd and Richardson track assignments differ between S1 and S3 and are recorded per S3 with epistemic unk (see each entry's notes). DURATION CONFLICT: sources shuffle the timings from 'Late Entry' onward - S1 prints Late Entry 6:56 and Hear Me Talkin' to Ya 3:12, while the original-LP listing (S4, and an S4 user correction) gives Late Entry 3:12 and Hear Me Talkin' to Ya 9:06, which matches AllMusic's audio listing (Late Entry 3:14, Hear Me Talkin' 9:10). The S4 values are used for the four affected tracks and each is labelled epistemic_track unk rather than asserting a winner. PACKAGING NOTE: S4 records that the original Savoy LP's B3 was a 'preview selection' drawn from the same 1955 sessions and issued on Savoy MG 12021 ('That's Nat'), i.e. 'We'll Be Together Again' is a same-session leftover rather than a freshly cut album track. Wikipedia, MusicBrainz and AllMusic all treat it as the album's seventh track, and it is kept as such here. Producer Ozzie Cadena (S1); no consulted source names a recording engineer, so the field is null rather than inferred - even though the July 14 date was cut in Van Gelder's studio, where he customarily engineered, that is inference and not recorded as fact. The album's title and first track are named for the Cafe Bohemia, but this is a studio record, not a club date (S1). Track count: seven on the original LP; the 2009 Savoy Jazz CD adds 'Caribbean Cutie (Alternate)' from the July 14 date, flagged nowhere in the album proper and excluded here."
+  },
+  "ballot": {
+    "album": "Kenny Clarke — Bohemia After Dark (1955)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Exceptional session gravity makes this more than a debut curiosity: Kenny Clarke anchors the recorded arrival of Cannonball and Nat Adderley alongside Horace Silver, Paul Chambers, Donald Byrd, and Jerome Richardson, connecting bebop's founding generation to emerging hard bop (S1–S4). Cannonball's immediately recognizable blues-rooted alto supplies a direct listening connection to his later canonical work, while the title track, \"Chasm,\" and \"Willow Weep for Me\" offer accessible discovery value. AllMusic's historical assessment and the album's repeated reissue under Cannonball's name support its enduring importance as an origin document (S1, S2).",
+    "case_against": "Historical arrival is not necessarily a load-bearing artistic statement: the dossier establishes neither broad independent canon-list consensus nor this album's status as a defining achievement for Clarke or Adderley; AllMusic's 4/5 and Penguin's 3/4 indicate respect rather than overwhelming agreement (S1, S2). Its LP identity is also somewhat assembled, with the final track drawn from a separate Nat Adderley session and presented as a preview selection, weakening the claim for a unified statement (S3, S4). Unresolved session and personnel conflicts, an internal Richardson track-credit inconsistency, and mismatched review attribution require correction before presentation, although they do not negate the music's merits.",
+    "disagreement": "Reference 1 judges session gravity and the Adderley debut sufficient for consensus_core/strong; Reference 2 judges the limited consensus, assembled LP identity, and distinction between historical first and musical necessity sufficient to hold it at contested/consider. Both clear scope without reservation and agree that personnel and lineage, rather than demonstrated canon-list consensus, carry the affirmative case.",
+    "recommendation": "The council proposes that John audition this as a contested origin-story candidate, weighing its exceptional session gravity against its less-established necessity as an album and requesting the dossier corrections before deciding.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

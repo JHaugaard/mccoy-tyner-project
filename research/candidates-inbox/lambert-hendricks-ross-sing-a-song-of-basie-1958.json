@@ -1,0 +1,528 @@
+{
+  "id": "lambert-hendricks-ross-sing-a-song-of-basie-1958",
+  "artist": "Lambert, Hendricks & Ross",
+  "album": "Sing a Song of Basie",
+  "year": 1958,
+  "label": "ABC-Paramount",
+  "catalog_number": "ABC-223",
+  "style_primary": "bebop",
+  "style_tags": [
+    "bebop",
+    "vocalese",
+    "vocal-jazz",
+    "swing"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "AllMusic 5/5, Disc 5/5, Penguin Guide to Jazz 3.5/5, Rolling Stone Jazz Record Guide 4/5 (all via S1); Grammy Hall of Fame Award, 1998 (S2)",
+  "rationale": "The record that invented vocalese as a band-sized proposition: Jon Hendricks wrote lyrics to ten Basie charts, and instead of hiring a choir to sing them, Dave Lambert multitracked himself, Hendricks and Annie Ross into a full saxophone and brass section over the Basie rhythm team of Nat Pierce, Freddie Green, Eddie Jones and Sonny Payne (S1, S3, S5). It passes the canon's signals unusually cleanly. A defining statement: nothing before it sounded like this, and the method -- three voices overdubbed into an ensemble -- became the template for everything the trio did afterward, including 'The Hottest New Group in Jazz', already in the canon. Lineage: the record's influence runs straight into the vocalese revival and into Hendricks's later work, and it was honoured with a Grammy Hall of Fame Award in 1998 (S2); Lambert, Hendricks & Ross were voted Best Vocal Group in the DownBeat Readers Poll every year from 1959 to 1963 (S2). Consensus is broad for a vocal-jazz album: AllMusic 5/5, Disc 5/5, Penguin Guide 3.5/5, Rolling Stone Jazz Record Guide 4/5 (S1). Session gravity is real but of a different kind -- the rhythm section is Basie's own working band of 1957, with Freddie Green's guitar and Sonny Payne's hi-hat doing the swinging that the voices imitate. The discovery test may be the strongest of all: 'Every Day I Have the Blues' and 'One O'Clock Jump' are immediately legible even to a listener who has never heard a vocalese record. Against it: the album is an arranging and studio-craft achievement more than an improvisational one, the ten tunes are all Basie repertoire rather than new composition, and a listener allergic to vocal jazz will find nothing here to change their mind. On style: the database has no swing or vocal-jazz code, so this is filed as bebop for consistency with the group's other canon entry, with the boundary stated plainly rather than hidden.",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article 'Sing a Song of Basie' -- released 1958 on Am-Par/ABC-Paramount, recorded August 26 - November 26, 1957, producer Creed Taylor, length 30:08, ten-track listing with durations and composers; personnel section (Dave Lambert, Jon Hendricks, Annie Ross vocals; Nat Pierce piano; Freddie Green guitar; Eddie Jones double bass; Sonny Payne drums); review scores AllMusic 5/5, Disc 5/5, The Penguin Guide to Jazz Recordings 3.5/5, The Rolling Stone Jazz Record Guide 4/5",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Sing_a_Song_of_Basie"
+    },
+    "S2": {
+      "title": "Wikipedia article 'Lambert, Hendricks & Ross' -- group formed 1957 and recorded their first album Sing a Song of Basie (1958) for ABC-Paramount; the album was awarded a Grammy Hall of Fame Award in 1998; the trio were voted Best Vocal Group in the DownBeat Readers Poll from 1959 to 1963",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Lambert,_Hendricks_%26_Ross"
+    },
+    "S3": {
+      "title": "MusicBrainz release fd75d45f-df69-4199-9e0c-aab5d5267ca4 (ABC-Paramount ABC-223, US, 1958, 10 tracks) -- per-recording credits: producer Creed Taylor, engineer Irv Greenbaum, bass Eddie Jones, drums Sonny Payne, guitar Freddie Green, piano Nat Pierce, vocals Jon Hendricks / Dave Lambert / Annie Ross (all from 1957-08-26 until 1957-11-26), recorded at Beltone Studios, New York, New York, United States",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release/fd75d45f-df69-4199-9e0c-aab5d5267ca4"
+    },
+    "S4": {
+      "title": "Discogs master 204145 'Lambert, Hendricks & Ross - Sing A Song Of Basie' (44 versions; original US LP ABC-Paramount ABC-223, 1958) -- credits: Eddie Jones bass, Sonny Payne drums, Freddie Green guitar and Nat Pierce piano, Irv Greenbaum engineer, Stanley Dance liner notes, Fran Scott cover design, Joe Eula cover photography; ten-track listing with durations",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/204145"
+    },
+    "S5": {
+      "title": "NEA Jazz Moments, 'Annie Ross on recording \"Sing a Song of Basie\"' (transcript, 2013) -- Lambert and Hendricks first hired a group of singers to do the Basie charts; the singers 'hit every note perfectly, but it didn't swing'; Lambert proposed that Ross, Hendricks and Lambert record the many vocal parts themselves and lay the tracks down one on top of the other, a then-rare multitracking technique",
+      "type": "press",
+      "url": "https://www.arts.gov/stories/jazz-moments/annie-ross-recording-sing-song-basie"
+    },
+    "S6": {
+      "title": "iTunes Search API lookup (term=Lambert Hendricks Ross Sing a Song of Basie, entity=album) -- 'Sing a Song of Basie' by Dave Lambert, Annie Ross & Jon Hendricks, collectionId 1444075197, 13 tracks, Verve Label Group release date 1957-01-01",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Lambert+Hendricks+Ross+Sing+a+Song+of+Basie&entity=album&limit=5"
+    },
+    "S7": {
+      "title": "MusicBrainz release group bd2549a3-23d6-3326-bdb7-6a6db3738fe8 ('Sing a Song of Basie', official 12-inch ABC-223 US 1958 release plus later Impulse!, GRP and Verve reissues) with Cover Art Archive front image for release d36e1448-f65d-4f67-94d3-5c8268ebba05 (1992 GRP CD)",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/bd2549a3-23d6-3326-bdb7-6a6db3738fe8"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1957-08-26/1957-11-26"
+    ],
+    "multi_session": true,
+    "studio": "Beltone Studios, New York",
+    "recording_sites": [
+      {
+        "session_date": "1957-08-26/1957-11-26",
+        "site_raw": "Beltone Studios, New York, New York, United States",
+        "site_slug": null,
+        "site_new": {
+          "name": "Beltone Studios",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": null,
+          "lat": 40.713,
+          "lon": -74.006,
+          "location_epistemic": "inf",
+          "location_source": "venue from MusicBrainz place 'Beltone Studios' (https://musicbrainz.org/release/fd75d45f-df69-4199-9e0c-aab5d5267ca4); no street address documented in the sources consulted | coords: city centroid (OSM Nominatim: New York, NY), 3-decimal precision — no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Creed Taylor",
+    "engineer": "Irv Greenbaum",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Dave Lambert",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Multitracked; sang several of the horn parts himself (S5)."
+      },
+      {
+        "name": "Jon Hendricks",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Lyricist of most of the set (S1 track listing); multitracked."
+      },
+      {
+        "name": "Annie Ross",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "S1, S3 and S4 all place her on these sessions; S5 (NEA) says she was first hired to coach the choir, then sang the multitracked parts with Lambert and Hendricks, which is consistent but worth stating because some retellings describe her as joining the trio only after the album."
+      },
+      {
+        "name": "Nat Pierce",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Count Basie's chair is filled here by Pierce, an arranger long associated with the Basie book; the sources do not credit him as arranger for this album and no arranger credit is asserted."
+      },
+      {
+        "name": "Freddie Green",
+        "instrument": "guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Member of Basie's 1957 rhythm section."
+      },
+      {
+        "name": "Eddie Jones",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Member of Basie's 1957 rhythm section."
+      },
+      {
+        "name": "Sonny Payne",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-08-26/1957-11-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Member of Basie's 1957 rhythm section."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Every Day I Have the Blues",
+        "track_number": 1,
+        "side": null,
+        "duration": "5:18",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Memphis Slim"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "It's Sand, Man!",
+        "track_number": 2,
+        "side": null,
+        "duration": "2:27",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Jon Hendricks",
+          "Dave Lambert",
+          "Ed Lewis"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Two for the Blues",
+        "track_number": 3,
+        "side": null,
+        "duration": "2:42",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Neal Hefti",
+          "Jon Hendricks"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "One O'Clock Jump",
+        "track_number": 4,
+        "side": null,
+        "duration": "3:00",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Count Basie",
+          "Eddie Durham"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Little Pony",
+        "track_number": 5,
+        "side": null,
+        "duration": "2:28",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Neal Hefti",
+          "Jon Hendricks"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Down for Double",
+        "track_number": 6,
+        "side": null,
+        "duration": "2:11",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Freddie Green",
+          "Jon Hendricks",
+          "Dave Lambert"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Fiesta in Blue",
+        "track_number": 7,
+        "side": null,
+        "duration": "3:14",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Benny Goodman",
+          "Jon Hendricks",
+          "Dave Lambert",
+          "Jimmy Mundy"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Down for the Count",
+        "track_number": 8,
+        "side": null,
+        "duration": "2:58",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Frank Foster",
+          "Melissa Ritter"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Blues Backstage",
+        "track_number": 9,
+        "side": null,
+        "duration": "2:58",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Frank Foster"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Avenue C",
+        "track_number": 10,
+        "side": null,
+        "duration": "2:52",
+        "session_date": "1957-08-26/1957-11-26",
+        "composers": [
+          "Buck Clayton",
+          "Jon Hendricks",
+          "Dave Lambert"
+        ],
+        "personnel": [
+          "Dave Lambert",
+          "Jon Hendricks",
+          "Annie Ross",
+          "Nat Pierce",
+          "Freddie Green",
+          "Eddie Jones",
+          "Sonny Payne"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "bd2549a3-23d6-3326-bdb7-6a6db3738fe8",
+    "apple_album_id": "1444075197",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "http://coverartarchive.org/release/d36e1448-f65d-4f67-94d3-5c8268ebba05/19927700794.jpg",
+        "is_original_cover": false,
+        "epistemic": "inf",
+        "notes": "Cover Art Archive returns this front image against the 1992 GRP/Impulse! CD issue, not the 1958 ABC-Paramount sleeve, so it is flagged as not the original cover."
+      }
+    ],
+    "notes": "Rating corrected after the council read: S1's infobox shows the Penguin Guide entry at 3.5/5 (three full stars and a half), not 4.5/5 as first drafted; the draft figure was wrong and the ballot below was cast on the uncorrected text, so its case-against still refers to the 4.5 figure. Recording is documented only as a span, not as discrete sessions: MusicBrainz dates every track 1957-08-26 to 1957-11-26 at Beltone Studios in New York, and S1 gives the same span; the `recording_sites` entry therefore carries the range in `session_date` (the staging step keeps the raw text in session_date_text) rather than inventing individual session days. Beltone Studios is not in the canonical place vocabulary, so it is minted here as a new place: name and city are sourced (S3), no street address is documented in anything consulted, hence `address: null` and a city-centroid coordinate with `location_epistemic: inf`. Personnel is the trio plus Basie's rhythm section only -- there is no horn section, which is the point of the record: the 'saxophones' and 'brass' are Lambert, Hendricks and Ross multitracked (S5), and no instrumental horn players are credited by S1, S3 or S4. Producer Creed Taylor is stated by S1 and S3; engineer Irv Greenbaum by S3 and S4. Sides are null because the original ABC-223 LP's side split was not confirmed against a source. Duration and title variants across sources: S1 prints 'Every Day I Have the Blues' (MB track title 'Everyday'), and durations vary by seconds between S1, S3 and S4; the S1 figures are recorded. The Apple ID points to the 2001 Verve reissue (13 tracks), the only digital edition found."
+  },
+  "ballot": {
+    "album": "Lambert, Hendricks & Ross — Sing a Song of Basie (1958)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in 1957 and released in 1958, comfortably within the window; the boundary is idiomatic, not temporal: Basie swing-based vocalese is filed as bebop for database convenience. Vocalese has canon precedent, but the references disagree over whether this album's swing orientation is merely a labeling issue or a substantive distance from the post-bebop core."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "A defining statement of ensemble vocalese, the album turns three singers into a multitracked horn section while retaining jazz phrasing and swing: Annie Ross's firsthand NEA account documents why the trio replaced a technically accurate but unswinging choir (S5). Freddie Green, Eddie Jones and Sonny Payne, joined by Nat Pierce, give that experiment a direct musical connection to Basie's band rather than merely a stylistic resemblance (S3, S4). Its reported Grammy Hall of Fame recognition and strong guide reviews support lasting stature, although those accolades are relayed through Wikipedia (S1, S2). As the formative statement behind the trio's subsequent work, it offers an unusually accessible demonstration of how instrumental jazz language becomes vocal music.",
+    "case_against": "The central achievement is arranged vocal transcription and studio construction over inherited swing repertoire, making its connection to the canon's improvisational post-bebop center less direct than its historical importance might suggest. Strong ratings do not yet establish securely verified cross-source canonical consensus: the dossier aggregates them through Wikipedia, and the reported Penguin Guide score of 4.5/5 is anomalous for that guide's four-star scale (S1). The Grammy recognition and group-level DownBeat poll victories likewise need direct verification and should not substitute for album-specific evidence of influence (S2).",
+    "disagreement": "Reference 1 argues consensus_core/must_have, treating the swing-vocalese boundary as a labeling matter and the album's defining achievement as overwhelming. Reference 2 argues contested/consider, treating its distance from the post-bebop core and secondhand critical sourcing as substantive limitations; strong priority reflects the album's defining stature without adopting either reference's assessment of urgency.",
+    "recommendation": "The council proposes that John give the album strong consideration through listening, while checking the critical citations and deciding whether its swing-to-vocalese bridge is load-bearing for his canon.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "keith-jarrett-the-survivors-suite-1977",
+  "artist": "Keith Jarrett",
+  "album": "The Survivors' Suite",
+  "year": 1977,
+  "label": "ECM",
+  "catalog_number": "ECM 1085",
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz",
+    "post-bop",
+    "ecm"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "Penguin Guide to Jazz calls it a 'masterpiece'; AllMusic 5 stars (Stacia Proefrock); Melody Maker's Jazz Album of the Year for 1978; Ted Gioia rates it 97/100 as a single track in Jazz.com's 'The Dozens: Essential Keith Jarrett'; Rolling Stone Jazz Record Guide entry; ECM's own catalogue describes it as 'the crowning achievement' of the American Quartet and 'one of the all-time enduring masterpieces in the ECM catalogue' (S1, S2, S3)",
+  "rationale": "This is the record that makes Jarrett's American Quartet a canon argument rather than a footnote to the solo concerts: a single continuous forty-nine-minute suite, composed as one piece and recorded in two LP halves, played by the quartet Jarrett had kept together since 1967 — Dewey Redman, Charlie Haden, Paul Motian (S1, S2, S3). It earns its place on lineage above all. Haden and Redman come straight out of the Ornette Coleman world already in the canon, Motian out of the Bill Evans trios, and the four of them extend the 1960s modal-and-free inheritance into large-scale composed form at exactly the moment the tradition was dispersing into electric bands; the suite is the acoustic branch's answer to what Miles and Herbie were doing in the same years (inf, reasoned from the personnel lineage and the date). The consensus is unusually strong for a 1976 record with no discrete tunes: the Penguin Guide calls it a masterpiece, AllMusic gives it five stars, Melody Maker made it Jazz Album of the Year in 1978, Ted Gioia puts it at 97/100, and ECM itself calls it the quartet's crowning achievement (S1, S2, S3). It also passes the discovery test in the plainest way — a listener sent here cold hears a band improvising inside a written architecture, with Jarrett's bass recorder opening and his soprano saxophone and celesta widening the palette, which is the acoustic tradition's largest-scale statement of the decade (S1, S2, S3). Against it: it arrives nine years past the canon's centre of gravity, so it belongs to the 1973-1985 band and must be judged on continuity, not on founding status — the ballot therefore leans scope_call and names that boundary; ECM's production signature ('brightness, lightness, and soft edges of contemporary jazz', in Proefrock's phrase) is a real aesthetic distance from the Blue Note mainstream; and the work has no separable tunes, so it cannot be excerpted the way a hard-bop classic can (S3).",
+  "sources": {
+    "S1": {
+      "title": "ECM Records product page 'The Survivors' Suite - Keith Jarrett' (ECM 1085) -- featured artists with doubling (Keith Jarrett: piano, soprano saxophone, bass recorder, celeste, osi drums; Dewey Redman: tenor saxophone, percussion; Charlie Haden: double-bass; Paul Motian: drums, percussion), 'Recorded April 1976, Tonstudio Bauer, Ludwigsburg', original release date 01.01.1977, two tracks (Beginning 27:12, Conclusion 21:18), and the label's description of the album as 'the crowning achievement of Keith Jarrett's American Quartet ... and one of the all-time enduring masterpieces in the ECM catalogue'",
+      "type": "label",
+      "url": "https://ecmrecords.com/product/the-survivors-suite-keith-jarrett/"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'The Survivors' Suite' -- recorded April 1976 at Tonstudio Bauer, Ludwigsburg, W. Germany; released 1977 on ECM 1085 ST; producer Manfred Eicher, recording engineer Martin Wieland, layout Barbara Wojirsch, cover photography Keith Jarrett; personnel with doubling (Jarrett piano/soprano saxophone/bass recorder/celeste/Osi drums; Redman tenor saxophone/percussion; Haden double bass; Motian drums/percussion); two-part track listing (Beginning 27:21, Conclusion 21:18); ratings and reception quoting AllMusic, the Penguin Guide to Jazz (9th ed., p. 769) calling it a 'masterpiece', Rolling Stone Jazz Record Guide (p. 112), Melody Maker's 1978 Jazz Album of the Year citation, and Ted Gioia's 97/100 rating in Jazz.com's 'The Dozens: Essential Keith Jarrett'",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/The_Survivors'_Suite"
+    },
+    "S3": {
+      "title": "AllMusic album page 'The Survivors' Suite' (mw0000651281, Keith Jarrett / Keith Jarrett Quartet) -- recording date April 1976, recording location 'Tonstudio Bauer, Ludwigsburg, Germany', 48:32 over two tracks (Beginning, Conclusion), styles Avant-Garde Jazz / Jazz Instrument / Piano Jazz, and Stacia Proefrock's review describing the suite as flowing between 'fiery free jazz' and 'open, meditative atmospheric pieces' while noting 'the brightness, lightness, and soft edges of contemporary jazz'",
+      "type": "encyclopedic",
+      "url": "https://www.allmusic.com/album/the-survivors-suite-mw0000651281"
+    },
+    "S4": {
+      "title": "Discogs master 26495 'Keith Jarrett - The Survivors' Suite' (ECM 1085 / 2301 085, Germany 1977; 43 versions) -- credits listing Charlie Haden bass, Paul Motian drums and percussion, Martin Wieland engineer, Barbara Wojirsch layout, Keith Jarrett composed-by and cover photography; track durations Beginning 27:34, Conclusion 21:32",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/26495-Keith-Jarrett-The-Survivors-Suite"
+    },
+    "S5": {
+      "title": "iTunes Search API lookup (term=Keith Jarrett Survivors Suite, entity=album) -- 'The Survivors' Suite' collectionId 1444130918, 3 tracks, releaseDate 1976-01-01, (P) 1977 ECM Records GmbH",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Keith+Jarrett+Survivors+Suite&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "MusicBrainz release group 2976c1d9-55fc-3a4a-913c-f117e4436df5 ('The Survivors' Suite', Keith Jarrett, first release date 1977, tags jazz and ecm) plus the Cover Art Archive front image for release fbbc425c-e775-4fef-82d3-08f2b344c407",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/2976c1d9-55fc-3a4a-913c-f117e4436df5"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1976-04"
+    ],
+    "multi_session": false,
+    "studio": "Tonstudio Bauer, Ludwigsburg, Germany",
+    "recording_sites": [
+      {
+        "session_date": "1976-04",
+        "site_raw": "Tonstudio Bauer, Ludwigsburg, Germany",
+        "site_slug": "studio-bauer-ludwigsburg",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Manfred Eicher",
+    "engineer": "Martin Wieland",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Keith Jarrett",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1976-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles: soprano saxophone, bass recorder, celesta and 'osi drums' (S1, S2). Bass recorder has no taxonomy entry; recorded here rather than invented. Composer of the entire suite; also cover photographer (S2, S4)."
+      },
+      {
+        "name": "Dewey Redman",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1976-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also credited on percussion (S1, S2)."
+      },
+      {
+        "name": "Charlie Haden",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1976-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Paul Motian",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1976-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also credited on percussion (S1, S2)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "The Survivors' Suite: Beginning",
+        "track_number": 1,
+        "side": "A",
+        "duration": "27:12",
+        "session_date": "1976-04",
+        "composers": [
+          "Keith Jarrett"
+        ],
+        "personnel": [
+          "Keith Jarrett",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "The Survivors' Suite: Conclusion",
+        "track_number": 2,
+        "side": "B",
+        "duration": "21:18",
+        "session_date": "1976-04",
+        "composers": [
+          "Keith Jarrett"
+        ],
+        "personnel": [
+          "Keith Jarrett",
+          "Dewey Redman",
+          "Charlie Haden",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "2976c1d9-55fc-3a4a-913c-f117e4436df5",
+    "apple_album_id": "1444130918",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/fbbc425c-e775-4fef-82d3-08f2b344c407/2514603714.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for the release group; matched by title, artist and year rather than by pressing, so originality of a specific sleeve is not asserted."
+      }
+    ],
+    "notes": "One session, documented only to the month: April 1976, Tonstudio Bauer, Ludwigsburg (S1, S2, S3, and Jarrett's own discography). The month-only session_date will print as '(undated)' in the place report; the day is genuinely undocumented. A conflicting claim is preserved rather than smoothed: Wikipedia's 'ECM Records discography' table lists ECM 1085 as recorded February 1976 at Talent Studio, Oslo, which is contradicted by ECM's own release page, the album article and AllMusic (all April 1976, Tonstudio Bauer, Ludwigsburg) — treated as an error in that table, recorded here as a conflict. LP indices are the original two-part layout; Apple lists 3 tracks on its digital edition, which is a reissue split and not the original programme. Durations conflict by seconds: ECM gives 27:12/21:18, Discogs 27:34/21:32, Wikipedia 27:21/21:18, AllMusic a 48:32 total; ECM's figures are recorded and the variance noted. track_assignments_complete is true because the quartet is unvarying across the whole performance — no source distinguishes personnel between the two parts, and the suite is one continuous piece. The album was released January 1977; the year field is the release year (recording year 1976 is in recording_dates)."
+  },
+  "ballot": {
+    "album": "Keith Jarrett — The Survivors' Suite (1977)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded April 1976 and released in 1977, within 1945–1985. The live boundaries are the 1973–1985 continuity test, the ECM gate, and the free-jazz edge: admissibility is established, but John must judge whether this extends the canon's modal/post-bop center."
+    },
+    "tier": "scope_call",
+    "priority": "strong",
+    "case_for": "The strongest case is a defining American Quartet statement with substantial critical recognition: Penguin's 'masterpiece,' Melody Maker's 1978 Jazz Album of the Year, and Gioia's 97/100 are reported through S2, alongside AllMusic's five-star assessment (S3); ECM's 'crowning achievement' claim is supporting label testimony, not independent consensus (S1). The personnel provide a compelling continuity argument: Haden and Redman's Ornette Coleman lineage meets Motian's Bill Evans background, making the quartet an acoustic bridge from the 1960s into the following decade rather than merely an ECM stylistic departure (inf). Its composed, approximately 49-minute architecture and movement between meditative passages and collective intensity offer a substantial discovery experience and a plausible teaching bridge into freer improvisation (S1, S3; inf).",
+    "case_against": "The suite's 'fiery free jazz' and atmospheric expanses (S3), combined with its two long movements rather than short, self-contained tunes (S1), create a genuine accessibility risk for John's stated tastes—not simply a genre-label objection. The dossier establishes distinguished antecedents and session gravity more securely than downstream influence: it supplies no documented chain of musicians or subsequent recordings transformed by this particular album. Its apparent consensus also needs qualification, because several heavyweight judgments are relayed through Wikipedia rather than directly verified, while ECM's praise is promotional; these limits matter when arguing for an exceptional place beyond the canon's central period.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John give this strong-priority scope call a full-suite audition and rule on whether its modal anchors and quartet lineage make the free-jazz and ECM expansion persuasive.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "id": "art-tatum-art-tatum-ben-webster-quartet-1958",
+  "artist": "Art Tatum",
+  "album": "The Art Tatum–Ben Webster Quartet",
+  "year": 1958,
+  "label": "Verve",
+  "catalog_number": "MGV-8220",
+  "style_primary": "cool-jazz",
+  "style_tags": [
+    "cool-jazz"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "The strongest single signal is the Penguin Guide: the album article records that the Penguin Guide to Jazz Recordings selected this reissue as part of its suggested 'core collection' of essential recordings (S1), and the article's ratings table also records AllMusic at 4/5 (S1). Standing evidence beyond the ratings: AllMusic's reviewer identifies it as 'the only album-length collaboration' between Tatum and Webster and as Tatum's last recording session before his death on 5 November 1956 (S3); the original Verve LP stayed in the catalogue long enough to be reissued by Pablo as The Tatum Group Masterpieces, Volume Eight in 1975 and again on CD in 1990 (S1, S2, S5).",
+  "rationale": "The canon currently carries no Art Tatum record at all — a plain fact about the database, and the largest single hole in its piano lineage: Powell, Silver, Kelly, Evans, Tyner and Jarrett are all in, and the player they all measured themselves against is not (obs, queried against _jazzcanon.album). This is the record to fill it with rather than a solo set, because it is Tatum late, relaxed and documented: on 11 September 1956 Norman Granz put him in a Los Angeles studio with Ben Webster, Red Callender and Bill Douglass, and it turned out to be his last session (S1, S3). It is also his only album-length meeting with Webster, and the meeting is the pleasure of the record: Webster plays melody, few notes, in front of a pianist who never stops soloing, and Granz makes it work by riding the mix — AllMusic's reviewer calls the result 'a fascinating study in contrasts' (S1, S3). The lineup is session gravity of the old school: Webster, the Ellington tenor, in the year the canon already places him (Soulville, 1957; Coleman Hawkins Encounters Ben Webster, 1957); Callender, the West Coast bass mainstay; Douglass, a drummer who worked the LA studios. Against: it is a standards date, not a manifesto; Tatum's style is stride-rooted swing rather than post-bebop, and the canon's own style vocabulary has no bucket for it (AllMusic files it under Swing, Stride, Boogie-Woogie, Piano Jazz — S3); and the recorded Tatum most often cited is the solo material, not this quartet. The case is lineage plus a genuinely beautiful, under-known record, made by a musician the canon is otherwise silent about.",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article 'The Art Tatum–Ben Webster Quartet' (released 1958, recorded 1956-09-11, Verve MGV-8220, producer Norman Granz, studios listed as Los Angeles, California; seven-track listing with durations and composers; personnel; ratings table: AllMusic 4/5, Penguin Guide — selected as part of its suggested 'core collection'; note that the reissue appeared as Pablo's Tatum Group Masterpieces Volume Eight in 1975)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/The_Art_Tatum%E2%80%93Ben_Webster_Quartet"
+    },
+    "S2": {
+      "title": "jazzdisco.org Verve Records discography, 1956 session index — 'The Art Tatum - Ben Webster Quartet': Ben Webster tenor sax, Art Tatum piano, Red Callender bass, Bill Douglass drums; Los Angeles, CA, September 11, 1956; master numbers 2990-2996 with 'All The Things You Are', 'My One And Only Love', 'My Ideal', 'Gone With The Wind', 'Have You Met Miss Jones', 'Night And Day', 'Where Or When'; catalog line Verve MGV-8220",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/verve-records/discography-1956/"
+    },
+    "S3": {
+      "title": "AllMusic album page 'Art Tatum & Ben Webster Quartet' (mw0000660477): review by William Ruhlmann — 'the only album-length collaboration between pianist Art Tatum and tenor saxophonist Ben Webster (accompanied by a rhythm section of Red Callender, bass, and Bill Douglass, drums) was this September 11, 1956, session under the auspices of Norman Granz's Verve Records label ... (It was also Tatum's last recording session before his death)'; Recording Location listed as Los Angeles, CA; credits: Art Tatum piano, Ben Webster tenor sax, Red Callender bass, Bill Douglass drums; styles Swing / Stride / Boogie-Woogie / Piano Jazz / Saxophone Jazz",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/mw0000660477"
+    },
+    "S4": {
+      "title": "The Jazz Tome liner-notes page for Verve MGV-8220 'Art Tatum – The Art Tatum-Ben Webster Quartet' (Verve MGV-8220; recorded September 11, 1956; Art Tatum piano, Ben Webster tenor sax, Red Callender bass, Bill Douglass drums; Nat Hentoff liner notes; describes the items as previously unreleased recordings cut with Ben Webster)",
+      "type": "liner-notes",
+      "url": "https://thejazztome.info/art-tatum-the-art-tatum-ben-webster-quartet/"
+    },
+    "S5": {
+      "title": "iTunes Search API result for Art Tatum / Ben Webster (collectionId 1442992144, 'The Tatum Group Masterpieces, Vol. 8 (Remastered)', 10 tracks, copyright 'This Compilation ℗ 1990 Fantasy, Inc.', releaseDate 1956-09-11, US store)",
+      "type": "api",
+      "url": "https://itunes.apple.com/search?term=Art+Tatum+Ben+Webster+Quartet&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "Wikimedia Commons/Wikipedia front-cover image file for 'The Art Tatum - Ben Webster Quartet' (upload.wikimedia.org, file used in the album article's infobox as the Verve LP cover)",
+      "type": "cover-art",
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/06/The_Art_Tatum_-_Ben_Webster_Quartet.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1956-09-11"
+    ],
+    "multi_session": false,
+    "studio": "Los Angeles, CA (room unidentified)",
+    "recording_sites": [
+      {
+        "session_date": "1956-09-11",
+        "site_raw": "Los Angeles, CA",
+        "site_slug": "los-angeles-venue-unidentified",
+        "site_new": null,
+        "epistemic": "inf",
+        "source": "S1"
+      }
+    ],
+    "producer": "Norman Granz",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Art Tatum",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic credits him additionally as soloist (S3). Last recording session before his death on 5 November 1956 (S3)."
+      },
+      {
+        "name": "Ben Webster",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Red Callender",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Bill Douglass",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "All the Things You Are",
+        "track_number": 1,
+        "side": null,
+        "duration": "7:12",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Jerome Kern",
+          "Oscar Hammerstein II"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "My One and Only Love",
+        "track_number": 2,
+        "side": null,
+        "duration": "6:15",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Guy Wood",
+          "Robert Mellin"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "My Ideal",
+        "track_number": 3,
+        "side": null,
+        "duration": "7:14",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Newell Chase",
+          "Leo Robin",
+          "Richard A. Whiting"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Gone with the Wind",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:45",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Allie Wrubel",
+          "Herb Magidson"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Have You Met Miss Jones?",
+        "track_number": 5,
+        "side": null,
+        "duration": "4:46",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Night and Day",
+        "track_number": 6,
+        "side": null,
+        "duration": "5:27",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Where or When",
+        "track_number": 7,
+        "side": null,
+        "duration": "6:24",
+        "session_date": "1956-09-11",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Art Tatum",
+          "Ben Webster",
+          "Red Callender",
+          "Bill Douglass"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1442992144",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/en/0/06/The_Art_Tatum_-_Ben_Webster_Quartet.jpg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Cover image used in the album article's infobox as the Verve LP cover; specific pressing not verified. Cover Art Archive was not used because the MusicBrainz web service returned 503 during the gather."
+      }
+    ],
+    "notes": "One session, 11 September 1956, and no other date: seven issued masters (2990-2996) are the whole album (S2, S1). Studio conflict, preserved: the sources consulted name the city only — Wikipedia gives 'Studios: Los Angeles, California' (S1) and AllMusic gives recording location 'Los Angeles, CA' (S3); jazzdisco gives 'Los Angeles, CA' with no room (S2). No source consulted names the room, so the entry uses the canonical Los Angeles (venue unidentified) place at city altitude and is marked inf rather than asserting obs on a venue nobody documented. Release-year conflict, preserved: the LP is dated 1958 by the album article (S1) and 1958 is the year recorded here; jazzdisco's catalog line prints 1957 (S2); AllMusic's page carries release date 1956 (S3) because that page is a later 15-track compilation ('Art Tatum & Ben Webster Quartet', 1:04:36) that bundles this session with Tatum trio material from other dates — it was used only for personnel, recording location and Ruhlmann's review statements, never for its programme. Producer: Norman Granz, stated by the album article and by AllMusic's reviewer (S1, S3); jazzdisco does not carry a producer credit. Engineer: null — not documented by any source consulted, and no Van Gelder-style house inference applies to a 1956 Los Angeles Verve date. Style: AllMusic files the music under Swing, Stride, Boogie-Woogie and Piano Jazz (S3); the canon's style table has none of those codes, so it is filed cool-jazz as the nearest era-and-texture match, following the canon's own treatment of Erroll Garner's Concert by the Sea — the taxonomy gap is a limitation of the vocabulary, not a claim that this is cool jazz. Alternate takes 2993-? and 2994-? exist (S2) but are reissue material and are excluded; sides are null because no source consulted gives the original LP side split."
+  },
+  "ballot": {
+    "album": "Art Tatum — The Art Tatum–Ben Webster Quartet (1958)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1956 session and both reported original LP dates (1958 in S1; 1957 in S2) fall within the window. The question is whether late recordings in the pre-bebop swing and stride tradition belong as entry points to bebop and post-bebop piano; the dossier’s cool-jazz tag is a placeholder, not a stylistic finding (S3)."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The dossier reports no Tatum in a canon that already includes Bud Powell and Bill Evans, and this quartet offers an inviting way to hear the harmonic language that makes Tatum relevant to modern jazz piano. Webster’s spare melodies give the listener a point of reference for Tatum’s dense reharmonizations in what AllMusic calls a “fascinating study in contrasts”; it was their only album-length collaboration and Tatum’s final session (S3). The Penguin Guide’s reported Core Collection selection gives this particular record a case beyond Tatum’s stature (S1).",
+    "case_against": "An in-window recording date does not make these swing and stride performances part of the bebop or post-bebop tradition (S2, S3). Even if the canon makes room for that tradition’s precursors, Tatum’s solo recordings may better explain his influence: the dossier shows why this session is distinctive, but not that these quartet performances themselves shaped later playing. The consensus evidence is narrow—a secondhand report of the Penguin selection and an AllMusic rating, without broader independent corroboration (S1, S3).",
+    "disagreement": "Reference 1 favors scope_call because it sees the lower idiom boundary as decisive; Reference 2 favors contested because opening that boundary would still leave a substantive question about whether this quartet or a solo recording best represents Tatum’s legacy.",
+    "recommendation": "John should rule on whether in-window swing and stride can qualify on lineage grounds, then weigh this quartet’s accessibility against an eligible solo Tatum set before deciding.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}
