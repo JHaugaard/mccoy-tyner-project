@@ -1,0 +1,827 @@
+{
+ "id": "duke-ellington-blues-in-orbit-1960",
+ "artist": "Duke Ellington",
+ "album": "Blues in Orbit",
+ "year": 1960,
+ "label": "Columbia",
+ "catalog_number": "CL 1400",
+ "style_primary": "post-bop",
+ "style_tags": [
+  "post-bop",
+  "hard-bop"
+ ],
+ "priority": "consider",
+ "epistemic": "obs",
+ "consensus": "Moderate, not overwhelming: Penguin Guide to Jazz Recordings 3.5/5 and AllMusic 4/5 as tabulated on the album article (S1); AllMusic's older 3-star review text is quoted there too, and the AllMusic reviewer calls it 'an album worth tracking down'. Continuous Columbia availability, reissued on CD in 2004 with bonus material (S1), and present in Apple Music's catalogue (S5), so the record has never been out of print in the digital era.",
+ "rationale": "This is the 1959 Ellington band caught off-duty and playing the blues: the Newport-era section (Cat Anderson, Clark Terry, Britt Woodman, Johnny Hodges, Paul Gonsalves, Harry Carney, Jimmy Woode) written into a small-band scale, mostly cut at an after-midnight session on 2 December 1959 when the copyist failed to appear and the arrangements had to be scribbled out on the spot (S4). That is the record's real claim: not a suite, not a statement piece, but the most relaxed documentation of the band that had just become famous at Newport, running 'C Jam Blues' and 'In a Mellow Tone' as blowing vehicles (S1). Session gravity is high in personnel terms \u2014 Hodges, Gonsalves and Carney on the same date is the canon's swing-to-bop bridge \u2014 and the discovery value is genuine: 'Three J's Blues', 'Blues in Blueprint' and 'Smada' are Ellington/Strayhorn blues heads most listeners have never heard, and Strayhorn himself takes the piano chair on two of them (S1). Against it: within Ellington's own catalogue this sits clearly below Such Sweet Thunder, The Far East Suite and Money Jungle, all already in the canon, and the album makes no compositional argument \u2014 its consensus is a solid Penguin 3.5 and AllMusic 4 rather than crown status (S1). It is a good night in the studio, honestly documented, not a defining record; the case is the band's sound and the blues idiom, and John's taste decides whether that earns a slot.",
+ "sources": {
+  "S1": {
+   "title": "Wikipedia album article 'Blues in Orbit' (track list with durations and composers, per-track personnel, recording dates and studios, ratings table: AllMusic 4/5, Penguin Guide 3.5/5)",
+   "type": "encyclopedia",
+   "url": "https://en.wikipedia.org/wiki/Blues_in_Orbit"
+  },
+  "S2": {
+   "title": "musicalphabet album entry 'Duke Ellington: Blues In Orbit' (release month May 1960, recording venues Radio Recorders Los Angeles and Columbia 30th Street New York, full personnel, Teo Macero liner notes)",
+   "type": "discography",
+   "url": "https://musicalphabet.com/2026/05/06/duke-ellington-blues-in-orbit/"
+  },
+  "S3": {
+   "title": "High Definition Tape Transfers reissue page for Blues In Orbit (engineers Fred Plaut & Lowell Frank; producers Irving Townsend for tracks 1-2 and Teo Macero for tracks 3-14)",
+   "type": "label-reissue",
+   "url": "https://www.highdeftapetransfers.ca/products/duke-ellington-blues-in-orbit-pure-dsd"
+  },
+  "S4": {
+   "title": "'On the Record' review/notes for Blues In Orbit (Teo Macero producer, Fred Plaut engineer, Columbia 30th Street Studio; Dec 2 1959 after-midnight session when the copyist failed to appear)",
+   "type": "review",
+   "url": "https://ontherecord.co/2022/12/13/duke-ellington-blues-in-orbit/"
+  },
+  "S5": {
+   "title": "iTunes Search API result for Duke Ellington 'Blues In Orbit' (collectionId 206286549, 19 tracks, released 1960-01-01, Sony/Columbia)",
+   "type": "api",
+   "url": "https://itunes.apple.com/search?term=Duke+Ellington+Blues+in+Orbit&entity=album&limit=10"
+  },
+  "S6": {
+   "title": "MusicBrainz release group for 'Blues in Orbit' (mbid faef5ea6-c453-3898-829b-c746ec7abe58)",
+   "type": "database",
+   "url": "https://musicbrainz.org/release-group/faef5ea6-c453-3898-829b-c746ec7abe58"
+  },
+  "S7": {
+   "title": "Cover Art Archive front image for a release in the Blues in Orbit release group (release fccdde3e-80c3-42b4-bd28-43be04159aed, image 45675578479)",
+   "type": "cover-art",
+   "url": "https://coverartarchive.org/release/fccdde3e-80c3-42b4-bd28-43be04159aed/45675578479.jpg"
+  }
+ },
+ "personnel_record": {
+  "recording_dates": [
+   "1958-02-04",
+   "1958-02-12",
+   "1959-02-25",
+   "1959-12-02",
+   "1959-12-03"
+  ],
+  "multi_session": true,
+  "studio": "Radio Recorders, Los Angeles, CA",
+  "recording_sites": [
+   {
+    "session_date": "1958-02-04",
+    "site_raw": "Radio Recorders, Los Angeles",
+    "site_slug": "radio-recorders",
+    "site_new": null,
+    "epistemic": "obs",
+    "source": "S1"
+   },
+   {
+    "session_date": "1958-02-12",
+    "site_raw": "Radio Recorders, Los Angeles",
+    "site_slug": "radio-recorders",
+    "site_new": null,
+    "epistemic": "obs",
+    "source": "S1"
+   },
+   {
+    "session_date": "1959-02-25",
+    "site_raw": "Columbia 30th Street Studio, New York",
+    "site_slug": "cbs-30th-street-studio",
+    "site_new": null,
+    "epistemic": "obs",
+    "source": "S1"
+   },
+   {
+    "session_date": "1959-12-02",
+    "site_raw": "Columbia 30th Street Studio, New York",
+    "site_slug": "cbs-30th-street-studio",
+    "site_new": null,
+    "epistemic": "obs",
+    "source": "S1"
+   },
+   {
+    "session_date": "1959-12-03",
+    "site_raw": "Columbia 30th Street Studio, New York",
+    "site_slug": "cbs-30th-street-studio",
+    "site_new": null,
+    "epistemic": "obs",
+    "source": "S1"
+   }
+  ],
+  "producer": "Teo Macero",
+  "engineer": "Fred Plaut",
+  "epistemic_production": "obs",
+  "personnel": [
+   {
+    "name": "Duke Ellington",
+    "instrument": "piano",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Three J's Blues",
+     "Pie Eye's Blues",
+     "Sweet and Pungent",
+     "C Jam Blues",
+     "In a Mellow Tone",
+     "The Swingers Get the Blues, Too",
+     "The Swinger's Jump",
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Source excludes him from 'Smada' and 'Blues in Blueprint', where Strayhorn plays piano."
+   },
+   {
+    "name": "Billy Strayhorn",
+    "instrument": "piano",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Smada",
+     "Blues in Blueprint"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Strayhorn at the piano on the two tracks Ellington does not play."
+   },
+   {
+    "name": "Ray Nance",
+    "instrument": "trumpet, violin",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Source lists Nance on trumpet and violin without a per-track restriction; violin doubling not itemised track by track."
+   },
+   {
+    "name": "Cat Anderson",
+    "instrument": "trumpet",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Source restricts the 1958-59 trumpet section to the tracks from the Los Angeles and Feb 1959 dates."
+   },
+   {
+    "name": "Shorty Baker",
+    "instrument": "trumpet",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Clark Terry",
+    "instrument": "trumpet",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Fats Ford",
+    "instrument": "trumpet",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Listed on the Feb 25, 1959 date only."
+   },
+   {
+    "name": "Britt Woodman",
+    "instrument": "trombone",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Listed without a per-track restriction."
+   },
+   {
+    "name": "Matthew Gee",
+    "instrument": "trombone",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Three J's Blues",
+     "Smada",
+     "Pie Eye's Blues",
+     "Sweet and Pungent",
+     "C Jam Blues",
+     "In a Mellow Tone",
+     "Blues in Blueprint",
+     "The Swingers Get the Blues, Too",
+     "The Swinger's Jump"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "The Dec 1959 trombone section."
+   },
+   {
+    "name": "Booty Wood",
+    "instrument": "trombone",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Three J's Blues",
+     "Smada",
+     "Pie Eye's Blues",
+     "Sweet and Pungent",
+     "C Jam Blues",
+     "In a Mellow Tone",
+     "Blues in Blueprint",
+     "The Swingers Get the Blues, Too",
+     "The Swinger's Jump"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Quentin Jackson",
+    "instrument": "trombone",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "John Sanders",
+    "instrument": "trombone",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Plays valve trombone (source); stored under the taxonomy's 'trombone'."
+   },
+   {
+    "name": "Jimmy Hamilton",
+    "instrument": "clarinet, tenor saxophone",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Doubles on clarinet and tenor saxophone; per-track split not documented."
+   },
+   {
+    "name": "Johnny Hodges",
+    "instrument": "alto saxophone",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Three J's Blues",
+     "Smada",
+     "Pie Eye's Blues",
+     "Sweet and Pungent",
+     "C Jam Blues",
+     "In a Mellow Tone",
+     "Blues in Blueprint",
+     "The Swingers Get the Blues, Too",
+     "The Swinger's Jump",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Absent from 'Blues in Orbit' (the Feb 12, 1958 Los Angeles date), per source."
+   },
+   {
+    "name": "Russell Procope",
+    "instrument": "alto saxophone, clarinet",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "Doubles on alto saxophone and clarinet."
+   },
+   {
+    "name": "Paul Gonsalves",
+    "instrument": "tenor saxophone",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Harry Carney",
+    "instrument": "baritone saxophone",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Jimmy Woode",
+    "instrument": "double bass",
+    "scope": "all-tracks",
+    "tracks": null,
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": ""
+   },
+   {
+    "name": "Jimmy Johnson",
+    "instrument": "drums",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Three J's Blues",
+     "Smada",
+     "Pie Eye's Blues",
+     "Sweet and Pungent",
+     "C Jam Blues",
+     "In a Mellow Tone",
+     "Blues in Blueprint",
+     "The Swingers Get the Blues, Too",
+     "The Swinger's Jump"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "The Dec 1959 drummer."
+   },
+   {
+    "name": "Sam Woodyard",
+    "instrument": "drums",
+    "scope": "selected-tracks",
+    "tracks": [
+     "Blues in Orbit",
+     "Villes Ville Is the Place, Man"
+    ],
+    "session_dates": null,
+    "epistemic": "obs",
+    "sources": [
+     "S1"
+    ],
+    "name_variants": [],
+    "notes": "The 1958 / Feb 1959 drummer."
+   }
+  ],
+  "tracks": [
+   {
+    "title": "Three J's Blues",
+    "track_number": 1,
+    "side": null,
+    "duration": "2:54",
+    "session_date": "1959-12-02",
+    "composers": [
+     "Jimmy Hamilton"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Smada",
+    "track_number": 2,
+    "side": null,
+    "duration": "2:38",
+    "session_date": "1959-12-03",
+    "composers": [
+     "Duke Ellington",
+     "Billy Strayhorn"
+    ],
+    "personnel": [
+     "Billy Strayhorn",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Pie Eye's Blues",
+    "track_number": 3,
+    "side": null,
+    "duration": "3:27",
+    "session_date": "1959-12-02",
+    "composers": [
+     "Duke Ellington"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Sweet and Pungent",
+    "track_number": 4,
+    "side": null,
+    "duration": "4:03",
+    "session_date": "1959-12-02",
+    "composers": [
+     "Billy Strayhorn"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "C Jam Blues",
+    "track_number": 5,
+    "side": null,
+    "duration": "4:52",
+    "session_date": "1959-12-02",
+    "composers": [
+     "Duke Ellington",
+     "Barney Bigard"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "In a Mellow Tone",
+    "track_number": 6,
+    "side": null,
+    "duration": "2:43",
+    "session_date": "1959-12-03",
+    "composers": [
+     "Duke Ellington",
+     "Milt Gabler"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Blues in Blueprint",
+    "track_number": 7,
+    "side": null,
+    "duration": "3:43",
+    "session_date": "1959-12-03",
+    "composers": [
+     "Duke Ellington"
+    ],
+    "personnel": [
+     "Billy Strayhorn",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "The Swingers Get the Blues, Too",
+    "track_number": 8,
+    "side": null,
+    "duration": "3:09",
+    "session_date": "1959-12-03",
+    "composers": [
+     "Duke Ellington",
+     "Matthew Gee"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "The Swinger's Jump",
+    "track_number": 9,
+    "side": null,
+    "duration": "3:53",
+    "session_date": "1959-12-03",
+    "composers": [
+     "Duke Ellington"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Britt Woodman",
+     "Matthew Gee",
+     "Booty Wood",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Jimmy Johnson"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Blues in Orbit",
+    "track_number": 10,
+    "side": null,
+    "duration": "2:29",
+    "session_date": "1958-02-12",
+    "composers": [
+     "Duke Ellington",
+     "Billy Strayhorn"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Cat Anderson",
+     "Shorty Baker",
+     "Clark Terry",
+     "Britt Woodman",
+     "Quentin Jackson",
+     "John Sanders",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Sam Woodyard"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   },
+   {
+    "title": "Villes Ville Is the Place, Man",
+    "track_number": 11,
+    "side": null,
+    "duration": "2:33",
+    "session_date": "1959-02-25",
+    "composers": [
+     "Duke Ellington"
+    ],
+    "personnel": [
+     "Duke Ellington",
+     "Ray Nance",
+     "Cat Anderson",
+     "Shorty Baker",
+     "Clark Terry",
+     "Fats Ford",
+     "Britt Woodman",
+     "Quentin Jackson",
+     "John Sanders",
+     "Jimmy Hamilton",
+     "Johnny Hodges",
+     "Russell Procope",
+     "Paul Gonsalves",
+     "Harry Carney",
+     "Jimmy Woode",
+     "Sam Woodyard"
+    ],
+    "bonus_track": false,
+    "alternate_take": false,
+    "epistemic_track": "obs",
+    "sources": [
+     "S1"
+    ]
+   }
+  ],
+  "track_assignments_complete": true,
+  "musicbrainz_release_group_mbid": "faef5ea6-c453-3898-829b-c746ec7abe58",
+  "apple_album_id": "206286549",
+  "cover_art": [
+   {
+    "role": "front",
+    "source": "cover-art-archive",
+    "url": "https://coverartarchive.org/release/fccdde3e-80c3-42b4-bd28-43be04159aed/45675578479.jpg",
+    "is_original_cover": true,
+    "epistemic": "inf",
+    "notes": "Front image from Cover Art Archive for release fccdde3e-80c3-42b4-bd28-43be04159aed inside release group faef5ea6-c453-3898-829b-c746ec7abe58; title/artist/year match, specific pressing not verified."
+   }
+  ],
+  "notes": "Five documented sessions across two cities. The original LP's eleven tracks come from four of them: 1958-02-12 at Radio Recorders ('Blues in Orbit'), 1959-02-25 at 30th Street ('Villes Ville Is the Place, Man'), 1959-12-02 (tracks 1, 3-5) and 1959-12-03 (tracks 2, 6-9). The 1958-02-04 Radio Recorders date yielded only bonus material on the 2004 CD reissue ('Track 360' plus its alternate) and is listed for completeness rather than because it supplies an original-LP track. PRODUCTION CONFLICT, preserved rather than resolved: Teo Macero is credited as producer by the reissue review and by the 2004 documentation (S3, S4) and wrote the original liner notes (S2), but the HDTT reissue page additionally credits Irving Townsend for tracks 1-2 (S3); both claims are recorded, the album-level field carries Macero. Engineers: Fred Plaut (S3, S4) with Lowell Frank also credited on the HDTT page (S3). Track sides are left null: no source consulted gives the original CL 1400 side split. 'Barney Bigard' is credited as composer of 'C Jam Blues' per the album article (S1). Personnel coverage is taken from the album article's per-track list (S1); where it imposes no restriction the scope is recorded as all-tracks."
+ },
+ "ballot": {
+  "album": "Duke Ellington \u2014 Blues in Orbit (1960)",
+  "scope_check": {
+   "in_window": true,
+   "boundary_note": "The date is unambiguously eligible, but the references differ on idiomatic scope: both identify big-band swing/blues rather than the dossier's post-bop/hard-bop tags; Reference 1 treats this as a metadata correction, while Reference 2 sees a genuine boundary with the canon's post-bebop center."
+  },
+  "tier": "contested",
+  "priority": "consider",
+  "case_for": "The strongest claim is the combination of session gravity and immediate discovery value: Hodges, Gonsalves, Carney, Nance and their colleagues make Ellington's blues language tangible, with Strayhorn at the piano on 'Smada' and 'Blues in Blueprint' (S1). The largely December 1959 program presents this orchestra in relaxed, compact performances, and the copyist-no-show account helps explain its spontaneous character (S4). Its accessible ensemble sound offers a persuasive listening-led complement to Ellington's larger conceptual statements, supported by respectable, though second-hand, Penguin and AllMusic assessments reported in S1.",
+  "case_against": "The dossier establishes an appealing record more convincingly than a load-bearing one: it supplies no strong independent canon-list consensus, defining-statement status, or documented downstream influence. Its swing-blues vocabulary does not itself establish a substantive bridge into the canon's post-bebop center, and the post-bop/hard-bop tags obscure that question. The evidence also needs repair: track-level personnel depend on S1, whose transcription here contradicts itself about Hodges appearing on the title track, while the critical ratings remain indirectly sourced. Finally, the original LP combines four sessions, so the attractive after-midnight-session narrative cannot account for the entire album.",
+  "disagreement": "Both references favor contested/consider and agree that listening pleasure and personnel stature outweigh any claim to defining-record consensus. Their genuine disagreement is over scope: Reference 1 regards swing/blues as an admissible lineage with incorrect metadata, whereas Reference 2 treats its distance from the post-bebop core as a substantive boundary and case against.",
+  "recommendation": "The council proposes John audition this as a consider-level candidate, weighing its swing-blues discovery value against its limited canonical evidence, with style metadata and personnel contradictions corrected before any staging.",
+  "confidence": "medium",
+  "_council": {
+   "references": [
+    "nous:mistralai/mistral-large-4-0",
+    "nous:google/gemini-4-hydrogen"
+   ],
+   "references_answered": 2,
+   "aggregator": "nous:openai/gpt-6.1-sol",
+   "preset": "canon-council"
+  }
+ }
+}

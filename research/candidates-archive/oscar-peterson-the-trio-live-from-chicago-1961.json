@@ -1,0 +1,355 @@
+{
+  "id": "oscar-peterson-the-trio-live-from-chicago-1961",
+  "artist": "Oscar Peterson",
+  "album": "The Trio: Live from Chicago",
+  "year": 1961,
+  "label": "Verve",
+  "catalog_number": "V-8420 (mono) / V6-8420 (stereo)",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop",
+    "mainstream-jazz",
+    "piano-jazz"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "DownBeat 4.5/5 (1 March 1962, vol. 29 no. 5); AllMusic 4/5 (Scott Yanow); The Penguin Guide to Jazz Recordings 3/4 stars (9th ed., p.1152). Three independent listing traditions agree it is a strong record without calling it a masterpiece -- the rating profile of a working live album rather than a studio statement (S1, S2).",
+  "rationale": "The Trio: Live from Chicago is the London House record -- Oscar Peterson with Ray Brown and Ed Thigpen, recorded over two nights (28-29 July 1961) during a three-week residency at the Chicago club, and the first of four LPs culled from that engagement (S1-S3, S7). It earns its place on the canon's signals. Session gravity: Brown and Thigpen were the most in-demand rhythm section of the period and Peterson's working trio for six years, and this is the group caught in its natural habitat, a club, rather than in a studio with a clock running (S1). Lineage: the London House in these years was the room where the 1960s piano-trio language was worked out in public -- Bill Evans, Ahmad Jamal, Ramsey Lewis, Erroll Garner and Marian McPartland all played and recorded there -- and this set is the fullest document of Peterson's contribution to that conversation (S7). Discovery value: 'Sometimes I'm Happy' runs 11:41 and is the record's argument in miniature, a standard stretched until the improviser's invention, not the tune, is the subject; 'In the Wee Small Hours' and 'Chicago' show the same band at two opposite temperatures (S1). The case against is honest: this is a standards programme with few surprises, as Yanow himself notes, and Night Train (1962), already in the canon, is the trio's studio landmark (S1). But the canon holds a single Oscar Peterson album, which is a conspicuous hole for one of the most celebrated pianists in the music, and the live trio is the other half of his story -- the half where the audience is in the room.",
+  "sources": {
+    "S1": {
+      "title": "AllMusic album page 'The Oscar Peterson Trio: Live from Chicago', mw0000192347 -- release date November 1961, duration 76:03, recording date 28 and 29 July 1961, recording location 'London House, Chicago, IL', styles Mainstream Jazz / Swing / Bop / Jazz Instrument / Piano Jazz, twelve-track listing with durations, full credits (Oscar Peterson piano; Ray Brown bass; Ed Thigpen drums; Jim Davis producer; Don Gold liner notes), and Scott Yanow's review ('the pianist was generally in peak form during this era ... Few surprises occur, but Peterson plays at such a consistently high level that one doesn't mind')",
+      "type": "encyclopedic",
+      "url": "https://www.allmusic.com/album/the-oscar-peterson-trio-live-from-chicago-mw0000192347"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'The Trio (Oscar Peterson album)' -- live album, released 1961 on Verve, recorded 28-29 July 1961 at The London House, Chicago, producer Norman Granz (infobox), length 76:03, seven-track LP listing plus five 1997 CD bonus tracks, per-track session dates (28 July: tracks 1-3 and 7; 29 July: tracks 4-6 and 8-12), personnel (Oscar Peterson piano; Ray Brown double bass; Ed Thigpen drums), ratings table (AllMusic 4/5, DownBeat 4.5/5, The Penguin Guide to Jazz Recordings 3/4), and the note that The Sound of the Trio, Something Warm and Put On a Happy Face draw on the same London House engagement",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/The_Trio_(Oscar_Peterson_album)"
+    },
+    "S3": {
+      "title": "Discogs release r650959 'The Trio: Live From Chicago' (Verve V6-8420 stereo, 1961; mono V-8420 as r594302) -- seven-track LP listing with side positions, durations and publishers; credits (Ray Brown bass; Ed Thigpen drums; Val Valentin engineer [recording]; Don Gold liner notes; Don Bronstein photography; Oscar Peterson piano; Jim Davis producer); 'Recorded July 1961 at The London House, Chicago'",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/650959-The-Oscar-Peterson-Trio-The-Trio-Live-From-Chicago"
+    },
+    "S4": {
+      "title": "iTunes Search API lookup for 'Oscar Peterson Trio Live from Chicago' -- collectionId 1440924211, 'The Trio - Live from Chicago (Expanded Edition)', 12 tracks, (P) 1997 The Verve Music Group, releaseDate 1961-01-01, primaryGenreName Jazz",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=oscar+peterson+trio+live+from+chicago&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 'The Trio: Live From Chicago' (9ac9c526-721e-3361-8dcd-a84302c29f69) -- Album + Live, first release date 1961-11, credited to The Oscar Peterson Trio",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/9ac9c526-721e-3361-8dcd-a84302c29f69"
+    },
+    "S6": {
+      "title": "Cover Art Archive front image for the release group (release 1cbaa0f0-f606-446e-9da7-1aca53cf1c25)",
+      "type": "cover-art",
+      "url": "http://coverartarchive.org/release/1cbaa0f0-f606-446e-9da7-1aca53cf1c25/33711235232.jpg"
+    },
+    "S7": {
+      "title": "Wikipedia article 'London House (Chicago)' -- jazz club and restaurant in Chicago at the corner of Wacker Drive and Michigan Avenue in the London Guaranty and Accident Company Building, revamped as a jazz club in 1955, closed January 1975; performers include Oscar Peterson, Bill Evans, Dave Brubeck, Ramsey Lewis, Ahmad Jamal, Erroll Garner, Marian McPartland; its 'Recorded at London House' list names Peterson's The Sound of the Trio and Something Warm",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/London_House_(Chicago)"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-07-28",
+      "1961-07-29"
+    ],
+    "multi_session": true,
+    "studio": "The London House, Chicago, IL",
+    "recording_sites": [
+      {
+        "session_date": "1961-07-28",
+        "site_raw": "The London House, Chicago",
+        "site_slug": null,
+        "site_new": {
+          "name": "London House",
+          "city": "Chicago, IL",
+          "kind": "club",
+          "address": "360 N. Michigan Avenue (London Guarantee Building), Chicago, IL",
+          "lat": 41.88797,
+          "lon": -87.62506,
+          "location_epistemic": "obs",
+          "location_source": "Wikipedia 'London House (Chicago)' (jazz club and restaurant at the corner of Wacker Drive and Michigan Avenue, in the London Guaranty and Accident Company Building); Chicago Architecture Center, London Guarantee Building (360 N. Michigan Ave.); Chicago Tribune, 'Michigan Avenue's London Guarantee Building' | coords: OSM Nominatim: 360 N. Michigan Ave, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1961-07-29",
+        "site_raw": "The London House, Chicago",
+        "site_slug": null,
+        "site_new": {
+          "name": "London House",
+          "city": "Chicago, IL",
+          "kind": "club",
+          "address": "360 N. Michigan Avenue (London Guarantee Building), Chicago, IL",
+          "lat": 41.88797,
+          "lon": -87.62506,
+          "location_epistemic": "obs",
+          "location_source": "Wikipedia 'London House (Chicago)' (jazz club and restaurant at the corner of Wacker Drive and Michigan Avenue, in the London Guaranty and Accident Company Building); Chicago Architecture Center, London Guarantee Building (360 N. Michigan Ave.); Chicago Tribune, 'Michigan Avenue's London Guarantee Building' | coords: OSM Nominatim: 360 N. Michigan Ave, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Jim Davis",
+    "engineer": "Val Valentin",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Oscar Peterson",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1961-07-28",
+          "1961-07-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader."
+      },
+      {
+        "name": "Ray Brown",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1961-07-28",
+          "1961-07-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Ed Thigpen",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1961-07-28",
+          "1961-07-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "I've Never Been in Love Before",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:35",
+        "session_date": "1961-07-28",
+        "composers": [
+          "Frank Loesser"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "In the Wee Small Hours of the Morning",
+        "track_number": 2,
+        "side": "A",
+        "duration": "8:07",
+        "session_date": "1961-07-28",
+        "composers": [
+          "Bob Hilliard",
+          "David Mann"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Chicago",
+        "track_number": 3,
+        "side": "A",
+        "duration": "8:55",
+        "session_date": "1961-07-28",
+        "composers": [
+          "Fred Fisher"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Night We Called It a Day",
+        "track_number": 4,
+        "side": "B",
+        "duration": "4:47",
+        "session_date": "1961-07-29",
+        "composers": [
+          "Tom Adair",
+          "Matt Dennis"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sometimes I'm Happy",
+        "track_number": 5,
+        "side": "B",
+        "duration": "11:41",
+        "session_date": "1961-07-29",
+        "composers": [
+          "Irving Caesar",
+          "Clifford Grey",
+          "Vincent Youmans"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Whisper Not",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:46",
+        "session_date": "1961-07-29",
+        "composers": [
+          "Benny Golson"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Billy Boy",
+        "track_number": 7,
+        "side": "B",
+        "duration": "1:46",
+        "session_date": "1961-07-28",
+        "composers": [
+          "Traditional"
+        ],
+        "personnel": [
+          "Oscar Peterson",
+          "Ray Brown",
+          "Ed Thigpen"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "9ac9c526-721e-3361-8dcd-a84302c29f69",
+    "apple_album_id": "1440924211",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "http://coverartarchive.org/release/1cbaa0f0-f606-446e-9da7-1aca53cf1c25/33711235232.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for the release group; matched by title, artist and year rather than by pressing, so originality of the sleeve is not asserted."
+      }
+    ],
+    "notes": "Two nights of the same engagement: 28 July produced 'I've Never Been in Love Before', 'In the Wee Small Hours of the Morning', 'Chicago' and 'Billy Boy'; 29 July produced 'The Night We Called It a Day', 'Sometimes I'm Happy', 'Whisper Not' (S2, citing the discography in S3). The five 1997 CD bonus tracks ('The Lonesome One', 'The Gravy Waltz', 'Woody 'n' You', 'Soon', 'Daahoud') are excluded here as reissue-only additions. Three further LPs (The Sound of the Trio, Something Warm, Put On a Happy Face) and the 1996 London House Sessions box draw on the same three-week residency, so any of those titles appearing on other albums are the same engagement, not a different date. PRODUCER CONFLICT: AllMusic (S1) and Discogs (S3) both credit Jim Davis; Wikipedia's infobox (S2) says Norman Granz. The two discographic sources are taken as stronger -- Granz had sold Verve to MGM in 1960, and Davis was the Verve staff producer on these dates -- with the Wikipedia attribution noted rather than silently dropped. Engineer Val Valentin is credited by S3 only; no other source consulted names one. PLACE: the London House is not yet in the canonical place set, so it is minted complete from S3 (venue), S7 (identity: the jazz club in the London Guarantee Building at Wacker and Michigan) and scripts/geocode-place.py (street address documented by Wikipedia and the Chicago Architecture Center, so street-level obs)."
+  },
+  "ballot": {
+    "album": "Oscar Peterson — The Trio: Live from Chicago (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The Peterson–Ray Brown–Ed Thigpen working trio, recorded live at the London House on 28–29 July 1961, supplies exceptional session gravity and a compelling demonstration of sustained ensemble swing (S1–S3). Extended performances such as the 11:41 'Sometimes I'm Happy' reveal long-form improvisational development that makes this a substantive complement to Night Train's concise studio presentation, rather than merely another appearance by the same musicians. AllMusic's assessment of Peterson in 'peak form,' together with the reported DownBeat 4.5/5 and Penguin Guide 3/4 ratings, supports strong discovery value and broad critical approval, though not overwhelming canonical consensus (S1, S2).",
+    "case_against": "The evidence establishes an excellent live date more securely than a defining, load-bearing album: no major canon-list placement is documented, and Yanow's 'Few surprises occur' identifies the limitations of its familiar standards programme (S1). DownBeat and Penguin ratings are supplied secondhand through Wikipedia, while the claim that this record helped shape 1960s piano-trio language exceeds S7's venue history and performer list. With the London House engagement distributed across several LPs, the dossier does not establish why this particular selection is the indispensable live statement or demonstrate specific downstream influence.",
+    "disagreement": "Both references judge the album contested and comfortably in scope, but they split on priority: Reference 1 assigns strong for the classic trio's live interplay and its complementary documentary value; Reference 2 assigns consider because album-specific consensus, defining-statement status, and lineage evidence remain insufficient. Reference 2 also questions the hard-bop primary tag, preferring mainstream-jazz, without treating that taxonomy issue as a scope boundary.",
+    "recommendation": "The council proposes John audition the original seven-track LP as a consider-priority live-trio candidate, weighing its extended interplay against the limited evidence for this particular album's canonical distinction.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

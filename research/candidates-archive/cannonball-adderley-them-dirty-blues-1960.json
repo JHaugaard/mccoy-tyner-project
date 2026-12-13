@@ -1,0 +1,411 @@
+{
+  "id": "cannonball-adderley-them-dirty-blues-1960",
+  "artist": "Cannonball Adderley",
+  "album": "Them Dirty Blues",
+  "year": 1960,
+  "label": "Riverside",
+  "apple_album_id": 724976982,
+  "musicbrainz_release_group_mbid": "5440c73c-e7f8-312d-acbe-c61dab77321a",
+  "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/94/9f/85/949f855b-1472-8a12-a256-7f15233913e2/00724349544758.jpg/600x600bb.jpg",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "soul-jazz"
+  ],
+  "rationale": "The studio record that put the Cannonball Adderley Quintet's working book on wax, and the album where two of the tradition's durable tunes enter it: Nat Adderley's 'Work Song' and Bobby Timmons's 'Dat Dere' both debut here (S1, S3). The Penguin Guide entry records exactly that, and AllMusic's Al Campbell review opens on the same point, calling the record one that 'contains two classic jazz compositions' (S1, S2) — so the case does not rest on a rating (AllMusic 4 stars; Penguin 3⅓, from the ratings printed on S1) but on the songbook: four of these seven tunes — 'Work Song', 'Dat Dere', 'Del Sasser', 'Jeannine' — became standards (S1). Two 1960 sessions made it, and the split is the interesting part: the New York date (February 1, Reeves Sound Studios) is the Timmons band, the Chicago date (March 29, Ter-Mar) has Barry Harris in the piano chair, so the same quintet is documented with both of the era's church-rooted pianists (S1, S3, S4). Personnel gravity: Cannonball and Nat Adderley up front, Sam Jones and Louis Hayes behind them — the rhythm team that carried the band through its Riverside years and that already appears across this canon (S1, S3). Lineage: it is the bridge from hard bop to soul jazz as a working band's music, the sound the Adderley quintet took to 'Mercy, Mercy, Mercy' six years later; 'Work Song' in particular became a standard other players kept cutting in the canon's own period. Discovery value is high — it plays immediately, it swings, and it explains why a horn-fronted quintet was the era's most popular jazz format. Its absence is a visible hole: the canon holds four Adderley-led albums and none of them is the studio statement of this band.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Them Dirty Blues — recording dates and studios (Feb 1 1960, Reeves Sound Studio, New York; Mar 29 1960, Ter-Mar Recording Studio, Chicago), 1960 LP track listing with sides and durations plus the 2000 CD reissue order and per-track session notes, full personnel with the per-track piano split (Barry Harris tracks 1-4; Bobby Timmons tracks 5-9), producer Orrin Keepnews, ratings table (AllMusic 4 stars per Al Campbell, Penguin Guide 3⅓ stars with the quote that the album 'debuts Nat's Work Song ... as well as Bobby Timmons's Dat Dere'), statement that 'Del Sasser' and 'Jeannine' also became standards, MusicBrainz release-group ID",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Them_Dirty_Blues"
+    },
+    "S2": {
+      "title": "AllMusic: Cannonball Adderley — Them Dirty Blues (Riverside, release date February 1 1960, duration 51:12; styles Hard Bop, Soul Jazz, Jazz Instrument, Saxophone Jazz; recording dates February 1 1960 & March 29 1960; recording locations 'Reeves Recording Studios, New York, NY' and 'Ter-Mar Recording Studios'; 9-track listing matching the 2000 CD reissue)",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/them-dirty-blues-mw0000193813"
+    },
+    "S3": {
+      "title": "JazzDisco: Riverside Records catalog, 300 series — RLP 12-322 'The Cannonball Adderley Quintet - Them Dirty Blues 1960', session by session: Nat Adderley, Cannonball Adderley, Bobby Timmons, Sam Jones, Louis Hayes at Reeves Sound Studios, NYC, February 1 1960 (Dat Dere take 5, Del Sasser, Soon); Nat Adderley, Cannonball Adderley, Barry Harris, Sam Jones, Louis Hayes at Ter-Mar Recording Studios, Chicago, IL, March 29 1960 (Work Song take 4, Easy Living, Jeannine, Them Dirty Blues); also released on Riverside RLP 1170",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/riverside-records/catalog-300-series/"
+    },
+    "S4": {
+      "title": "Discogs: The Cannonball Adderley Quintet — Them Dirty Blues (Riverside RLP 12-322, mono LP, US 1960, r2978766) — full credits: producer and liner notes Orrin Keepnews; engineer Jack Higgins (Reeves Sound Studios, New York); engineer Ron Malo (Ter-Mar Recording Studio, Chicago); piano Barry Harris on A1, A3, B1, B3 and Bobby Timmons on A2, A4, B2; alto sax Julian 'Cannonball' Adderley; cornet Nat Adderley; bass Sam Jones; drums Louis Hayes; per-track composer credits",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/2978766-The-Cannonball-Adderley-Quintet-Them-Dirty-Blues"
+    },
+    "S5": {
+      "title": "Apple Music / iTunes Search API: Cannonball Adderley Quintet — Them Dirty Blues, collectionId 724976982, 9 tracks, release date 1960-02-01, ℗ 2000 Blue Note Records — the streaming copy of the session",
+      "type": "metadata",
+      "url": "https://music.apple.com/us/album/them-dirty-blues/724976982"
+    },
+    "S6": {
+      "title": "Wikipedia: Chess Records — studio history used for the recording place: Chess moved to 2120 South Michigan Avenue in May 1957, the studio opened as Sheldon Recording Studios, was renamed 'Ter-Mar Studios' after Jack Weiner left in 1959 ('Ter-Mar' anagram of Terry and Marshall Chess), operated there until 1967; building designated a Chicago Landmark",
+      "type": "reference",
+      "url": "https://en.wikipedia.org/wiki/Chess_Records"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1960-02-01",
+      "1960-03-29"
+    ],
+    "multi_session": true,
+    "studio": "Reeves Sound Studio, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1960-02-01",
+        "site_raw": "Reeves Sound Studio, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1960-03-29",
+        "site_raw": "Ter-Mar Recording Studio, Chicago",
+        "site_slug": null,
+        "site_new": {
+          "name": "Ter-Mar Studios",
+          "city": "Chicago, IL",
+          "kind": "studio",
+          "address": "2120 South Michigan Avenue",
+          "lat": 41.85361,
+          "lon": -87.62422,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Chess_Records (Chess Records moved to 2120 South Michigan Avenue in May 1957; the in-house studio there was renamed Ter-Mar Studios in 1959 and operated at that address until 1967) | coords: OSM Nominatim: 2120 South Michigan Avenue, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Jack Higgins (Reeves Sound Studios, New York); Ron Malo (Ter-Mar Recording Studio, Chicago)",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Cannonball Adderley",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-02-01",
+          "1960-03-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Julian \"Cannonball\" Adderley",
+          "Julian Adderley"
+        ],
+        "notes": "Composer of the title track."
+      },
+      {
+        "name": "Nat Adderley",
+        "instrument": "cornet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-02-01",
+          "1960-03-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Work Song'. Discogs credits him as 'Cornet, Featuring'."
+      },
+      {
+        "name": "Bobby Timmons",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dat Dere",
+          "Del Sasser",
+          "Soon"
+        ],
+        "session_dates": [
+          "1960-02-01"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "New York session only. Composer of 'Dat Dere'. Discogs assigns him A2, A4, B2 — Dat Dere, Del Sasser, Soon — matching the jazzdisco session split (S3, S4)."
+      },
+      {
+        "name": "Barry Harris",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Work Song",
+          "Easy Living",
+          "Jeannine",
+          "Them Dirty Blues"
+        ],
+        "session_dates": [
+          "1960-03-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Chicago session only. Discogs assigns him A1, A3, B1, B3 — Work Song, Easy Living, Jeannine, Them Dirty Blues — matching the jazzdisco session split (S3, S4)."
+      },
+      {
+        "name": "Sam Jones",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-02-01",
+          "1960-03-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Del Sasser'."
+      },
+      {
+        "name": "Louis Hayes",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-02-01",
+          "1960-03-29"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Work Song",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:04",
+        "session_date": "1960-03-29",
+        "composers": [
+          "Nat Adderley"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Barry Harris",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Dat Dere",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:27",
+        "session_date": "1960-02-01",
+        "composers": [
+          "Bobby Timmons"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Bobby Timmons",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Easy Living",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:19",
+        "session_date": "1960-03-29",
+        "composers": [
+          "Ralph Rainger",
+          "Leo Robin"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Barry Harris",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Del Sasser",
+        "track_number": 4,
+        "side": "A",
+        "duration": "4:38",
+        "session_date": "1960-02-01",
+        "composers": [
+          "Sam Jones"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Bobby Timmons",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Jeannine",
+        "track_number": 5,
+        "side": "B",
+        "duration": "7:15",
+        "session_date": "1960-03-29",
+        "composers": [
+          "Duke Pearson"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Barry Harris",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Soon",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:32",
+        "session_date": "1960-02-01",
+        "composers": [
+          "George Gershwin",
+          "Ira Gershwin"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Bobby Timmons",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Them Dirty Blues",
+        "track_number": 7,
+        "side": "B",
+        "duration": "7:10",
+        "session_date": "1960-03-29",
+        "composers": [
+          "Cannonball Adderley"
+        ],
+        "personnel": [
+          "Cannonball Adderley",
+          "Nat Adderley",
+          "Barry Harris",
+          "Sam Jones",
+          "Louis Hayes"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "notes": "Two sessions, both documented with personnel and repertoire. February 1, 1960: Reeves Sound Studio(s), New York — the Bobby Timmons band (Dat Dere, Del Sasser, Soon, plus the alternate takes of Work Song and Dat Dere that the 2000 CD adds). March 29, 1960: Ter-Mar Recording Studio, Chicago — Barry Harris in the piano chair (Work Song, Easy Living, Jeannine, Them Dirty Blues). Producers and engineers are per Discogs (S4): Orrin Keepnews produced; Jack Higgins engineered the New York date and Ron Malo the Chicago one, so the block-level engineer field carries both with the room named. Ter-Mar is not in the canon's place list: it was Chess Records' in-house studio at 2120 South Michigan Avenue, opened in late 1957 as Sheldon Recording Studios and renamed Ter-Mar in 1959 after Jack Weiner left (S6); the documented address is street-level, so the place is created with obs coordinates. The 2000 Capitol/Blue Note CD reissue reorders the programme (Chicago titles first) and adds alternate takes of 'Work Song' and 'Dat Dere'; the seven tracks recorded here are the original LP programme per S1 and S3, and the alternates are excluded as reissue-only. One conflict is preserved, unresolved: the Adderley fan discography at cannonball-adderley.com states that the title track 'Them Dirty Blues' was 'not on original LP Riverside 12-322 but on Landmark reissue LLP 1301', while both the Discogs LP tracklist (B3) and the jazzdisco RLP 12-322 entry include it (S3, S4). Two independent discographies win over one fan page, so the track is carried as obs — but the disagreement is recorded here rather than dropped. AllMusic's recording-location field lists 'Reeves Recording Studios' where Wikipedia and jazzdisco print 'Reeves Sound Studio(s)'; same room, one canonical slug."
+  },
+  "ballot": {
+    "album": "Cannonball Adderley — Them Dirty Blues (1960)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "This is a defining document of the Adderley Quintet's working songbook: 'Work Song,' 'Dat Dere,' 'Del Sasser,' and 'Jeannine' give its seven-track programme exceptional repertoire weight, with the Penguin Guide excerpt and AllMusic commentary emphasizing the first two compositions (S1, S2). The documented piano-chair transition from Bobby Timmons to Barry Harris lets listeners hear two contrasting approaches over the same Cannonball–Nat Adderley frontline and Sam Jones–Louis Hayes foundation, making session gravity a musical argument rather than merely a personnel list (S3, S4). Its blues-and-gospel-inflected themes and buoyant quintet interplay make the hard-bop-to-soul-jazz connection immediately intelligible: a strong discovery record with lasting songbook significance.",
+    "case_against": "The dossier establishes a highly regarded album, not overwhelming independent canonical consensus: it supplies no major canon-list or Penguin Core Collection designation, and the Penguin assessment is mediated through Wikipedia (S1). The strongest competing interpretation is that In San Francisco had already established this working band's defining soul-jazz identity, while Them Dirty Blues derives more historical weight from its individual compositions than from an indispensable album-length conception. The Timmons–Harris contrast can also sound like a seam between two sessions rather than a unified statement; detailed discographical corroboration establishes what was recorded, not its canonical necessity.",
+    "disagreement": "Reference 1 votes consensus_core, treating the songbook, personnel network, and accessible hard-bop-to-soul-jazz lineage as overwhelming evidence. Reference 2 votes contested, giving substantive weight to limited independent canon-list evidence, the earlier defining achievement of In San Francisco, and the split-session identity; both agree on strong priority and unqualified scope eligibility.",
+    "recommendation": "The council proposes that John give Them Dirty Blues strong consideration as a working-band studio benchmark, while judging whether its songbook and performances establish an essential album rather than chiefly a historically important repertoire source.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

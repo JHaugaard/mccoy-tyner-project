@@ -1,0 +1,423 @@
+{
+  "id": "weather-report-black-market-1976",
+  "artist": "Weather Report",
+  "album": "Black Market",
+  "year": 1976,
+  "label": "Columbia",
+  "catalog_number": "Columbia PC 34099",
+  "style_primary": "fusion",
+  "style_tags": [],
+  "rationale": "Black Market is the Weather Report record where the Miles lineage hands the music to a working repertory band rather than a rock experiment: Zawinul and Shorter, both out of Miles Davis's electric groups, running an ensemble with two drummers, a percussionist and two bassists in transition [S1,S2,S3] (obs). It is Jaco Pastorius's first Weather Report recording — he plays on 'Cannon Ball' and his own 'Barbary Coast' while Alphonso Johnson holds the rest of the record — so the album documents the exact handover that produced Heavy Weather (1977), already in the canon [S1,S2,S7] (obs). Consensus evidence: AllMusic 4.5 of 5, the Rolling Stone Jazz Record Guide 4 of 5, the Penguin Guide to Jazz Recordings 3.5 of 4 [S1] (obs); Down Beat's 41st annual Readers Poll named it Jazz Album of the Year and the band Jazz Group of the Year, and it reached #2 on Billboard's Jazz Albums chart and #42 on the Top 200 [S2] (obs). That is real consensus in the popular and critical record of the year, but not a Penguin-core canonisation — hence the album is argued on the bridge test, not on a rating (inf). The bridge test is what the rubric asks of a fusion arrival, and this record passes it in the plainest terms: it is the direct continuation of In a Silent Way and Bitches Brew personnel into the band that carried that music through the 1970s, and it connects forward to Heavy Weather, already in the canon [S1,S2] (inf from the documented personnel and chronology). It still plays: 'Black Market', 'Gibraltar', 'Elegant People' and 'Barbary Coast' remain the band's most-played book outside Heavy Weather [S3] (inf). Case against, stated honestly: this is a transitional Weather Report album by the band's own later reputation, side one is Zawinul's Third World-flavoured writing rather than a single defining statement, and a listener looking for the fusion canon's load-bearing record already has Heavy Weather [S1,S3] (inf). Boundary: this is a fusion-gate arrival under the rubric's opened-gate rule (fusion admitted 2026-07-28, arrivals lean scope_call or contested); the argument is continuity with the electric Miles already held, never the merit of fusion as a genre. John rules.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "include": null,
+  "scope_flag": "Fusion-gate arrival at the far edge of the canon's centre of gravity: within the 1945-1985 window, admissible per the 2026-07-28 gate opening, argued on continuity with the Miles electric lineage and on the documented Weather Report succession into Heavy Weather (already in canon). 1970s electric instrumentation and a groove-first rhythm section are the case-against the rubric names, not an exclusion.",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Black Market (Weather Report album) (released March 11, 1976 on Columbia; recorded December 1975 – January 1976 at Devonshire Sound Studios, Los Angeles; produced by Joe Zawinul and Wayne Shorter; full track list with durations; states Jaco Pastorius's first Weather Report studio album and his appearance on two tracks, one his own 'Barbary Coast'; review box: AllMusic 4.5/5, The Penguin Guide to Jazz Recordings 3.5/4, The Rolling Stone Jazz Record Guide 4/5; MusicBrainz release-group id)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Black_Market_(Weather_Report_album)"
+    },
+    "S2": {
+      "title": "The Weather Report Annotated Discography — 'Black Market' (Curt Bianchi; per-track personnel for all seven titles; credits: producer/orchestrator Zawinul, co-producer Shorter, engineer Ron Malo, recorded 1975-1976 by Ron Malo at Devonshire Studios, North Hollywood, California; original release Columbia PC 34099, March 1976; Down Beat 41st annual Readers Poll Jazz Album of the Year and Jazz Group of the Year; Billboard peaks Jazz Albums 2, R&B Albums 20, Top 200 Albums 42; roster of personnel with instrument detail and per-track scope)",
+      "type": "discography",
+      "url": "https://www.weatherreportdiscography.org/black-market/"
+    },
+    "S3": {
+      "title": "AllMusic — Weather Report, Black Market (album page and Credits tab, mw0000192680: rating 4.5/5; released March 11, 1976; styles Fusion, Jazz Instrument; recording date December 1975 - January 1976; recording location Devonshire Sound / Devonshire Studios, North Hollywood, CA; credits Joe Zawinul — producer, Ron Malo — engineer, Wayne Shorter — assistant producer; personnel list; review by Richard S. Ginell)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/black-market-mw0000192680"
+    },
+    "S4": {
+      "title": "Discogs — Weather Report, Black Market, US LP Columbia PC 34099 (release 1052478: per-track credits naming Narada Michael Walden on A1-A2, Alphonso Johnson on A3, B1, B2 and B4, Don Alias on A1 and B3; credits Engineer Ron Malo, Producer/Orchestrated By Joe Zawinul, Co-producer Wayne Shorter; 'Recorded At — Devonshire Studios')",
+      "type": "web",
+      "url": "https://www.discogs.com/release/1052478-Weather-Report-Black-Market"
+    },
+    "S5": {
+      "title": "iTunes Search API — 'Black Market', Weather Report, collectionId 186245098 (7 tracks, Sony, release date 1976-03-11); bonus-track edition collectionId 516411406 (10 tracks, including three live bonus titles)",
+      "type": "other",
+      "url": "https://itunes.apple.com/search?term=weather+report+black+market&entity=album"
+    },
+    "S6": {
+      "title": "Cover Art Archive — release-group 7db657be-44b2-38ea-9296-663c5446096d (front cover image present)",
+      "type": "other",
+      "url": "https://coverartarchive.org/release-group/7db657be-44b2-38ea-9296-663c5446096d"
+    },
+    "S7": {
+      "title": "jacopastorius.com — 'Weather Report: Black Market' credits page (Jaco Pastorius bass on tracks 2 and 6; Alphonso Johnson bass on tracks 1, 3, 5 and 7; note that Jaco's first Weather Report album was this one, on two tracks, one his own composition)",
+      "type": "web",
+      "url": "https://jacopastorius.com/music/black-market/"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1975-12/1976-01"
+    ],
+    "multi_session": true,
+    "studio": "Devonshire Studios, North Hollywood, CA",
+    "recording_sites": [
+      {
+        "session_date": "1975-12/1976-01",
+        "site_raw": "Devonshire Studios, North Hollywood, California",
+        "site_slug": "devonshire-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Joe Zawinul",
+    "engineer": "Ron Malo",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Joe Zawinul",
+        "instrument": "electric piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Josef Zawinul"
+        ],
+        "notes": "Credited on the sleeve as Josef Zawinul. Plays two ARP 2600 synthesizers, Oberheim polyphonic synthesizer, Rhodes electric piano and Yamaha grand piano; 'synthesizer' is not in the instrument taxonomy, so the row records the electric piano and this note carries the rest. Producer and orchestrator."
+      },
+      {
+        "name": "Wayne Shorter",
+        "instrument": "soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Selmer soprano and tenor saxophones plus Computone Lyricon; the Lyricon is not in the taxonomy. Co-producer (AllMusic: assistant producer)."
+      },
+      {
+        "name": "Jaco Pastorius",
+        "instrument": "electric bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Cannon Ball",
+          "Barbary Coast"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S7"
+        ],
+        "name_variants": [],
+        "notes": "Fretless Fender bass. First Weather Report recording; three independent sources agree on tracks 2 and 6."
+      },
+      {
+        "name": "Alphonso Johnson",
+        "instrument": "electric bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Black Market",
+          "Gibraltar",
+          "Elegant People",
+          "Three Clowns",
+          "Herandnu"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S4",
+          "S7"
+        ],
+        "name_variants": [],
+        "notes": "Fender and Charles La Boe electric basses. Left the band during these sessions; Jaco replaced him."
+      },
+      {
+        "name": "Chester Thompson",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Ludwig drums; the annotated discography lists him on all seven titles, alongside Walden on tracks 1 and 2. Weather Report recording debut."
+      },
+      {
+        "name": "Narada Michael Walden",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Black Market",
+          "Cannon Ball"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Shares the drum chair with Thompson on tracks 1 and 2 only."
+      },
+      {
+        "name": "Alex Acuna",
+        "instrument": "percussion",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Alejandro Neciosup Acuña",
+          "Alex Acuña"
+        ],
+        "notes": "LP congas and percussion; the annotated discography lists him on all seven titles. Weather Report recording debut."
+      },
+      {
+        "name": "Don Alias",
+        "instrument": "congas",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Black Market",
+          "Barbary Coast"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Congas and percussion on tracks 1 and 6 only."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Black Market",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:30",
+        "session_date": null,
+        "composers": [
+          "Joe Zawinul"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Alphonso Johnson",
+          "Chester Thompson",
+          "Narada Michael Walden",
+          "Alex Acuna",
+          "Don Alias"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Cannon Ball",
+        "track_number": 2,
+        "side": "A",
+        "duration": "4:35",
+        "session_date": null,
+        "composers": [
+          "Joe Zawinul"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Jaco Pastorius",
+          "Chester Thompson",
+          "Narada Michael Walden",
+          "Alex Acuna"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Gibraltar",
+        "track_number": 3,
+        "side": "A",
+        "duration": "7:45",
+        "session_date": null,
+        "composers": [
+          "Joe Zawinul"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Alphonso Johnson",
+          "Chester Thompson",
+          "Alex Acuna"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Elegant People",
+        "track_number": 4,
+        "side": "B",
+        "duration": "5:02",
+        "session_date": null,
+        "composers": [
+          "Wayne Shorter"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Alphonso Johnson",
+          "Chester Thompson",
+          "Alex Acuna"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Three Clowns",
+        "track_number": 5,
+        "side": "B",
+        "duration": "3:14",
+        "session_date": null,
+        "composers": [
+          "Wayne Shorter"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Alphonso Johnson",
+          "Chester Thompson",
+          "Alex Acuna"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Barbary Coast",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:05",
+        "session_date": null,
+        "composers": [
+          "Jaco Pastorius"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Jaco Pastorius",
+          "Chester Thompson",
+          "Alex Acuna",
+          "Don Alias"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "title": "Herandnu",
+        "track_number": 7,
+        "side": "B",
+        "duration": "6:35",
+        "session_date": null,
+        "composers": [
+          "Alphonso Johnson"
+        ],
+        "personnel": [
+          "Joe Zawinul",
+          "Wayne Shorter",
+          "Alphonso Johnson",
+          "Chester Thompson",
+          "Alex Acuna"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "7db657be-44b2-38ea-9296-663c5446096d",
+    "apple_album_id": "186245098",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/7db657be-44b2-38ea-9296-663c5446096d/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image present for this release group; pressing identity not verified."
+      }
+    ],
+    "notes": "One studio location (Devonshire Studios, North Hollywood), sessions spanning December 1975 into January 1976 with a holiday break, so no day-level dates are recorded; the session_date on the place entry is the documented range. Two bassists and two drummers share the record: Johnson plays tracks 1, 3, 5 and 7, Pastorius 2 and 6; Walden plays the drum chair on 1 and 2 alongside Thompson. Primary release is the seven-track LP (Columbia PC 34099); the 2002 CD adds three live bonus titles ('Portrait of Tracy', 'Elegant People', 'Black Market') from a later band, which are not part of this record and are not listed. Down Beat's 41st annual Readers Poll named Black Market Jazz Album of the Year."
+  },
+  "ballot": {
+    "album": "Weather Report — Black Market (1976)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Within the year window by recording and release dates, but both the opened fusion gate and the 1973–1985 continuity rule apply: John must judge whether its synthesizer-and-groove vocabulary remains a load-bearing extension of the 1960s jazz lineage."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Black Market makes a concrete lineage argument: Zawinul and Shorter carry the electric-Miles inheritance into a distinctive ensemble, while Jaco Pastorius's Weather Report debut on “Cannon Ball” and “Barbary Coast” documents the bass-chair transition toward Heavy Weather [S1,S2,S7]. Its session gravity extends beyond that handover to Alphonso Johnson, Chester Thompson, Narada Michael Walden, Alex Acuña and Don Alias [S2,S4]. Down Beat's Readers Poll named it Jazz Album of the Year, and strong AllMusic, Penguin and Rolling Stone guide ratings establish substantial contemporary and retrospective esteem, though not core-list consensus [S1,S2,S3].",
+    "case_against": "Shared Miles personnel and a consequential bass-chair handover establish continuity, but do not by themselves establish that this particular album is indispensable: Weather Report had already built the bridge from Miles, and Heavy Weather already supplies the later defining statement in the canon. Its synthesizer orchestration, electric bass and groove-centered arrangements make the fusion anti-drift concern substantive rather than merely a genre-label objection [S2,S4]. The consensus evidence stops short of documented independent canon-list convergence, with Penguin and Rolling Stone ratings relayed through Wikipedia, while the dossier's claim about enduring performance frequency lacks supporting set-list evidence [S1,S3].",
+    "disagreement": "Both references choose contested and identify the same fusion and post-1972 continuity boundaries, but they disagree on priority and the bridge's weight: Reference 1 assigns strong, treating the Pastorius handover and session gravity as a significant addition to an existing lineage; Reference 2 assigns consider, arguing that a later personnel transition is less load-bearing than the dossier claims and risks discographical completionism.",
+    "recommendation": "The council proposes that John audition Black Market as a contested, consider-priority candidate, asking whether its ensemble identity adds a distinct lineage lesson beyond the documented transition toward Heavy Weather.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

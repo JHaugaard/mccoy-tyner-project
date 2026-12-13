@@ -1,0 +1,431 @@
+{
+  "id": "miles-davis-ascenseur-pour-lechafaud-1958",
+  "artist": "Miles Davis",
+  "album": "Ascenseur pour l'échafaud",
+  "year": 1958,
+  "label": "Fontana",
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "Real ratings, not just reputation: the Wikipedia album article's ratings table records AllMusic 4.5/5 and The Penguin Guide to Jazz Recordings 4/5 (S1). Standing evidence beyond the ratings table: the US Columbia release that carried this music, Jazz Track, was nominated for a 1960 Grammy for Best Jazz Performance, Solo or Small Group (S1); the album re-entered the UK Jazz & Blues Albums chart at No. 4 in 2026 (S1); and it has drawn scholarly attention specifically as the origin point of Davis's modal practice (Pejrolo, 'Transatlantic Interplays: The Origins of Miles Davis's Modal Jazz in Ascenseur pour l'échafaud', Atlantic Studies, 2006, cited on S1).",
+  "rationale": "Ascenseur pour l'échafaud is the record where Miles Davis's modal thinking first becomes audible as a working method, two years before Kind of Blue, and it did so in a single night: on 4 December 1957 he took the quartet he had been touring Europe with — Barney Wilen, René Urtreger, Pierre Michelot, Kenny Clarke — into Le Poste Parisien in Paris, gave them a few harmonic sequences sketched in his hotel room, and improvised the score live against loops of Louis Malle's film (S1, S4, S5). The session gravity is genuine and unusual: Kenny Clarke, the drummer of the first bebop records, living in Paris, playing behind Davis; Michelot and Urtreger the core of the French modern school; Wilen nineteen years old and already the sound of French jazz tenor. It is also a bridge record in the literal sense — the American bebop lineage meeting the Paris scene, recorded and released in France on Fontana in 1958 and only reaching the US as side one of Columbia's Jazz Track (S1). The five signals: lineage is the strongest (Wikipedia and the scholarly literature both place it immediately before Milestones and Kind of Blue, S1); it still plays — the cues are moody, spare, endlessly listenable, and unlike anything else in the canon it is a record heard first as atmosphere and only afterwards as structure; consensus is real but secondary (AllMusic 4.5/5, Penguin 4/5, S1). Against: it is a soundtrack of short cues rather than a programme of extended improvisations, the original 10-inch LP runs only about 26 minutes (S1), and a listener wanting the full statement will reach for Milestones instead. The case is that this IS the statement in embryo, documented, and the canon's Miles arc is visibly incomplete without the night it started.",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia album article 'Ascenseur pour l'échafaud (soundtrack)' (recorded 1957-12-04/05 at Le Poste Parisien Studio, Paris; released 1958 on Fontana; original 10-inch LP track list with durations and sides; personnel; ratings table: AllMusic 4.5/5, Penguin Guide 4/5; Jazz Track Grammy nomination 1960; MusicBrainz release group ID)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Ascenseur_pour_l%27%C3%A9chafaud_(soundtrack)"
+    },
+    "S2": {
+      "title": "AllMusic album page 'Ascenseur pour l'Échafaud [Original Motion Picture Soundtrack]' (mw0000203518): release date 1958, 10-track original programme with durations, styles listed as Hard Bop / Jazz Instrument / Original Score / Soundtracks / Trumpet Jazz, credits list Miles Davis as composer and primary artist only, moods Dreamy / Lonely / Calm-Peaceful / Yearning",
+      "type": "database",
+      "url": "https://www.allmusic.com/album/ascenseur-pour-l%C3%8Echafaud-original-motion-picture-soundtrack--mw0000203518"
+    },
+    "S3": {
+      "title": "iTunes Search API result for Miles Davis 'Ascenseur pour l'échafaud' (collectionId 1389716930, 27 tracks, copyright 'This Compilation ℗ 1958 Decca Records France', releaseDate 1958-01-29, US store)",
+      "type": "api",
+      "url": "https://itunes.apple.com/search?term=Miles+Davis+Ascenseur+pour+l%27echafaud&entity=album&limit=10"
+    },
+    "S4": {
+      "title": "Wikipedia film article 'Elevator to the Gallows' (recording section: Davis and band went to Le Poste Parisien studios at 10 p.m. on 4 December 1957, played four hours, finished the score by 5 a.m.; Marcel Romano, promoter, organised the project and introduced Davis to Malle; band drawn from Davis's European tour)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Elevator_to_the_Gallows"
+    },
+    "S5": {
+      "title": "uDiscoverMusic feature 'Ascenseur Pour L'Échafaud: Miles Davis' Groundbreaking Foray Into Modal Jazz' (Marcel Romano's account of Davis writing phrases at a hotel piano; recording at 'Le Post Parisian studios' on Wednesday 4 December 1957 at 10 pm; Pierre Michelot's account that all but 'Sur L'Autoroute' had only the most succinct guidance)",
+      "type": "article",
+      "url": "https://www.udiscovermusic.com/stories/ascenseur-pour-lechafaud-miles-davis/"
+    },
+    "S6": {
+      "title": "Cover Art Archive front image for a release in the Ascenseur pour l'échafaud release group (release d69b1cdc-6a5c-4681-8336-37011c31535a, image 11065767750)",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release/d69b1cdc-6a5c-4681-8336-37011c31535a/11065767750.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1957-12-04"
+    ],
+    "multi_session": false,
+    "studio": "Le Poste Parisien Studio, Paris, France",
+    "recording_sites": [
+      {
+        "session_date": "1957-12-04",
+        "site_raw": "Le Poste Parisien Studio, Paris",
+        "site_slug": null,
+        "site_new": {
+          "name": "Le Poste Parisien",
+          "city": "Paris, France",
+          "kind": "studio",
+          "address": null,
+          "lat": 48.853,
+          "lon": 2.348,
+          "location_epistemic": "inf",
+          "location_source": "Wikipedia album article (S1) and film article (S4) name 'Le Poste Parisien Studio, Paris' with no street address; coords: city centroid (OSM Nominatim: Paris, France), 3-decimal precision — no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": null,
+    "engineer": null,
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Miles Davis",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Composer of all ten pieces on the original LP (S1, S2); led the date and improvised the cues from harmonic sequences sketched in his hotel room (S1, S5)."
+      },
+      {
+        "name": "Barney Wilen",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Générique",
+          "Sur l'autoroute",
+          "Florence sur les Champs Élysées",
+          "Au bar du Petit Bac"
+        ],
+        "session_dates": [
+          "1957-12-04"
+        ],
+        "epistemic": "inf",
+        "sources": [
+          "S1"
+        ],
+        "name_variants": [],
+        "notes": "The Wikipedia personnel list gives Wilen's coverage by CD track numbers (1-4, 13-17, 19, 21, 25); the original 10-inch LP programme is CD tracks 17-26, so the LP tracks named here are a derived mapping, marked inf rather than obs. Absent from the trio cues (S1)."
+      },
+      {
+        "name": "René Urtreger",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Générique",
+          "L'assassinat de Carala",
+          "Julien dans l'ascenseur",
+          "Florence sur les Champs Élysées",
+          "Au bar du Petit Bac",
+          "Chez le photographe du motel"
+        ],
+        "session_dates": [
+          "1957-12-04"
+        ],
+        "epistemic": "inf",
+        "sources": [
+          "S1"
+        ],
+        "name_variants": [],
+        "notes": "Coverage derived from the CD track numbers in the Wikipedia personnel list (1-4, 6-7, 9-11, 13-14, 17-18, 20-21, 25-26) mapped onto the LP programme (CD 17-26) — an inference, hence inf. Absent from 'Sur l'autoroute', 'Dîner au motel', 'Évasion de Julien' and 'Visite du vigile' (S1)."
+      },
+      {
+        "name": "Pierre Michelot",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Kenny Clarke",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "American drummer then living in Paris; had played on the founding bebop sessions with Gillespie and Parker (S1, S4)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Générique",
+        "track_number": 1,
+        "side": "A",
+        "duration": "2:45",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Barney Wilen",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "L'assassinat de Carala",
+        "track_number": 2,
+        "side": "A",
+        "duration": "2:10",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Sur l'autoroute",
+        "track_number": 3,
+        "side": "A",
+        "duration": "2:15",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Barney Wilen",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Julien dans l'ascenseur",
+        "track_number": 4,
+        "side": "A",
+        "duration": "2:07",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Florence sur les Champs Élysées",
+        "track_number": 5,
+        "side": "A",
+        "duration": "2:50",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Barney Wilen",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Dîner au motel",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:58",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Évasion de Julien",
+        "track_number": 7,
+        "side": "B",
+        "duration": "0:53",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Visite du vigile",
+        "track_number": 8,
+        "side": "B",
+        "duration": "2:00",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Au bar du Petit Bac",
+        "track_number": 9,
+        "side": "B",
+        "duration": "2:50",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Barney Wilen",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Chez le photographe du motel",
+        "track_number": 10,
+        "side": "B",
+        "duration": "3:50",
+        "session_date": "1957-12-04",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "René Urtreger",
+          "Pierre Michelot",
+          "Kenny Clarke"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "inf",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "c5bfc8df-ca3a-3cd1-a8b7-b453e023a84c",
+    "apple_album_id": "1389716930",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/d69b1cdc-6a5c-4681-8336-37011c31535a/11065767750.jpg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Front image from Cover Art Archive for release d69b1cdc-6a5c-4681-8336-37011c31535a inside release group c5bfc8df-ca3a-3cd1-a8b7-b453e023a84c; title and artist match, specific pressing not verified."
+      }
+    ],
+    "notes": "One session, recorded the night of 4 December 1957 into the early hours of 5 December (10 p.m. start, finished by 5 a.m. — S1, S4); recording_dates carries the start date only because the sources describe a single continuous session that crossed midnight, and that date is the one the recording_sites entry is tied to. Le Poste Parisien is not in the canonical place set: it is minted here as a new place, city-precision only, because no source consulted documents a street address. Producer: explicitly null. The session was organised by the promoter Marcel Romano (S4, S5) and AllMusic credits no producer at all (S2); 'organised the recording' is not an album producer credit, so no name is asserted. Engineer: null, not documented in any source consulted. Label conflict preserved: the original release is French Fontana in 1958 (S1, S2, S3); in the US the music first appeared as side one of Columbia's Jazz Track (1959), which is a different album and is not this record (S1). The AllMusic page used here is the 27-track digital 'Original Motion Picture Soundtrack' whose 10-track core matches the original LP programme (S2); its style tags (Hard Bop, Original Score) are AllMusic's and differ from the modal-jazz reading used here, which follows the album article's cited genre (S1) and the record's documented place in Davis's modal development. The CD-era complete edition adds alternate takes and un-reverbed versions (S1); only the original 10-inch LP programme is recorded here. Per-track coverage for Wilen and Urtreger is derived from the CD numbering in the Wikipedia personnel list and is marked inf throughout; Davis, Michelot and Clarke are on every track per the album personnel list."
+  },
+  "ballot": {
+    "album": "Miles Davis — Ascenseur pour l'échafaud (1958)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The overnight Paris session lets listeners hear Davis testing an early modal approach before Milestones and Kind of Blue: the group improvised to Louis Malle’s film from sparse harmonic sketches, a link examined by Pejrolo in Atlantic Studies (S1, S4, S5). Kenny Clarke’s presence alongside Barney Wilen, René Urtreger, and Pierre Michelot makes the date a meeting of American bebop and French modern jazz (S1, S4). The spare, nocturnal cues are compelling even without the film, and the strong AllMusic and Penguin ratings reported in S1 support the record’s critical standing.",
+    "case_against": "The original ten-cue LP offers brief improvisations shaped by scenes rather than the sustained development that makes Milestones and Kind of Blue fuller accounts of Davis’s modal turn (S1, S2). The dossier documents favorable reviews but not repeated placement on independent canon lists, and the Grammy nomination went to Jazz Track, a different release that paired the Paris cues with another session (S1). The evidence thus makes a stronger case for the soundtrack as an illuminating precursor than as an indispensable statement in its own right.",
+    "disagreement": "Both references find no scope boundary and favor strong priority. Reference 1 votes consensus_core, judging the lineage, personnel, and critical reception decisive despite the short cue format; Reference 2 votes contested, finding that the format and limited album-specific consensus leave a substantive case against core status.",
+    "recommendation": "The council proposes that John give the original ten-cue LP a priority listen alongside Milestones and decide whether hearing Davis’s modal approach take shape adds something the later records cannot supply.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}

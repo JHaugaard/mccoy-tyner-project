@@ -1,0 +1,354 @@
+{
+  "id": "max-roach-members-dont-git-weary-1968",
+  "artist": "Max Roach",
+  "album": "Members, Don't Git Weary",
+  "year": 1968,
+  "label": "Atlantic",
+  "catalog_number": "SD 1510",
+  "style_primary": "post-bop",
+  "rationale": "Roach's late-1960s quintet statement, and the record AllMusic's reviewer Alex Henderson calls 'one of the finest post-bop dates Roach recorded during that decade' (S2, quoted in S1). Consensus is favourable but not unanimous across listing traditions, and the Wikipedia article tabulates the notices it can cite (S1): AllMusic 4 stars, The Penguin Guide to Jazz Recordings 3.5/4, and Tom Hull B+. Session gravity is the strongest argument: the quintet is a roll-call of the next decade's organizers - Charles Tolliver (Music Inc., Strata-East), Gary Bartz (NTU 70, Milestone), Stanley Cowell (Strata-East co-founder), Jymie Merritt (Roach's bassist since the Brown/Roach era) - and Andy Bey's gospel-inflected vocal on the title piece is the record's signature (S2). Lineage runs forward rather than back: the electric bass and modal harmony here are the bridge from Roach's 1960s Candid/Impulse! work to the 1970s black-music collectives those same sidemen founded, a continuity the fusion line of 1970-71 did not take. AllMusic tags it Hard Bop and Post-Bop (S2); post-bop carries it, since the program is Cowell/Bartz/Merritt originals with modal rather than boppish harmony. Recorded June 1968 at RCA Studio B, New York, in two sessions (S1, S2, S3).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia - Members, Don't Git Weary (recording dates, studio, track list and composers, personnel and technical credits, reception table incl. AllMusic 4 stars, Penguin Guide 3.5/4, Tom Hull B+, and the quoted AllMusic review)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Members,_Don%27t_Git_Weary"
+    },
+    "S2": {
+      "title": "AllMusic - Max Roach, Members, Don't Git Weary (album page: Alex Henderson review text, full credits tab, recording date 'June 25, 1968 - July, 1968', recording location RCA Studio B, styles Hard Bop / Post-Bop, track durations)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/members-dont-git-weary-mw0000246403"
+    },
+    "S3": {
+      "title": "jazzdisco.org - Max Roach Catalog, Atlantic SD 1510 (per-session dates and matrix numbers: June 25, 1968 = Effi/Equipoise/Libra/Absolutions; July 26, 1968 = Members, Don't Git Weary/Abstrutions with Andy Bey vocal)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/max-roach/catalog/#atlantic-sd-1510"
+    },
+    "S4": {
+      "title": "iTunes Search API - Max Roach, 'Members Don't Get Weary' (collectionId 310537691, 6 tracks, Atlantic, releaseDate 1968-06-01)",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Max+Roach+Members+Dont+Git+Weary&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 3d9294d9-04af-4af9-a0f3-30feb38a74c0 with Cover Art Archive front image link",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/3d9294d9-04af-4af9-a0f3-30feb38a74c0"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1968-06-25",
+      "1968-07-26"
+    ],
+    "multi_session": true,
+    "studio": "RCA Studio B, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1968-06-25",
+        "site_raw": "RCA Studio B, New York City",
+        "site_slug": "rca-victor-studios-new-york",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1968-07-26",
+        "site_raw": "RCA Studio B, New York City",
+        "site_slug": "rca-victor-studios-new-york",
+        "site_new": null,
+        "epistemic": "unk",
+        "source": "S3"
+      }
+    ],
+    "producer": "Joel Dorn",
+    "engineer": "Paul Goodman",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Max Roach",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader; composer of the title piece (S1, S3)."
+      },
+      {
+        "name": "Charles Tolliver",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic credits him as guest artist (S2)."
+      },
+      {
+        "name": "Gary Bartz",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Libra' (S1, S2, S3)."
+      },
+      {
+        "name": "Stanley Cowell",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on electric piano: Wikipedia lists 'piano, electric piano' (S1) and the AllMusic review says 'acoustic and electric piano' (S2); the credits table itself lists only Piano (S2). Composer of 'Abstrutions', 'Effi', 'Equipoise' (S1, S3)."
+      },
+      {
+        "name": "Jymie Merritt",
+        "instrument": "electric bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Electric bass, not double bass - all three sources agree (S1, S2, S3). Composer of 'Absolutions'."
+      },
+      {
+        "name": "Andy Bey",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Members, Don't Git Weary"
+        ],
+        "session_dates": [
+          "1968-07-26"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Vocal on the title track only; all other selections instrumental (S1, S2). jazzdisco places his vocal on the second session (S3)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Abstrutions",
+        "track_number": 1,
+        "side": null,
+        "duration": "3:40",
+        "session_date": "1968-07-26",
+        "composers": [
+          "Stanley Cowell"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Libra",
+        "track_number": 2,
+        "side": null,
+        "duration": "4:58",
+        "session_date": "1968-06-25",
+        "composers": [
+          "Gary Bartz"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Effi",
+        "track_number": 3,
+        "side": null,
+        "duration": "6:15",
+        "session_date": "1968-06-25",
+        "composers": [
+          "Stanley Cowell"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Equipoise",
+        "track_number": 4,
+        "side": null,
+        "duration": "6:22",
+        "session_date": "1968-06-25",
+        "composers": [
+          "Stanley Cowell"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Members, Don't Git Weary",
+        "track_number": 5,
+        "side": null,
+        "duration": "5:32",
+        "session_date": "1968-07-26",
+        "composers": [
+          "Max Roach"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt",
+          "Andy Bey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Absolutions",
+        "track_number": 6,
+        "side": null,
+        "duration": "4:39",
+        "session_date": "1968-06-25",
+        "composers": [
+          "Jymie Merritt"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Charles Tolliver",
+          "Gary Bartz",
+          "Stanley Cowell",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "3d9294d9-04af-4af9-a0f3-30feb38a74c0",
+    "apple_album_id": "310537691",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/3d9294d9-04af-4af9-a0f3-30feb38a74c0/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image available for release-group 3d9294d9-04af-4af9-a0f3-30feb38a74c0 (served from release 86f73454-03a9-39d6-9ec8-23d1c85b52d0), matched by artist/title/year; the exact pressing is unverified, so is_original_cover is left null rather than asserted."
+      }
+    ],
+    "notes": "Two sessions, both at RCA Studio B in New York - the room within RCA Victor's New York studios at 155 East 24th Street, mapped to the canonical row rca-victor-studios-new-york (the precheck's 82-place vocabulary has no separate 'Studio B' row; it is the same building, not a different venue). DATE CONFLICT preserved: Wikipedia (S1) dates the sessions June 25 and June 26, 1968; jazzdisco (S3) dates the two sessions June 25 and July 26, 1968; AllMusic (S2) gives 'June 25, 1968 - July, 1968' and therefore supports July. The dossier carries June 25 + July 26, and the second recording_sites entry is labelled unk rather than obs because the session date itself is contested; the two tracks from that session (Abstrutions, Members, Don't Git Weary) carry epistemic_track unk for the same reason. The track-to-session split is not in dispute - S1 (tracks 2-4, 6 on the first date; tracks 1 and 5 on the second) and S3 (first date: Effi, Equipoise, Libra, Absolutions; second date: Members, Don't Git Weary, Abstrutions) agree exactly. Personnel: the sextet is identical in S1, S2 and S3 with no variant spellings; Andy Bey's vocal is confined to the title track in every source. Production: Joel Dorn producer and Paul Goodman engineer per S1 and S2. AllMusic's credits table also carries Mark Fellows (engineer), Donald Elfman and Naomi Yoshii (producers) and Eddie Williams / Kevin Le Gendre (liner notes) - those belong to the 1999 Koch and later CD reissues, not the 1968 Atlantic LP, so they are recorded here as reissue credits and not adopted as the original production team. Sides are null: no consulted source publishes the original Atlantic SD 1510 side split, and the LP is unverified for a 3-and-3 division, so nothing is assumed. Catalogue Atlantic SD 1510 (S1, S3). iTunes (S4) lists the album as 'Members Don't Get Weary' - a reissue spelling variant, same 6 tracks, collectionId 310537691, releaseDate 1968-06-01. No alternate takes and no bonus tracks on the original programme."
+  },
+  "ballot": {
+    "album": "Max Roach — Members, Don't Git Weary (1968)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The strongest argument is session gravity: Roach brings together Charles Tolliver, Gary Bartz, Stanley Cowell, and Jymie Merritt, with Andy Bey on the title track—a consequential meeting of musicians connecting 1960s post-bop to the following decade's independent Black jazz networks (personnel and compositions: S1–S3; broader historical connection: inference). Cowell's compositions and Bey's gospel-inflected vocal offer an accessible, distinctive discovery route into that continuity, without electric instrumentation displacing the post-bop framework. Alex Henderson calls it 'one of the finest post-bop dates Roach recorded during that decade' (S2), while favorable AllMusic, Penguin Guide, and Tom Hull ratings establish substantial critical esteem (S1).",
+    "case_against": "Critical esteem is not yet demonstrated canonical consensus: the dossier supplies favorable ratings but no documented Penguin Core Collection designation, major canon-list recurrence, or musician testimony establishing this album as indispensable. Its strongest evaluative quotation comes from a single AllMusic review, whereas most remaining sources establish discographical facts rather than artistic significance. The forward-lineage argument also risks counting personnel gravity twice: these musicians' later achievements do not establish this recording's audible influence, and their own leadership records may articulate that independent post-bop development more definitively.",
+    "disagreement": "Both references judge the album contested and squarely in scope, but Reference 1 assigns strong priority while Reference 2 assigns consider. They also differ in how firmly they credit the lineage claim: Reference 1 accepts the historical connection while questioning its sonic force; Reference 2 emphasizes that the dossier does not independently source the claimed connection to the later collectives.",
+    "recommendation": "The council proposes that John give this a strong-priority listening review for its ensemble and compositional strengths, while treating its canonical indispensability and downstream influence as unproven.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

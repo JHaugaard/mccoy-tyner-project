@@ -1,0 +1,436 @@
+{
+  "id": "max-roach-deeds-not-words-1958",
+  "artist": "Max Roach",
+  "album": "Deeds, Not Words",
+  "year": 1958,
+  "label": "Riverside",
+  "catalog_number": "Riverside RLP 12-280",
+  "style_primary": "hard-bop",
+  "style_tags": [],
+  "rationale": "Deeds, Not Words is the record where Max Roach's 1958 quintet stopped being a hard-bop band and became something formally stranger: trumpet, tenor, tuba and bass around the drums, with no chordal instrument at all [S1,S2] (obs). That instrumentation is the case for the record and the reason it is not simply another hard-bop date — Ray Draper's tuba is the bass-line and the trombone section at once, freeing Art Davis to walk, and AllMusic's reviewer hears exactly that: 'fine music from a group that was trying to stretch themselves beyond hard bop,' rated 4.5 of 5 [S1,S3] (obs), with the Penguin Guide to Jazz Recordings at 4 stars [S1] (obs). Consensus is real but not overwhelming — two independent rating traditions agree it is a strong record, neither calls it a cornerstone (inf). Lineage is the stronger argument for this canon: this is Booker Little's early working document with Roach, the trumpet voice whose own Out Front (1961) is already in the canon, and the date that put George Coleman's tenor in front of a working band four years before his Miles Davis years [S1,S2] (obs for personnel and track attribution; inf for the 'before Miles' framing). Session gravity is high by the rubric's own test — Roach plus Little plus Coleman is a room that matters, and the tuba makes it a one-off rather than a template [S1,S2] (obs). It still plays: 'Jodie's Cha-Cha' and the title track (both Bill Lee compositions) sit beside Roach's drum solo 'Conversation', so the album reads as a band date and a drummer's statement in the same programme [S1,S2] (obs). Trade-off stated plainly: this is a second-tier famous Roach album next to We Insist! and Percussion Bitter Sweet, both already in the canon; its claim is the ensemble, not the reputation (inf).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "include": null,
+  "scope_flag": "Inside the 1945-1985 window and squarely in the hard-bop tradition; no style-boundary question. The only unusual feature is the chordal-instrument-free quintet (tuba instead of piano), which is an arranging choice, not a genre edge.",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Deeds, Not Words (release 1958 on Riverside RLP 12-280; recorded September 4, 1958, New York City; full track list with durations; personnel with per-track ranges: Booker Little, Ray Draper, George Coleman and Art Davis on tracks 1-6, Oscar Pettiford on the track-8 bonus only; review box: AllMusic 4.5/5, The Penguin Guide to Jazz Recordings 4/4; note that track 8 comes from the Sonny Rollins Freedom Suite sessions; MusicBrainz release-group id)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Deeds,_Not_Words"
+    },
+    "S2": {
+      "title": "jazzdisco.org — Max Roach catalog (session entry 'Max Roach - Deeds, Not Words', Riverside RLP 12-280: Booker Little trumpet #1-6, Ray Draper tuba #1-6, George Coleman tenor #1-6, Art Davis bass #1-6, Max Roach drums; Reeves Sound Studios, NYC, September 4, 1958; tracks 1-7; reissue history RLP 1122, OJC-304; OJC CD entry adding Oscar Pettiford bass and Max Roach drums at WOR Studios, NYC, March 7, 1958 for 'There Will Never Be Another You')",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/max-roach/catalog/"
+    },
+    "S3": {
+      "title": "AllMusic — Max Roach, Deeds, Not Words (album page and Credits tab, mw0000651771: rating 4.5/5; released September 4, 1958; 43:27; styles Hard Bop, Mainstream Jazz, American Popular Song; recording location 'Reeves Sound Studios, New York, NY'; credits Orrin Keepnews — producer, audio production, liner notes; Jack Higgins — engineer)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/deeds-not-words-mw0000651771"
+    },
+    "S4": {
+      "title": "iTunes Search API — 'Deeds, Not Words', Max Roach, collectionId 1526762507 (8 tracks, Fantasy/Concord, release date 1958-09-04); mono-mix edition collectionId 1768122514 (7 tracks, Craft, 2024)",
+      "type": "other",
+      "url": "https://itunes.apple.com/search?term=max+roach+deeds+not+words&entity=album"
+    },
+    "S5": {
+      "title": "Cover Art Archive — release-group 3019d9aa-d8b1-3e62-8283-e20f58dfd4a1 (front cover image present)",
+      "type": "other",
+      "url": "https://coverartarchive.org/release-group/3019d9aa-d8b1-3e62-8283-e20f58dfd4a1"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1958-09-04",
+      "1958-03-07"
+    ],
+    "multi_session": true,
+    "studio": "Reeves Sound Studios, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1958-09-04",
+        "site_raw": "Reeves Sound Studios, New York, NY",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1958-03-07",
+        "site_raw": "WOR Studios, New York, NY",
+        "site_slug": "wor-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Jack Higgins",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Max Roach",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1958-09-04",
+          "1958-03-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader. Plays on all seven 1958 titles plus the bonus track; 'Conversation' (track 7) is a solo drums piece."
+      },
+      {
+        "name": "Booker Little",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You Stepped Out of a Dream",
+          "Filide",
+          "It's You or No One",
+          "Jodie's Cha-Cha",
+          "Deeds, Not Words",
+          "Larry-Larue"
+        ],
+        "session_dates": [
+          "1958-09-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Absent from 'Conversation' and from the bonus track, per the per-track ranges in S1/S2."
+      },
+      {
+        "name": "Ray Draper",
+        "instrument": "tuba",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You Stepped Out of a Dream",
+          "Filide",
+          "It's You or No One",
+          "Jodie's Cha-Cha",
+          "Deeds, Not Words",
+          "Larry-Larue"
+        ],
+        "session_dates": [
+          "1958-09-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Tuba in place of a chordal instrument — the record's defining arranging choice."
+      },
+      {
+        "name": "George Coleman",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You Stepped Out of a Dream",
+          "Filide",
+          "It's You or No One",
+          "Jodie's Cha-Cha",
+          "Deeds, Not Words",
+          "Larry-Larue"
+        ],
+        "session_dates": [
+          "1958-09-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Solo credit confirmed by Wikipedia personnel and jazzdisco session line."
+      },
+      {
+        "name": "Art Davis",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You Stepped Out of a Dream",
+          "Filide",
+          "It's You or No One",
+          "Jodie's Cha-Cha",
+          "Deeds, Not Words",
+          "Larry-Larue"
+        ],
+        "session_dates": [
+          "1958-09-04"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Oscar Pettiford",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "There Will Never Be Another You"
+        ],
+        "session_dates": [
+          "1958-03-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "CD bonus track only, from an earlier March 1958 date. Wikipedia calls it out as coming from the Sonny Rollins Freedom Suite sessions; jazzdisco's entry for that date names only Pettiford and Roach, so whether Rollins plays on this take is unstated in the sources consulted (unk)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "You Stepped Out of a Dream",
+        "track_number": 1,
+        "side": "A",
+        "duration": "7:46",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Nacio Herb Brown",
+          "Gus Kahn"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Filide",
+        "track_number": 2,
+        "side": "A",
+        "duration": "7:06",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Ray Draper"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "It's You or No One",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:14",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Sammy Cahn",
+          "Jule Styne"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Jodie's Cha-Cha",
+        "track_number": 4,
+        "side": "B",
+        "duration": "4:56",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Bill Lee"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Deeds, Not Words",
+        "track_number": 5,
+        "side": "B",
+        "duration": "4:34",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Bill Lee"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Larry-Larue",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:13",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Booker Little"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Booker Little",
+          "Ray Draper",
+          "George Coleman",
+          "Art Davis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Conversation",
+        "track_number": 7,
+        "side": "B",
+        "duration": "3:48",
+        "session_date": "1958-09-04",
+        "composers": [
+          "Max Roach"
+        ],
+        "personnel": [
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "There Will Never Be Another You",
+        "track_number": 8,
+        "side": null,
+        "duration": "5:50",
+        "session_date": "1958-03-07",
+        "composers": [
+          "Mack Gordon",
+          "Harry Warren"
+        ],
+        "personnel": [
+          "Max Roach",
+          "Oscar Pettiford"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "3019d9aa-d8b1-3e62-8283-e20f58dfd4a1",
+    "apple_album_id": "1526762507",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/3019d9aa-d8b1-3e62-8283-e20f58dfd4a1/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image present for this release group; pressing identity not verified."
+      }
+    ],
+    "notes": "Two sessions. The original LP (Riverside RLP 12-280, 1958) is the September 4, 1958 date at Reeves Sound Studios: tracks 1-7, with Booker Little, Ray Draper (tuba), George Coleman and Art Davis. Track 8, 'There Will Never Be Another You', is a CD bonus from WOR Studios, March 7, 1958, a Pettiford/Roach date that Wikipedia attributes to the Sonny Rollins Freedom Suite sessions; jazzdisco lists only bass and drums for it, so Rollins's presence is not stated (unk). Track 7, 'Conversation', is Roach alone. AllMusic's 43:27 running time matches the eight-track CD edition."
+  },
+  "ballot": {
+    "album": "Max Roach — Deeds, Not Words (1958)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest claim is session gravity: Roach, Booker Little, George Coleman, Ray Draper and Art Davis form a distinctive pianoless quintet, with Little also contributing \"Larry-Larue\" [S1, S2]. This documents Little's development toward the already-canonized Out Front, while Draper's tuba makes the ensemble an unusually vivid example of hard bop expanding its arranging vocabulary—a reading supported by AllMusic's description of musicians stretching beyond hard bop [S3]. Standards, originals and Roach's unaccompanied \"Conversation\" offer an accessible discovery programme [S1, S2]. AllMusic's 4.5/5 and Penguin's reported 4/4 establish substantial critical esteem, though not cornerstone consensus [S3; S1 reporting Penguin].",
+    "case_against": "The dossier establishes an excellent, unusual session more securely than a load-bearing album: it supplies no musician testimony or downstream musical evidence demonstrating that this particular ensemble changed what followed. Its evaluative foundation is chiefly two favorable ratings, with Penguin available only secondhand through Wikipedia; the other sources largely establish discography and metadata rather than independent canonical standing. The strongest objection is therefore not another Roach appearance, but whether this record's formal distinction and early Little connection amount to a defining statement rather than a rewarding historical branch.",
+    "disagreement": "Both references judge the album contested and fully in scope, but split on priority: Reference 1 assigns strong because the personnel and Little connection substantially strengthen the canon; Reference 2 assigns consider because documented influence and broad canonical consensus remain insufficient. The ballot adopts consider without dismissing the stronger session-gravity argument.",
+    "recommendation": "The council proposes that John audition the original seven-track LP and decide whether its distinctive ensemble and Little connection earn load-bearing status beyond historical interest.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

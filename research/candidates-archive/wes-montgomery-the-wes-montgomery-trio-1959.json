@@ -1,0 +1,366 @@
+{
+  "id": "wes-montgomery-the-wes-montgomery-trio-1959",
+  "artist": "Wes Montgomery",
+  "album": "The Wes Montgomery Trio",
+  "year": 1959,
+  "label": "Riverside",
+  "apple_album_id": 1442211396,
+  "musicbrainz_release_group_mbid": "89db6d14-c815-3521-ab86-47ed49777e54",
+  "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/84/79/c5/8479c50b-29f9-f815-4b00-805b1e9a1428/00888072373358.rgb.jpg/600x600bb.jpg",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "soul-jazz"
+  ],
+  "rationale": "Wes Montgomery's first album as a leader, and the record that introduced the jazz guitar solo as it was played for the next decade — block chords, then octaves, then single lines. AllMusic's review states the case in one line: 'Suddenly, out of nowhere, a 36-year-old guitarist re-imagines the jazz guitar solo' (S2), and every serious rating printed for it agrees at the same level rather than splitting — AllMusic 4 stars, DownBeat 4, Penguin Guide 4, Rolling Stone Album Guide 4 (S1) — so this is a record of unanimous respect, not of a critics' prize, and its weight is in lineage rather than in awards (S1, S2). The guitar shelf of this canon is the thinnest of the front-line instruments: three Montgomery albums, four Burrell, two Green, two Hall, one Kessel, one Pass — and none of them is the debut that fixed his vocabulary. The trio format is the argument: organ (Melvin Rhyne) and drums (Paul Parker) leave the guitarist the whole middle of the music, which is why the octave passages on ''Round Midnight' and 'Satin Doll' land as a new sound rather than a style choice, and why Keepnews titled it 'A Dynamic New Sound' (S1, S3). Two sessions, October 5 and 6, 1959, at Reeves Sound Studios in New York, produced a programme drawn from Monk, Kern, Golson, Silver and Ellington alongside Montgomery's own 'Jingles' and 'Missile Blues' (S1, S3). Discovery value is unusually direct: a curious listener sent here cold hears why the guitar matters in this music within the first chorus of 'Yesterdays'. Lineage: everything Montgomery recorded afterwards — 'Full House', 'Smokin' at the Half Note', both already in the canon — is a development of what is fixed on this date.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: The Wes Montgomery Trio (a.k.a. A Dynamic New Sound) — recorded October 5-6 1959 at Reeves Sound Studios, New York City, released March 1960 on Riverside (RLP 12-310 / CRLP 1156, also RLP 1156, OJCCD-034-2); track listing with durations; personnel Wes Montgomery guitar, Melvin Rhyne organ, Paul Parker drums; production notes Orrin Keepnews producer, Jack Higgins engineer; per-date session information (cuts 1, 5, 6, 7, 8 on October 5; cuts 2, 3, 4, 9, 10, 11 on October 6; cuts 6 and 8 are alternates not on the original album); ratings table AllMusic 4 stars, DownBeat 4 stars, Penguin Guide 4 stars, Rolling Stone Album Guide 4 stars; MusicBrainz release-group ID",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/The_Wes_Montgomery_Trio"
+    },
+    "S2": {
+      "title": "AllMusic: The Wes Montgomery Trio / Wes Montgomery — A Dynamic New Sound: Guitar/Organ/Drums (mw0000649661; release date 1959, duration 48:33; styles Hard Bop, Guitar Jazz, Jazz Instrument, Jazz-Pop, Soul Jazz; recording dates October 5 1959 & October 6 1959; recording location Reeves Sound Studio, New York, NY) — Ronnie D. Lankford Jr.'s review naming organist Melvin Rhyne and drummer Paul Parker, describing block chords and octaves already in place, and the 'revolution in technique and execution' line",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/a-dynamic-new-sound-guitar-organ-drums-mw0000649661"
+    },
+    "S3": {
+      "title": "JazzDisco: Riverside Records catalog, 300 series — RLP 12-310 'The Wes Montgomery Trio - A Dynamic New Sound' (1959): Melvin Rhyne, organ; Wes Montgomery, guitar; Paul Parker, drums; Reeves Sound Studios, NYC, October 5 and 6, 1959; nine-track programme 'Round Midnight, Yesterdays, The End Of A Love Affair, Whisper Not, Ecaroh (as Ecorah), Satin Doll, Missile Blues, Too Late Now, Jingles; also released Riverside RLP 1156, OJC-034, and as 'Round Midnight (Riverside R-3014, 1968)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/riverside-records/catalog-300-series/"
+    },
+    "S4": {
+      "title": "Apple Music / iTunes Search API: Wes Montgomery Trio — The Wes Montgomery Trio, collectionId 1442211396, 10 tracks, release date 1960-03-01, ℗ 2017 Concord Music Group — the streaming copy currently available",
+      "type": "metadata",
+      "url": "https://music.apple.com/us/album/the-wes-montgomery-trio/1442211396"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1959-10-05",
+      "1959-10-06"
+    ],
+    "multi_session": true,
+    "studio": "Reeves Sound Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1959-10-05",
+        "site_raw": "Reeves Sound Studios, NYC",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1959-10-06",
+        "site_raw": "Reeves Sound Studios, NYC",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Jack Higgins",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Wes Montgomery",
+        "instrument": "guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-10-05",
+          "1959-10-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "John Leslie Montgomery"
+        ],
+        "notes": "Composer of 'Missile Blues' and 'Jingles'."
+      },
+      {
+        "name": "Melvin Rhyne",
+        "instrument": "organ",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-10-05",
+          "1959-10-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Hammond organ (S2 describes him as organist; the instrument taxonomy string is 'organ')."
+      },
+      {
+        "name": "Paul Parker",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1959-10-05",
+          "1959-10-06"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "'Round Midnight",
+        "track_number": 1,
+        "side": null,
+        "duration": "4:58",
+        "session_date": "1959-10-05",
+        "composers": [
+          "Thelonious Monk",
+          "Cootie Williams",
+          "Bernie Hanighen"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Yesterdays",
+        "track_number": 2,
+        "side": null,
+        "duration": "3:20",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Jerome Kern",
+          "Otto Harbach"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "The End of a Love Affair",
+        "track_number": 3,
+        "side": null,
+        "duration": "3:18",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Edward Redding"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Whisper Not",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:40",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Benny Golson"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Ecaroh",
+        "track_number": 5,
+        "side": null,
+        "duration": "3:00",
+        "session_date": "1959-10-05",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Satin Doll",
+        "track_number": 6,
+        "side": null,
+        "duration": "3:58",
+        "session_date": "1959-10-05",
+        "composers": [
+          "Duke Ellington",
+          "Johnny Mercer",
+          "Billy Strayhorn"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Missile Blues",
+        "track_number": 7,
+        "side": null,
+        "duration": "6:04",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Wes Montgomery"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Too Late Now",
+        "track_number": 8,
+        "side": null,
+        "duration": "4:55",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Burton Lane",
+          "Alan Jay Lerner"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Jingles",
+        "track_number": 9,
+        "side": null,
+        "duration": "5:31",
+        "session_date": "1959-10-06",
+        "composers": [
+          "Wes Montgomery"
+        ],
+        "personnel": [
+          "Wes Montgomery",
+          "Melvin Rhyne",
+          "Paul Parker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "notes": "Two sessions, both at Reeves Sound Studios in New York, October 5 and 6, 1959; the same trio on every track, which is why the assignments are complete. Wikipedia's session information assigns cuts 1, 5, 6, 7 and 8 (CD numbering) to October 5 and cuts 2, 3, 4, 9, 10 and 11 to October 6 (S1); jazzdisco documents both dates for the album but does not split the titles between them (S3), so the per-date divisions here rest on S1 alone and are marked obs on that source. The original LP programme is nine titles; the 2000s reissues add alternate takes of 'Satin Doll' and 'Missile Blues' (CD cuts 6 and 8), which are excluded here as reissue-only. LP side assignment is not documented in the sources consulted, so `side` is null rather than reconstructed. Naming: the album was released as 'The Wes Montgomery Trio' and reissued as 'A Dynamic New Sound: Guitar/Organ/Drums' (S2, S3); label credits RLP 12-310 with RLP 1156 as the stereo number (S1, S3). Year is the October 1959 recording year (the same convention the canon uses for Portrait in Jazz); the release date is March 1960 per S1 and the Apple copy (S4), and AllMusic dates it 1959 (S2). Engineer Jack Higgins and producer Orrin Keepnews are printed in Wikipedia's production notes for this album (S1); AllMusic's credits tab does not add a production credit."
+  },
+  "ballot": {
+    "album": "Wes Montgomery — The Wes Montgomery Trio (1959)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "This Riverside date presents Montgomery’s mature single-note, octave, and chordal vocabulary with exceptional clarity: AllMusic describes a guitarist who “re-imagines the jazz guitar solo” (S2). With Melvin Rhyne and Paul Parker, the spare organ-trio setting makes that language immediately accessible while connecting standards and hard-bop repertoire to Montgomery’s own “Jingles” and “Missile Blues” (S1–S3). Its strongest lineage claim is as an early blueprint for the playing developed on Full House and Smokin’ at the Half Note, already represented in the canon; four favorable guide ratings reported in S1 support durable critical esteem.",
+    "case_against": "Durable esteem does not establish that this particular album is a load-bearing landmark: the dossier supplies no explicit Core Collection designation, major canon-list placement, or musician testimony, and the ratings beyond AllMusic are reported secondhand through Wikipedia (S1). Montgomery’s later quartet and live recordings have a stronger claim to being his definitive statements, while this standards-heavy programme and comparatively modest sideman gravity make the debut’s independent canonical necessity debatable. AllMusic’s account of a technical breakthrough supports the origin-story argument, but the dossier does not independently establish this album’s specific influence rather than Montgomery’s broader influence.",
+    "disagreement": "Reference 1 judges the album consensus_core/must_have, treating its early presentation of Montgomery’s vocabulary as an indispensable origin point; Reference 2 favors contested/consider, with strong as an alternative, distinguishing broad respect from demonstrated canonical preeminence. Reference 1 also treats Penguin’s four-star rating as approaching Core Collection evidence, whereas Reference 2 correctly notes that no explicit Core Collection designation is supplied. Both agree that scope is clear and the record has substantial musical and discovery value.",
+    "recommendation": "The council proposes that John give this album strong consideration as a revealing organ-trio statement, while weighing whether its distinctive musical achievement substantiates the indispensable-origin claim.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

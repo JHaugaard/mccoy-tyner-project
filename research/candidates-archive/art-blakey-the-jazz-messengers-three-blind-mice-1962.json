@@ -1,0 +1,384 @@
+{
+  "id": "art-blakey-the-jazz-messengers-three-blind-mice-1962",
+  "artist": "Art Blakey & The Jazz Messengers",
+  "album": "Three Blind Mice",
+  "year": 1962,
+  "label": "United Artists",
+  "catalog_number": "UAJ 14002 / UAJS 15002",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "DownBeat 4/5 (October 25, 1962); AllMusic 4/5 (Nastos); standard reference live date for the 1961-63 Messengers",
+  "rationale": "Session gravity is the whole case. By March 1962 Blakey's sextet was the finest working band in hard bop -- Freddie Hubbard, Curtis Fuller, Wayne Shorter, Cedar Walton and Jymie Merritt, with Merritt playing his last date before illness forced him out -- and this is the live document of that exact front line, cut at the Renaissance Club in Hollywood on March 18, 1962 (S1, S2, S3, S4). The canon already holds the Messengers' studio statements (Moanin', Mosaic, A Night in Tunisia, Buhaina's Delight, Caravan, Ugetsu, Free for All, Indestructible) and one earlier club date (At the Cafe Bohemia, 1955); what it lacks is this band loose and stretching out -- Hubbard's 'Up Jumped Spring' at nearly ten minutes, Walton's 'Plexus', Fuller's title tune, and a thirteen-minute 'It's Only a Paper Moon' and a twelve-minute 'Mosaic' on the 1990 Blue Note expansion (S1, S5). Lineage is not incidental: Shorter and Hubbard were writing into this book, and the 1961-63 Messengers is the direct training ground for the second great Miles quintet. Ratings are real but not consensus-core -- DownBeat gave it 4/5 on release (October 25, 1962) and AllMusic 4/5 (Nastos) (S1) -- so the argument is the personnel network and the live document, argued at 'strong' rather than 'must_have'. One complication stated plainly: the original 1962 United Artists LP is six titles, but every modern edition is a two-volume Blue Note reissue that appends two Village Gate tracks from August 17, 1961, taped by Rudy Van Gelder -- a second venue that is not part of this album's sessions and is not counted here (S1, S4, S5).",
+  "sources": {
+    "S1": {
+      "title": "Three Blind Mice (album) -- Wikipedia album article (live album released August 1962 on United Artists; producer Alan Douglas; personnel Art Blakey, Freddie Hubbard, Curtis Fuller, Wayne Shorter, Cedar Walton, Jymie Merritt; track listing; session attribution: all titles except 'The Promised Land' and 'Arabia' recorded March 18, 1962 at Club Renaissance, Hollywood, CA by Wally Heider, those two recorded August 17, 1961 at the Village Gate by Rudy Van Gelder; reception: DownBeat 4/5 (October 25, 1962), AllMusic 4/5 (Nastos); notes Merritt's departure after this recording)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Three_Blind_Mice_(album)"
+    },
+    "S2": {
+      "title": "JazzDisco Art Blakey catalog -- 'Art Blakey Jazz Messengers - 3 Blind Mice, United Artists UAJ 14002, 1962': personnel (Freddie Hubbard trumpet; Curtis Fuller trombone; Wayne Shorter tenor sax; Cedar Walton piano; Jymie Merritt bass; Art Blakey drums) and session 'The Renaissance, Hollywood, CA, March 18, 1962' with master take numbers tk.1 Three Blind Mice, tk.3 Up Jumped Spring, tk.6 When Lights Are Low, tk.7 Blue Moon, tk.9 That Old Feeling, tk.10 Plexus (mistitled 'Plexis'); also released on UAJS 15002 (1962), Solid State SS 18033 (1968), United Artists UAS-5633 (1972)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/art-blakey/catalog/"
+    },
+    "S3": {
+      "title": "The Jazz Messengers discography -- Wikipedia (Three Blind Mice: released 1962, United Artists UAJ 14002 mono / UAJS 15002 stereo, recorded March 18, 1962 at The Renaissance Club, Hollywood, CA, personnel Freddie Hubbard, Curtis Fuller, Wayne Shorter, Cedar Walton, Jymie Merritt; cites the original liner notes)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/The_Jazz_Messengers_discography"
+    },
+    "S4": {
+      "title": "jazzmessengers.com reissue notes (Jazz Wax) -- 'All tracks recorded live at the Renaissance Club, Hollywood, March 18, 1962'; personnel Art Blakey drums & leader, Freddie Hubbard trumpet, Wayne Shorter tenor sax, Curtis Fuller trombone, Cedar Walton piano, Jymie Merritt bass; describes the sextet heard on United Artists UAJ 14002 as 'widely regarded as one of the finest formations of Art Blakey's legendary Jazz Messengers'; companion 'Complete Three Blind Mice' page states 'The Promised Land' and 'Arabia' come from the Village Gate, New York, August 17, 1961",
+      "type": "liner-notes",
+      "url": "https://www.jazzmessengers.com/en/76456/art-blakey/threeblindmice"
+    },
+    "S5": {
+      "title": "iTunes Search API lookup (term=Art Blakey Three Blind Mice, entity=album) -- Blue Note 1990 reissues: '3 Blind Mice, Vol. 1' collectionId 724646592 (8 tracks) and '3 Blind Mice, Vol. 2' collectionId 724893501 (5 tracks), both releaseDate 1962-01-01, copyright '1990 Blue Note Records'",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Art+Blakey+Three+Blind+Mice&entity=album&limit=5"
+    },
+    "S6": {
+      "title": "MusicBrainz release group 0be8e4c0-9eac-37bf-b089-2542a0f41bc8 'Three Blind Mice, Volume 1' (Art Blakey & The Jazz Messengers, first released 1962, secondary type Live; tagged jazz, hard bop) plus Cover Art Archive front image for release c2b70027-c487-4e99-961b-504ec9c61cf8",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/0be8e4c0-9eac-37bf-b089-2542a0f41bc8"
+    },
+    "S7": {
+      "title": "AllMusic artist credits page for Wally Heider -- credits him as Engineer on Art Blakey & The Jazz Messengers '3 Blind Mice' (1962) and '3 Blind Mice, Vol. 2' (1990)",
+      "type": "database",
+      "url": "https://www.allmusic.com/artist/wally-heider-mn0000195606"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1962-03-18"
+    ],
+    "multi_session": false,
+    "studio": "Club Renaissance (The Renaissance), Hollywood, CA",
+    "recording_sites": [
+      {
+        "session_date": "1962-03-18",
+        "site_raw": "Club Renaissance, Hollywood, CA",
+        "site_slug": null,
+        "site_new": {
+          "name": "The Renaissance Club (Club Renaissance)",
+          "city": "Hollywood, CA",
+          "kind": "club",
+          "address": null,
+          "lat": 34.098,
+          "lon": -118.33,
+          "location_epistemic": "inf",
+          "location_source": "Sources place the March 18, 1962 Art Blakey date at 'Club Renaissance, Hollywood, CA' (https://en.wikipedia.org/wiki/Three_Blind_Mice_(album); https://www.jazzdisco.org/art-blakey/catalog/) with no street address documented in any source consulted; coords: city centroid (OSM Nominatim: Hollywood, CA), 3-decimal precision -- no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Alan Douglas",
+    "engineer": "Wally Heider",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Art Blakey",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader."
+      },
+      {
+        "name": "Freddie Hubbard",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composed 'Up Jumped Spring'."
+      },
+      {
+        "name": "Curtis Fuller",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composed the title tune 'Three Blind Mice'."
+      },
+      {
+        "name": "Wayne Shorter",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composed 'Children of the Night' and 'Ping Pong', which appear only on the 1990 two-volume reissue."
+      },
+      {
+        "name": "Cedar Walton",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composed 'Plexus', 'Mosaic' and 'The Promised Land'."
+      },
+      {
+        "name": "Jymie Merritt",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1962-03-18"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Final recording with the Messengers before illness forced him out; replaced by Reggie Workman."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Three Blind Mice",
+        "track_number": 1,
+        "side": null,
+        "duration": "8:20",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Curtis Fuller"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Blue Moon",
+        "track_number": 2,
+        "side": null,
+        "duration": "6:01",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "That Old Feeling",
+        "track_number": 3,
+        "side": null,
+        "duration": "6:36",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Lew Brown",
+          "Sammy Fain"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Plexus",
+        "track_number": 4,
+        "side": null,
+        "duration": "5:51",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Cedar Walton"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "Up Jumped Spring",
+        "track_number": 5,
+        "side": null,
+        "duration": "9:48",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Freddie Hubbard"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "title": "When Lights Are Low",
+        "track_number": 6,
+        "side": null,
+        "duration": "4:11",
+        "session_date": "1962-03-18",
+        "composers": [
+          "Benny Carter",
+          "Spencer Williams"
+        ],
+        "personnel": [
+          "Art Blakey",
+          "Freddie Hubbard",
+          "Curtis Fuller",
+          "Wayne Shorter",
+          "Cedar Walton",
+          "Jymie Merritt"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "0be8e4c0-9eac-37bf-b089-2542a0f41bc8",
+    "apple_album_id": "724646592",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/c2b70027-c487-4e99-961b-504ec9c61cf8/34473248335.jpg",
+        "is_original_cover": false,
+        "epistemic": "inf",
+        "notes": "Front image attached to the MusicBrainz release group; matched by title, artist and era. This is the 1990 two-volume Blue Note cover, not the 1962 United Artists sleeve."
+      }
+    ],
+    "notes": "One session: March 18, 1962 at the Renaissance Club, Hollywood, CA, recorded by Wally Heider and produced by Alan Douglas (S1, S2, S3, S4). Original 1962 United Artists LP = six titles in the order above. Every modern edition is the 1990 Blue Note two-volume reissue, which adds further titles from the same date (including 'It's Only a Paper Moon', 'Mosaic', 'Ping Pong', an alternate 'Up Jumped Spring', 'Children of the Night') plus two Village Gate tracks from August 17, 1961 taped by Rudy Van Gelder -- 'The Promised Land' and 'Arabia' -- which belong to a different venue and session and are therefore NOT recorded here (S1, S4, S5). The source for track 4 gives 'Plexus (mistitled as Plexis)' in the JazzDisco master list; the sleeve title 'Plexus' is used. Sides are null because the original LP's side split was not verified against a source. Two low-grade credits were rejected during gather: an iTunes/Shazam credit listing Lee Morgan on '3 Blind Mice, Vol. 1' contradicts the four independent session sources (Wikipedia, JazzDisco, the Jazz Messengers discography, and the reissue liner notes), all of which name Hubbard; Morgan had left the band in 1961 and rejoined only in 1964, so he is not recorded as personnel. Producer and engineer are both obs (S1 names Alan Douglas; S1 and S7 name Wally Heider)."
+  },
+  "ballot": {
+    "album": "Art Blakey & The Jazz Messengers \u2014 Three Blind Mice (1962)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest case is session gravity: the March 18, 1962 Renaissance Club recording captures Blakey, Hubbard, Fuller, Shorter, Walton and Merritt as a working sextet, with Merritt's departure giving this particular lineup's document additional historical weight (S1\u2013S4). The original LP's extended performances of Hubbard's 'Up Jumped Spring,' Walton's 'Plexus' and the title piece offer an accessible demonstration of hard-bop ensemble craft and individual voices developing toward mid-1960s post-bop (S1, S2). Shorter's subsequent role in Miles Davis's Second Great Quintet supplies a concrete lineage connection, while the DownBeat and AllMusic four-star reviews reported in S1 support the album's musical standing without establishing overwhelming canonical consensus.",
+    "case_against": "The dossier establishes a distinguished session more securely than a defining album: two favorable ratings, both reported through S1, do not demonstrate independent canon-list consensus, and the original six-track program offers only a limited claim to artistic singularity. Its proposed distinction as the missing live document is weakened by Ugetsu, already in the canon and featuring the same Hubbard\u2013Fuller\u2013Shorter\u2013Walton front line; that is an album-level distinctiveness question, not an artist-concentration penalty. The submission also borrows attractions from expanded editions while defining the candidate as the original LP: 'It's Only a Paper Moon' and 'Mosaic' are outside its six tracks, and the linked identifiers and artwork represent the expanded Vol. 1 edition, whose additional Village Gate material must remain clearly distinguished (S1, S2, S4\u2013S6).",
+    "disagreement": "Reference 1 assigns consensus_core/strong, treating the sextet's session gravity and live presentation as overwhelming and the objections as minor. Reference 2 assigns contested/consider, arguing that Ugetsu already supplies a comparable live encounter and that modest consensus and original-LP versus reissue conflation materially weaken the album-specific case; both agree there is no chronological or stylistic scope boundary.",
+    "recommendation": "The council proposes that John audition the original six-track LP alongside Ugetsu and defer a decision until the candidate's edition, identifiers and supporting rationale are aligned.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

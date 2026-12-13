@@ -1,0 +1,541 @@
+{
+  "id": "chet-baker-chet-1959",
+  "artist": "Chet Baker",
+  "album": "Chet",
+  "year": 1959,
+  "label": "Riverside",
+  "catalog_number": "Riverside RLP 12-299 (mono) / RLP 1135 (stereo)",
+  "style_primary": "cool-jazz",
+  "rationale": "Chet Baker's one fully instrumental ballad album of the Riverside years, and the clearest record of what his trumpet was for once the West Coast quartet was behind him. The case is session gravity first: Orrin Keepnews put Baker in front of the Miles Davis rhythm section of the moment - Bill Evans, Paul Chambers, and (alternating) Philly Joe Jones and Connie Kay - plus Pepper Adams, Herbie Mann, and Kenny Burrell, and the record is as much a document of that room as of the leader (S1, S3). Defining statement: AllMusic's summary calls it a good album 'to hear Baker's special way with the horn', and the critical reception is respectful but not canon-level - AllMusic 4/5, The Penguin Guide to Jazz Recordings 3/4, The Rolling Stone Jazz Record Guide 3/5, Pitchfork 8.0/10 (S1). Lineage: the Chambers-Evans-Jones section had just spent weeks in Miles Davis's band in spring 1958 (S1), and the same Evans/Chambers axis is already all over this canon (Kind of Blue, Portrait in Jazz, Bass on Top), so the personnel network is dense. It still plays: nine standards played slow with no vocals, which is exactly the discovery test for a listener who thinks Baker is only a singer. Genre: AllMusic tags Cool, West Coast Jazz, Vocal Jazz and American Popular Song (S2); the programme is entirely instrumental, so cool-jazz carries it. Recorded at Reeves Sound Studios, New York, 1958-12-30 and 1959-01-19; released 1959 (S1, S2, S3).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia - Chet (Chet Baker album) (recording dates, studio, producer, track list with durations and composers, per-session personnel with track assignments, reception table incl. AllMusic 4/5, Penguin 3/4, Rolling Stone Jazz Record Guide 3/5, Pitchfork 8.0, and the quoted AllMusic review)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Chet_(Chet_Baker_album)"
+    },
+    "S2": {
+      "title": "AllMusic - Chet Baker, Chet (album page and full credits tab: recording date 'December 30, 1958 & January 19, 1959', recording location Reeves Sound Studios New York NY, styles Cool / West Coast Jazz / Vocal Jazz / American Popular Song, Jack Higgins engineer, Orrin Keepnews producer, personnel Chet Baker / Herbie Mann / Pepper Adams / Bill Evans / Kenny Burrell / Paul Chambers / Connie Kay / Philly Joe Jones)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/chet-mw0000191453"
+    },
+    "S3": {
+      "title": "Discogs - Chet Baker, Chet, US 1959 stereo LP (release 5050104: side and track numbers with durations, 'Recorded At - Reeves Sound Studios', Engineer Jack Higgins, Producer/Liner Notes Orrin Keepnews, per-instrument track qualifiers for Bill Evans piano, Kenny Burrell guitar A3/B2, Connie Kay A1-A3/B1-B3, Philly Joe Jones A4/B4/B5, Herbie Mann flute, Pepper Adams baritone saxophone, Paul Chambers bass, Chet Baker trumpet; notes 'Recorded in New York City on December 30, 1958 and January 19, 1959')",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/5050104-Chet-Baker-Chet"
+    },
+    "S4": {
+      "title": "iTunes Search API - Chet Baker, Chet (collectionId 1554008306, 9 tracks, Craft Recordings, releaseDate 1959-01-01)",
+      "type": "web",
+      "url": "https://itunes.apple.com/search?term=Chet+Baker+Chet&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 3e092dbe-dfa5-30ff-8082-1e75e398298e 'Chet' by Chet Baker, with Cover Art Archive front image available (served from release 4ae051ec-8914-4432-9803-e76308268005)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/3e092dbe-dfa5-30ff-8082-1e75e398298e"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1958-12-30",
+      "1959-01-19"
+    ],
+    "multi_session": true,
+    "studio": "Reeves Sound Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1958-12-30",
+        "site_raw": "Reeves Sound Studios, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-01-19",
+        "site_raw": "Reeves Sound Studios, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Jack Higgins",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Chet Baker",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1958-12-30",
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "No vocals on this album; Baker plays trumpet throughout. Composer of the CD bonus 'Early Morning Mood'."
+      },
+      {
+        "name": "Herbie Mann",
+        "instrument": "flute",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Alone Together",
+          "How High the Moon",
+          "Tis Autumn",
+          "If You Could See Me Now",
+          "You'd Be So Nice to Come Home To",
+          "You and the Night and the Music",
+          "Early Morning Mood"
+        ],
+        "session_dates": [
+          "1958-12-30",
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Sources print the instrument as alto flute (S1) and 'Flute / Flute (Alto)' (S2); taxonomy form is flute. Absent from 'It Never Entered My Mind', 'September Song' (both 1958-12-30) and 'Time on My Hands' (1959-01-19)."
+      },
+      {
+        "name": "Pepper Adams",
+        "instrument": "baritone saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Alone Together",
+          "How High the Moon",
+          "Tis Autumn",
+          "If You Could See Me Now",
+          "You'd Be So Nice to Come Home To",
+          "You and the Night and the Music",
+          "Early Morning Mood"
+        ],
+        "session_dates": [
+          "1958-12-30",
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Same track pattern as Mann: not on 'It Never Entered My Mind', 'September Song', or 'Time on My Hands'."
+      },
+      {
+        "name": "Bill Evans",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Alone Together",
+          "How High the Moon",
+          "Tis Autumn",
+          "If You Could See Me Now",
+          "You'd Be So Nice to Come Home To",
+          "Time on My Hands",
+          "You and the Night and the Music",
+          "Early Morning Mood"
+        ],
+        "session_dates": [
+          "1958-12-30",
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Sits out 'It Never Entered My Mind' and 'September Song', where Kenny Burrell's guitar takes the chordal role (S1, S3)."
+      },
+      {
+        "name": "Kenny Burrell",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "It Never Entered My Mind",
+          "September Song"
+        ],
+        "session_dates": [
+          "1958-12-30"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Discogs (S3) gives guitar on A3 and B2 only, matching Wikipedia's tracks 3 and 6; AllMusic lists him in the album credits without track qualification (S2)."
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1958-12-30",
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Connie Kay",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Alone Together",
+          "How High the Moon",
+          "It Never Entered My Mind",
+          "If You Could See Me Now",
+          "September Song",
+          "You'd Be So Nice to Come Home To"
+        ],
+        "session_dates": [
+          "1958-12-30"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "The six tracks from the December 30, 1958 session (S1; S3 gives A1-A3 and B1-B3)."
+      },
+      {
+        "name": "Philly Joe Jones",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Tis Autumn",
+          "Time on My Hands",
+          "You and the Night and the Music",
+          "Early Morning Mood"
+        ],
+        "session_dates": [
+          "1959-01-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "The January 19, 1959 session (tracks 4, 8-10 including the CD bonus); S3 gives A4, B4, B5."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Alone Together",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:46",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Howard Dietz",
+          "Arthur Schwartz"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "How High the Moon",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:31",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Nancy Hamilton",
+          "Morgan Lewis"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "It Never Entered My Mind",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:36",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Lorenz Hart",
+          "Richard Rodgers"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Kenny Burrell",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Tis Autumn",
+        "track_number": 4,
+        "side": "A",
+        "duration": "5:12",
+        "session_date": "1959-01-19",
+        "composers": [
+          "Henry Nemo"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "If You Could See Me Now",
+        "track_number": 5,
+        "side": "B",
+        "duration": "5:11",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Tadd Dameron",
+          "Carl Sigman"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "September Song",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:00",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Maxwell Anderson",
+          "Kurt Weill"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Kenny Burrell",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "You'd Be So Nice to Come Home To",
+        "track_number": 7,
+        "side": "B",
+        "duration": "4:38",
+        "session_date": "1958-12-30",
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Connie Kay"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Time on My Hands (You in My Arms)",
+        "track_number": 8,
+        "side": "B",
+        "duration": "4:27",
+        "session_date": "1959-01-19",
+        "composers": [
+          "Vincent Youmans",
+          "Harold Adamson",
+          "Mack Gordon"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Bill Evans",
+          "Paul Chambers",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "You and the Night and the Music",
+        "track_number": 9,
+        "side": "B",
+        "duration": "3:50",
+        "session_date": "1959-01-19",
+        "composers": [
+          "Howard Dietz",
+          "Arthur Schwartz"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Early Morning Mood",
+        "track_number": 10,
+        "side": null,
+        "duration": "9:02",
+        "session_date": "1959-01-19",
+        "composers": [
+          "Chet Baker"
+        ],
+        "personnel": [
+          "Chet Baker",
+          "Herbie Mann",
+          "Pepper Adams",
+          "Bill Evans",
+          "Paul Chambers",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "3e092dbe-dfa5-30ff-8082-1e75e398298e",
+    "apple_album_id": "1554008306",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/3e092dbe-dfa5-30ff-8082-1e75e398298e/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image available for release-group 3e092dbe-dfa5-30ff-8082-1e75e398298e (served from release 4ae051ec-8914-4432-9803-e76308268005), matched by artist/title/year; pressing unverified, so is_original_cover is left null."
+      }
+    ],
+    "notes": "Two sessions, one room: December 30, 1958 (tracks 1-3, 5-7) and January 19, 1959 (tracks 4, 8-10, the last being the CD-only 'Early Morning Mood'), both at Reeves Sound Studios, New York City - location stated by S1, S2 ('Recording Location: Reeves Sound Studios, New York, NY') and S3 ('Recorded At - Reeves Sound Studios'; 'Recorded in New York City on December 30, 1958 and January 19, 1959'). No site conflict: all three sources agree, so the canonical reeves-sound-studios row is used for both dates. Discography note: S3 lists the mono catalogue number as RLP 12-299 and the stereo as RLP-1135; AllMusic dates the release to March 1959. Personnel note: on 'It Never Entered My Mind' and 'September Song' the piano chair is replaced by Kenny Burrell's guitar - Wikipedia and Discogs agree on the two tracks, AllMusic lists Burrell without track qualification. Track sides follow the original nine-track LP (A1-A4, B1-B5); the CD bonus 'Early Morning Mood' is numbered 10 with side null. Artist spelling is 'Chet' - the record is sometimes subtitled 'The Lyrical Trumpet of Chet Baker', which is not used as the album title here. The album is entirely instrumental despite AllMusic's Vocal Jazz style tag (that tag reflects Baker's catalogue identity, not this programme)."
+  },
+  "ballot": {
+    "album": "Chet Baker — Chet (1959)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The strongest case is exceptional session gravity: Baker's lyrical trumpet meets Bill Evans, Paul Chambers, alternating drummers Connie Kay and Philly Joe Jones, and distinctive contributions from Pepper Adams, Herbie Mann, and Kenny Burrell (S1–S3). This is a tangible bridge between Baker's cool-jazz identity and the New York modernist network surrounding Miles Davis, though that connection establishes musical kinship rather than demonstrated influence. The original nine-track, entirely instrumental standards program offers an accessible introduction to Baker beyond his singing and a persuasive statement of his melodic economy during the Riverside period (S1, S3).",
+    "case_against": "The dossier establishes appreciation more convincingly than canonical consensus: the reported Penguin 3/4, Rolling Stone 3/5, AllMusic 4/5, and Pitchfork 8.0 ratings are favorable but do not establish essential-record status, and no independent core-list citation is supplied (S1). Its claim to being Baker's defining statement is less secure than that of his early quartet work or Chet Baker Sings, while the personnel connections do not themselves demonstrate that this album changed subsequent playing. Discographical documentation is strong, but much of the reception evidence is aggregated through Wikipedia; the dossier offers little direct critical argument establishing why this particular session is load-bearing rather than an exceptionally attractive standards date.",
+    "disagreement": "Both references judge the album contested and clearly in scope, but they split on priority: Reference 1 argues strong on session gravity and discovery value, while Reference 2 argues consider because consensus, defining-statement status, and demonstrated influence remain insufficiently established. They also differ on lineage: Reference 1 treats the Miles-associated personnel as evidence of influence, whereas Reference 2 distinguishes network continuity from demonstrated downstream impact.",
+    "recommendation": "The council proposes John give Chet a listening-led review at consider priority, weighing its distinctive instrumental portrait of Baker against the limited evidence of load-bearing canonical status.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

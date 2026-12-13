@@ -1,0 +1,437 @@
+{
+  "id": "sarah-vaughan-after-hours-1961",
+  "artist": "Sarah Vaughan",
+  "album": "After Hours",
+  "year": 1961,
+  "label": "Roulette",
+  "style_primary": "cool-jazz",
+  "rationale": "The intimate Sarah Vaughan record: voice, Mundell Lowe's guitar and George Duvivier's bass, nothing else, cut in one July 1961 session for Roulette (S1, S2, S4). It is the first album Vaughan made with just guitar and bass (S1), and it is the one where she sings quietly — an approach she rarely used — instead of working the full instrument (S4). The Penguin Guide to Jazz gives it its maximum four stars and calls it one of Vaughan's best records despite its relative obscurity (S1); the Rolling Stone Jazz Record Guide gives three and AllMusic's Scott Yanow three, praising it as 'an excellent if brief set... with some fine jazz singing' (S1, S2). Canon-wise it fills the clearest hole in the vocal wing: Billie Holiday and Ella Fitzgerald each carry three albums here, Vaughan one. Its case rests on the defining-statement and discovery signals rather than on best-of-list consensus — this is the record that shows what Vaughan could do with almost nothing behind her, and it plays cold immediately.",
+  "priority": "strong",
+  "sources": {
+    "S1": {
+      "title": "After Hours (1961 Sarah Vaughan album) — Wikipedia album article (track listing with composers and durations, personnel, ratings table: AllMusic 3★, Rolling Stone Jazz Record Guide 3★, Penguin Guide to Jazz 4★ with the note that it is one of Vaughan's best records; infobox record date July 18 1961, studio RKO-Pathe New York City, label Roulette)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/After_Hours_(1961_Sarah_Vaughan_album)"
+    },
+    "S2": {
+      "title": "AllMusic album page — recording date and location ('July 18, 1961', 'RKO Pathe Studios, New York, NY'), Scott Yanow review, credits tab (Teddy Reig producer; Michael Cuscuna producer)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/after-hours-mw0000676698"
+    },
+    "S3": {
+      "title": "Both Sides Now — Roulette Album Discography, Part 3 (original LP R/SR-52070, released 9/1/61, ten-track contents; 'Through the Years' absent from the original LP)",
+      "type": "web",
+      "url": "https://bsnpubs.com/roulette/roulette/roulettec.html"
+    },
+    "S4": {
+      "title": "Mosaic Records 'Complete Roulette Sarah Vaughan Studio Sessions' session listing (reproduced at jazzmessengers.com) — 'The After Hours Session: Mundell Lowe (g), George Duvivier (b). RKO-Pathe Studio, New York, July 18, 1961'",
+      "type": "web",
+      "url": "https://www.jazzmessengers.com/en/10128/sarah-vaughan/the-complete-roulette-studio-sessions"
+    },
+    "S5": {
+      "title": "MusicBrainz release group — After Hours, Sarah Vaughan (first release date 1961)",
+      "type": "web",
+      "url": "https://musicbrainz.org/release-group/62e7ad04-4ce7-30b7-8720-8fc96b19e886"
+    },
+    "S6": {
+      "title": "iTunes Search API — Sarah Vaughan After Hours (collectionId 697042662, 11 tracks, ℗ 1997 Parlophone Records)",
+      "type": "api",
+      "url": "https://itunes.apple.com/search?term=Sarah+Vaughan+After+Hours&entity=album"
+    },
+    "S7": {
+      "title": "Village Preservation, 'South of Union Square' building history — 105 East 106th Street: RKO-Pathe News and Pathe Industries purchased the building in fall 1945 for a motion-picture studio and film laboratory",
+      "type": "web",
+      "url": "https://southofunionsq.villagepreservation.org/city/ny/s/aa2171cc-673b-4f68-bcf7-72c277404954"
+    },
+    "S8": {
+      "title": "NYC in Film, 'Portrait of Jennie (1948)' — RKO-Pathe Studios, New York, at 105 East 106th Street, taken over from the former Manhattan Odd Fellows Temple in 1945; soundstages and laboratories in one building",
+      "type": "web",
+      "url": "https://nycinfilm.com/2022/05/07/portrait-of-jennie-1948/"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-07-18"
+    ],
+    "multi_session": false,
+    "studio": "RKO-Pathe Studios, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1961-07-18",
+        "site_raw": "RKO-Pathe, New York City (S1); RKO Pathe Studios, New York, NY (S2); RKO-Pathe Studio, New York (S4)",
+        "site_slug": null,
+        "site_new": {
+          "name": "RKO-Pathe Studios",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": "105 East 106th Street",
+          "lat": 40.79294,
+          "lon": -73.94717,
+          "location_epistemic": "obs",
+          "location_source": "https://southofunionsq.villagepreservation.org/city/ny/s/aa2171cc-673b-4f68-bcf7-72c277404954 ; https://nycinfilm.com/2022/05/07/portrait-of-jennie-1948/ | coords: OSM Nominatim: 105 East 106th Street, New York, NY — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S1, S2, S4"
+      }
+    ],
+    "producer": "Teddy Reig",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Sarah Vaughan",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [
+          "Sassy"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Mundell Lowe",
+        "instrument": "guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "George Duvivier",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "My Favorite Things",
+        "track_number": 1,
+        "side": "A",
+        "duration": "2:46",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Richard Rodgers",
+          "Oscar Hammerstein II"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Ev'ry Time We Say Goodbye",
+        "track_number": 2,
+        "side": "A",
+        "duration": "2:26",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Wonder Why",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:21",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Nicholas Brodszky",
+          "Sammy Cahn"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "You'd Be So Easy to Love",
+        "track_number": 4,
+        "side": "A",
+        "duration": "2:12",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sophisticated Lady",
+        "track_number": 5,
+        "side": "A",
+        "duration": "3:52",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Duke Ellington",
+          "Irving Mills",
+          "Mitchell Parish"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Great Day",
+        "track_number": 6,
+        "side": "B",
+        "duration": "2:18",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Edward Eliscu",
+          "Billy Rose",
+          "Vincent Youmans"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Ill Wind",
+        "track_number": 7,
+        "side": "B",
+        "duration": "3:13",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Harold Arlen",
+          "Ted Koehler"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "If Love Is Good to Me",
+        "track_number": 8,
+        "side": "B",
+        "duration": "2:12",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Redd Evans",
+          "Fred Spielman"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "In a Sentimental Mood",
+        "track_number": 9,
+        "side": "B",
+        "duration": "4:06",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Duke Ellington",
+          "Manny Kurtz",
+          "Irving Mills"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Vanity",
+        "track_number": 10,
+        "side": "B",
+        "duration": "4:19",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Bernard Bierman",
+          "Jack Manus",
+          "Guy Wood"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Through the Years",
+        "track_number": 11,
+        "side": null,
+        "duration": "3:09",
+        "session_date": "1961-07-18",
+        "composers": [
+          "Edward Heyman",
+          "Vincent Youmans"
+        ],
+        "personnel": [
+          "Sarah Vaughan",
+          "Mundell Lowe",
+          "George Duvivier"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S6"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "62e7ad04-4ce7-30b7-8720-8fc96b19e886",
+    "apple_album_id": "697042662",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/62e7ad04-4ce7-30b7-8720-8fc96b19e886/front",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "sources": [
+          "S5"
+        ],
+        "notes": ""
+      }
+    ],
+    "notes": "Single session, July 18, 1961, RKO-Pathe Studios, New York (S1, S2, S4 all agree on date and venue; S2 gives the address-grade form 'RKO Pathe Studios, New York, NY'). The trio is voice, guitar and bass on every track, so track coverage is complete. The original Roulette LP R/SR-52070 (released September 1, 1961) carried ten tracks (S3); 'Through the Years' appears only on the later CD editions (S1, S2, S6) and is flagged as a bonus track. Producer: Teddy Reig produced the original record (S2 credits; S1). Wikipedia's infobox also lists Michael Cuscuna, who produced the 1997 Mosaic/Blue Note reissue rather than the 1961 session — recorded here as a note, not as an original-session credit. No engineer is credited in any source consulted. Place identity note: the venue is the RKO-Pathe studio building in East Harlem at 105 East 106th Street (S7, S8); the 1961 sources name the studio but not its street address, so the address is the documented address of the facility, and the coordinate is the geocoded street address. Do not confuse this album with Vaughan's 1955 Mercury record 'After Hours at the London House', a different album."
+  },
+  "epistemic": "obs",
+  "epistemic_detail": {
+    "personnel": "obs",
+    "recording_date": "obs",
+    "studio": "obs",
+    "producer": "obs",
+    "style": "inf",
+    "priority": "inf",
+    "overall": "obs"
+  },
+  "ballot": {
+    "album": "Sarah Vaughan — After Hours (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Vaughan’s first album backed only by guitar and bass, recorded in one session with Mundell Lowe and George Duvivier, makes her restraint as revealing as her full-voice virtuosity (S1, S2, S4). On standards like “Ev’ry Time We Say Goodbye,” the spare accompaniment lets a first-time listener hear how much expression she gets from timing and phrasing alone (S1, S3). The Penguin Guide’s four-star rating and assessment that it ranks among her best, as reported in S1, support treating it as a defining statement of her intimate singing rather than a minor departure.",
+    "case_against": "The dossier documents neither a Penguin Core Collection citation nor broad independent canon-list support: its strongest endorsement is relayed through Wikipedia, while AllMusic and the Rolling Stone Jazz Record Guide give it three stars (S1, S2). The detailed session documentation establishes who played and when, but it does not establish the album’s influence or standing in post-bebop. The trio’s focus is its artistic strength, yet a better-established Vaughan landmark such as At Mister Kelly’s or Swingin’ Easy may make a stronger case for introducing listeners to the breadth of her jazz singing.",
+    "disagreement": "Both references agree there is no scope boundary. Reference 1 voted consensus_core/strong, finding the distinctive trio setting, discovery value, and Penguin endorsement sufficient despite thin list evidence; Reference 2 voted contested/consider, finding that limited independent support and stronger competing Vaughan landmarks make it a credible but nonessential candidate.",
+    "recommendation": "The council proposes that John audition the original ten-track LP alongside At Mister Kelly’s or Swingin’ Easy and decide whether its intimate trio setting teaches something the canon does not yet capture.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.2-sol",
+      "preset": "canon-council"
+    }
+  }
+}

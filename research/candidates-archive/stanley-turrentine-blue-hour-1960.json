@@ -1,0 +1,313 @@
+{
+  "id": "stanley-turrentine-blue-hour-1960",
+  "artist": "Stanley Turrentine",
+  "album": "Blue Hour",
+  "year": 1960,
+  "label": "Blue Note",
+  "catalog_number": "BLP 4057 / BST 84057",
+  "style_primary": "soul-jazz",
+  "style_tags": [
+    "soul-jazz",
+    "hard-bop",
+    "ballad"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "AllMusic 4.5/5 (Michael Erlewine); Penguin Guide to Jazz entry (9th ed., p. 1424); a Blue Note 4000-series album still in the catalogue in LP, CD and digital form (S1, S2)",
+  "rationale": "A tenor-and-trio date that is one of the clearest statements of the blues-ballad side of the early-1960s Blue Note sound: Stanley Turrentine with The Three Sounds -- Gene Harris, Andrew Simpkins, Bill Dowdy -- in a single December 1960 session at Rudy Van Gelder's Englewood Cliffs studio, five tunes in 37 minutes, four of them blues and ballad standards and one Harris original ('Blue Riff') (S1, S2, S3). It earns its place on the canon's own signals. Session gravity: this is the meeting of two working bands -- Turrentine's burnished, breathy tenor and the Three Sounds' church-inflected trio groove, both of them Blue Note house regulars in 1959-60 -- and it is the record that shows why Turrentine became the label's ballad specialist, a role that leads directly to 'Sugar' (1970), already in the canon. The discovery test is the strongest part of the case: 'Since I Fell for You' and 'Willow Weep for Me' are nine and ten minutes of unhurried, blues-drenched playing, and a listener sent here cold hears plainly what the word 'soul' means in soul jazz without a single funk cliche. Against it: five tunes is a thin programme, three of the four standards are warhorses, and the album is a groove date rather than a compositional statement, so the 'defining record' signal is medium rather than high; the tune set is also a case for reading this as a great mood record rather than an essential one. AllMusic's Michael Erlewine rated it 4.5/5 and called it 'a beautiful album of relaxed, bluesy sound' (S1, S2); the Penguin Guide carries it (S2), and it has stayed in print for six decades, which is its own consensus of a kind.",
+  "sources": {
+    "S1": {
+      "title": "AllMusic album page 'Blue Hour' (The Three Sounds / Stanley Turrentine), mw0000653978 -- full credits (Stanley Turrentine sax tenor; Gene Harris piano; Andrew Simpkinds [sic] bass; William Dowdy drums; Alfred Lion producer; Michael Cuscuna producer; Rudy Van Gelder recording; Reid Miles graphics; Francis Wolff photography), styles Hard Bop / Soul Jazz, release date December 16, 1960, 37:47, five-track listing with durations, and Michael Erlewine's review calling it 'a beautiful album of relaxed, bluesy sound' recorded in Englewood Cliffs, NJ",
+      "type": "encyclopedic",
+      "url": "https://www.allmusic.com/album/blue-hour-mw0000653978"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'Blue Hour' -- recorded June 29 and December 16, 1960 at Van Gelder Studio, Englewood Cliffs, NJ; released March 1961 on Blue Note BST 84057; producer Alfred Lion, engineer Rudy Van Gelder, design Reid Miles, photography Francis Wolff; AllMusic 4.5/5 by Michael Erlewine; Penguin Guide to Jazz Recordings 9th ed. p. 1424 entry; five-track LP listing with durations, composers and the note that the original LP and CD2 tracks 1-3 come from the December 16, 1960 session and CD2 tracks 4-8 from June 29, 1960",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Blue_Hour"
+    },
+    "S3": {
+      "title": "JazzDisco Van Gelder Studio catalog, 1960 -- Blue Note BLP 4057 'Stanley Turrentine With The 3 Sounds - Blue Hour': personnel (Stanley Turrentine tenor sax; Gene Harris piano; Andrew Simpkins bass; Bill Dowdy drums), Van Gelder Studio, Englewood Cliffs, NJ, December 16, 1960, with master numbers tk.7 I Want A Little Girl, tk.8 Blue Riff, tk.13 Gee Baby Ain't I Good To You, tk.17 Since I Fell For You, tk.19 Willow Weep For Me; plus the June 29, 1960 session issued on the 2000 Complete Sessions (tk.3 Alone Together, tk.7 Strike Up The Band, tk.10 There Is No Greater Love, tk.11 Blue Hour, tk.14 Where Or When) and the December 16 bonus masters (Gee Baby alternate, Just In Time, Blues In The Closet)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/van-gelder-studio/catalog-1960/"
+    },
+    "S4": {
+      "title": "iTunes Search API lookup (term=Stanley Turrentine The Blue Hour, entity=album) -- 'Blue Hour' by Stanley Turrentine & The Three Sounds, collectionId 1720294659, 5 tracks, Blue Note release date 1961-03-01; also 'The Complete Blue Hour Sessions' collectionId 738343363 (13 tracks, 2000) and collectionId 724376602 (5 tracks, 1961)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Stanley+Turrentine+The+Blue+Hour&entity=album&limit=5"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 6bc146f1-e1d6-3b30-aad7-aa48956ff272 ('Blue Hour' by Stanley Turrentine with The Three Sounds, first release date 1960-12-16) plus Cover Art Archive front image for release 2e629fb4-3f43-4dd7-8288-3254303dad16",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/6bc146f1-e1d6-3b30-aad7-aa48956ff272"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1960-06-29",
+      "1960-12-16"
+    ],
+    "multi_session": true,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1960-06-29",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1960-12-16",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Stanley Turrentine",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-06-29",
+          "1960-12-16"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Co-leader with The Three Sounds."
+      },
+      {
+        "name": "Gene Harris",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-06-29",
+          "1960-12-16"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Blue Riff' (and of 'Blue Hour', issued only on the 2000 Complete Sessions)."
+      },
+      {
+        "name": "Andrew Simpkins",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-06-29",
+          "1960-12-16"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Andy Simpkins",
+          "Andrew Simpkinds"
+        ],
+        "notes": "Spelling conflict preserved: Wikipedia and JazzDisco print 'Andrew Simpkins', AllMusic's credits print 'Andy Simpkins' in one place and 'Andrew Simpkinds' in another (an AllMusic typo). Canonical form taken as 'Andrew Simpkins'; no other row for this bassist exists in the database."
+      },
+      {
+        "name": "Bill Dowdy",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1960-06-29",
+          "1960-12-16"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "William Dowdy"
+        ],
+        "notes": "AllMusic credits print 'William Dowdy'."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "I Want a Little Girl",
+        "track_number": 1,
+        "side": null,
+        "duration": "7:03",
+        "session_date": "1960-12-16",
+        "composers": [
+          "Murray Mencher",
+          "Billy Moll"
+        ],
+        "personnel": [
+          "Stanley Turrentine",
+          "Gene Harris",
+          "Andrew Simpkins",
+          "Bill Dowdy"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Gee Baby, Ain't I Good to You",
+        "track_number": 2,
+        "side": null,
+        "duration": "5:20",
+        "session_date": "1960-12-16",
+        "composers": [
+          "Andy Razaf",
+          "Don Redman"
+        ],
+        "personnel": [
+          "Stanley Turrentine",
+          "Gene Harris",
+          "Andrew Simpkins",
+          "Bill Dowdy"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Blue Riff",
+        "track_number": 3,
+        "side": null,
+        "duration": "6:26",
+        "session_date": "1960-12-16",
+        "composers": [
+          "Gene Harris"
+        ],
+        "personnel": [
+          "Stanley Turrentine",
+          "Gene Harris",
+          "Andrew Simpkins",
+          "Bill Dowdy"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Since I Fell for You",
+        "track_number": 4,
+        "side": null,
+        "duration": "8:46",
+        "session_date": "1960-12-16",
+        "composers": [
+          "Buddy Johnson"
+        ],
+        "personnel": [
+          "Stanley Turrentine",
+          "Gene Harris",
+          "Andrew Simpkins",
+          "Bill Dowdy"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Willow Weep for Me",
+        "track_number": 5,
+        "side": null,
+        "duration": "9:55",
+        "session_date": "1960-12-16",
+        "composers": [
+          "Ann Ronell"
+        ],
+        "personnel": [
+          "Stanley Turrentine",
+          "Gene Harris",
+          "Andrew Simpkins",
+          "Bill Dowdy"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "6bc146f1-e1d6-3b30-aad7-aa48956ff272",
+    "apple_album_id": "1720294659",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "http://coverartarchive.org/release/2e629fb4-3f43-4dd7-8288-3254303dad16/1713868857.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for the release group; matched by title, artist and year rather than by pressing, so originality of the sleeve is not asserted."
+      }
+    ],
+    "notes": "Two sessions, both at Van Gelder Studio, Englewood Cliffs, NJ (the room Van Gelder moved into in July 1959, so 'Englewood Cliffs' is correct for 1960): June 29, 1960 produced five masters left unissued until the 2000 Complete Sessions (Alone Together, Strike Up the Band, There Is No Greater Love, Blue Hour, Where or When); December 16, 1960 produced the five tunes of the original LP plus three further masters (Just In Time, Blues In The Closet, and an alternate of Gee Baby) also held for 2000. S2 and S3 agree on the split. Only the five original LP tracks are listed in `tracks`; reissue-only material is omitted per contract. Engineer Rudy Van Gelder is stated by S2 and appears as 'Recording' in S1's credits. Sides are null because the original 1961 LP's side split was not confirmed against a source. Track durations differ by a few seconds between AllMusic (7:07, 5:24, 6:28, 8:49, 9:57) and Wikipedia (7:03, 5:20, 6:26, 8:46, 9:55); the Wikipedia/Blue Note figures are recorded and the variance noted rather than harmonised. Year is the recording year 1960 (the December session); the LP itself was released in March 1961 as Blue Note BLP 4057 (S2)."
+  },
+  "ballot": {
+    "album": "Stanley Turrentine — Blue Hour (1960)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Blue Hour makes an unusually direct discovery record for acoustic soul-jazz: Turrentine's vocal tenor phrasing and The Three Sounds' cohesive blues accompaniment turn 'Since I Fell for You' and 'Willow Weep for Me' into sustained demonstrations of the idiom's expressive power (S1–S3). Gene Harris, Andrew Simpkins and Bill Dowdy supply the chemistry of an established trio, making the encounter more distinctive than a routine standards session (S3). It illuminates the acoustic roots of the Turrentine sound later heard on Sugar, while Michael Erlewine's 4.5/5 AllMusic review supplies explicit critical support, calling it 'a beautiful album of relaxed, bluesy sound' (S1).",
+    "case_against": "The dossier establishes admiration more securely than canonical consensus: its Penguin Guide citation is second-hand and supplies neither a rating nor Core Collection status, while catalogue availability and reissue history do not establish independent critical agreement (S1–S4). Four standards and one Harris original yield a compelling interpretive session, but the evidence does not demonstrate that this album changed subsequent practice or uniquely fixed the idiom. Its strongest claim is therefore exemplary listening pleasure rather than documented, load-bearing importance; the asserted direct lineage to Sugar remains an interpretation rather than a sourced influence claim.",
+    "disagreement": "Both references judge the album contested and clearly within scope, but they split on priority: Reference 1 recommends strong, giving greater weight to discovery value, ensemble chemistry and continuity with Sugar; Reference 2 recommends consider, finding those strengths insufficient to overcome limited independent consensus and undocumented influence.",
+    "recommendation": "The council proposes that John audition the original five-track LP as a consider-priority candidate, weighing its exceptional blues-ballad interpretation against the limited evidence of broader canonical necessity.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}

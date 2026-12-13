@@ -1,0 +1,380 @@
+{
+  "id": "sonny-rollins-sonny-rollins-vol-2-1957",
+  "artist": "Sonny Rollins",
+  "album": "Sonny Rollins, Vol. 2",
+  "year": 1957,
+  "label": "Blue Note",
+  "catalog_number": "BLP 1558",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop",
+    "bebop"
+  ],
+  "priority": "strong",
+  "epistemic": "obs",
+  "consensus": "Penguin Guide to Jazz Recordings entry (9th ed., p. 1233) and Rolling Stone Jazz Record Guide entry (p. 171), both cited in the album article; AllMusic review calls the date 'a milestone in jazz history'; MusicBrainz lists the original US Blue Note pressing (BLP 1558, 1957, 6 tracks); the album has never left the Blue Note catalogue and was reissued as a Tone Poet LP in 2026 (S2, S1, S5, S4)",
+  "rationale": "Session gravity is the whole case, and it is close to unmatched in the Blue Note catalogue: on 14 April 1957 at Rudy Van Gelder's Hackensack studio Alfred Lion put Sonny Rollins with J.J. Johnson, Horace Silver, Thelonious Monk, Paul Chambers and Art Blakey on one date, and got Monk and Silver onto the same piano bench for 'Misterioso' — two pianists who almost never recorded together, on Monk's own composition (S1, S3, S2). That makes the record a node in the canon's personnel network rather than a solo statement: Blakey and Silver were the Jazz Messengers' engine, Chambers the bassist on Kind of Blue, Johnson the era's defining trombonist, and Monk the composer whose book the date is partly built on. It also sits at the centre of the densest single year any jazz musician has had at the instrument — Rollins in 1957 alone produced Saxophone Colossus, Way Out West, Newk's Time, A Night at the Village Vanguard and Freedom Suite, and Vol. 2 is the one that documents his working relationship with the hard-bop rhythm section and with Monk. The playing holds up as discovery listening: 'Why Don't I?' and 'Wail March' are headlong, 'Reflections' is a slow, dark Monk reading, and the nine-minute 'Misterioso' is the record's reason for existing (S1, S2). Against it: this is a blowing date, not a manifesto — six tunes, forty-one minutes, no compositional thesis — and within Rollins' own 1957 it is shadowed by Saxophone Colossus and Way Out West as defining statements; its distinction depends heavily on the Monk-Silver cameo, so the 'defining record' signal is medium rather than high, while the session-gravity and lineage signals are very high. The consensus record is solid but not overwhelming: entries in the Penguin Guide and the Rolling Stone Jazz Record Guide, a warm AllMusic review that calls the session a milestone, and continuous availability since 1957 (S1, S2, S4).",
+  "sources": {
+    "S1": {
+      "title": "AllMusic album page 'Sonny Rollins, Vol. 2' (mw0000668085) -- full Credits tab (Sonny Rollins sax tenor; J.J. Johnson trombone; Horace Silver piano; Thelonious Monk composer and piano; Paul Chambers bass; Art Blakey drums; Alfred Lion producer; Rudy Van Gelder engineer; Robert Levin liner notes; Francis Wolff photography; Harold Feinstein cover design), release date April 14 1957, six-track listing with durations, and the AllMusic review calling the album 'a timeless session and a milestone in jazz history that gathered together some of the founding fathers of the post-bop era', noting Monk sits in for his own 'Misterioso' and 'Reflections'",
+      "type": "encyclopedic",
+      "url": "https://www.allmusic.com/album/sonny-rollins-vol-2-mw0000668085"
+    },
+    "S2": {
+      "title": "Wikipedia album article 'Sonny Rollins, Vol. 2' -- recorded April 14 1957 at Van Gelder, Hackensack, New Jersey; released October 1957 on Blue Note BLP 1558; producer Alfred Lion, engineer Rudy Van Gelder; side-by-side track listing with composers and durations (Why Don't I? 5:44; Wail March 6:11; Misterioso 9:24; Reflections 7:03; You Stepped Out of a Dream 6:24; Poor Butterfly 6:06); personnel list stating J.J. Johnson on all but 'Reflections', Silver on all but 'Reflections', Monk on 'Misterioso' and 'Reflections'; ratings table citing AllMusic, the Penguin Guide to Jazz Recordings (9th ed., p. 1233) and the Rolling Stone Jazz Record Guide (p. 171)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Sonny_Rollins,_Vol._2"
+    },
+    "S3": {
+      "title": "JazzDisco 'Sonny Rollins Catalog' -- Blue Note BLP 1558 'Sonny Rollins Vol. 2', 1957: 'Jay Jay Johnson, trombone #1,2,4-6; Sonny Rollins, tenor sax; Horace Silver, piano #1,2,4-6; Thelonious Monk, piano #3,6; Paul Chambers, bass; Art Blakey, drums. Van Gelder Studio, Hackensack, NJ, April 14, 1957', with master numbers tk.1 Why Don't I, tk.4 Wail March, tk.6 Reflections, tk.7 Poor Butterfly, tk.11 You Stepped Out Of A Dream, tk.12 Misterioso (the #s are master-sequence, not LP side order)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/sonny-rollins/catalog/"
+    },
+    "S4": {
+      "title": "iTunes Search API lookup (term=Sonny Rollins Vol. 2, entity=album) -- 'Sonny Rollins, Vol. 2' collectionId 1442975380 (6 tracks, releaseDate 1957-04-14, Blue Note) and the Rudy Van Gelder Edition remaster collectionId 723374378 (6 tracks, 1999)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Sonny+Rollins+Vol.+2&entity=album&limit=10"
+    },
+    "S5": {
+      "title": "MusicBrainz release group 265895b3-7d23-3924-b254-a4ce301bb891 ('Sonny Rollins, Volume 2', Blue Note BLP 1558, US 1957, 12-inch vinyl, 6 tracks) plus the Cover Art Archive front image for release 5b5b0de5-b419-499e-9989-c770168534f8",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/265895b3-7d23-3924-b254-a4ce301bb891"
+    },
+    "S6": {
+      "title": "LondonJazzCollector, 'Sonny Rollins: 1558 - Volume 2 (Blue Note) 1957' -- collector's labelography essay on the original pressing, stating the session personnel (JJ Johnson trombone; Sonny Rollins tenor; Horace Silver and Thelonious Monk piano; Paul Chambers bass; Art Blakey drums) and 'Recorded Van Gelder Studio, Hackensack, NJ, April 14, 1957, released September 1957'; also notes the album was recorded to full-track mono tape",
+      "type": "other",
+      "url": "https://londonjazzcollector.wordpress.com/2018/03/23/sonny-rollins-bn-1558-volume-2-blue-note-1957/"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1957-04-14"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Hackensack, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1957-04-14",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Sonny Rollins",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader; composer of 'Why Don't I?' and 'Wail March'."
+      },
+      {
+        "name": "J.J. Johnson",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Why Don't I?",
+          "Wail March",
+          "Misterioso",
+          "You Stepped Out of a Dream",
+          "Poor Butterfly"
+        ],
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ],
+        "name_variants": [
+          "Jay Jay Johnson"
+        ],
+        "notes": "Absent from 'Reflections' per S3 (master #s 1,2,4-6) and S2 (which flags the exclusion 'citation needed'); AllMusic's review also says Johnson plays on five tracks. Database row is 'J.J. Johnson'."
+      },
+      {
+        "name": "Horace Silver",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Why Don't I?",
+          "Wail March",
+          "Misterioso",
+          "You Stepped Out of a Dream",
+          "Poor Butterfly"
+        ],
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Plays on all but 'Reflections'; shares 'Misterioso' with Monk (both pianists on the track per S1, S2, S3)."
+      },
+      {
+        "name": "Thelonious Monk",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Misterioso",
+          "Reflections"
+        ],
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Guest on his own compositions, both of which he wrote; composer of 'Misterioso' (with Denzil Best) and 'Reflections'."
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Art Blakey",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-04-14"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Why Don't I?",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:44",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Sonny Rollins"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "J.J. Johnson",
+          "Horace Silver",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Wail March",
+        "track_number": 2,
+        "side": "A",
+        "duration": "6:11",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Sonny Rollins"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "J.J. Johnson",
+          "Horace Silver",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Misterioso",
+        "track_number": 3,
+        "side": "A",
+        "duration": "9:24",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Thelonious Monk",
+          "Denzil Best"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "J.J. Johnson",
+          "Horace Silver",
+          "Thelonious Monk",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Reflections",
+        "track_number": 4,
+        "side": "B",
+        "duration": "7:03",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Thelonious Monk"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "Thelonious Monk",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "You Stepped Out of a Dream",
+        "track_number": 5,
+        "side": "B",
+        "duration": "6:24",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Nacio Herb Brown",
+          "Gus Kahn"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "J.J. Johnson",
+          "Horace Silver",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Poor Butterfly",
+        "track_number": 6,
+        "side": "B",
+        "duration": "6:06",
+        "session_date": "1957-04-14",
+        "composers": [
+          "Raymond Hubbell",
+          "John Golden"
+        ],
+        "personnel": [
+          "Sonny Rollins",
+          "J.J. Johnson",
+          "Horace Silver",
+          "Paul Chambers",
+          "Art Blakey"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "265895b3-7d23-3924-b254-a4ce301bb891",
+    "apple_album_id": "1442975380",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "http://coverartarchive.org/release/5b5b0de5-b419-499e-9989-c770168534f8/19711651192.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for the release group; matched to the original 1957 Blue Note LP (BLP 1558) by title, artist and year, but originality of this particular pressing's sleeve is not asserted."
+      }
+    ],
+    "notes": "Single session: Van Gelder Studio, Hackensack, NJ, April 14, 1957 (S3, S2, S6). The Hackensack slug is correct rather than Englewood Cliffs because Van Gelder moved in July 1959, two years after this date. Release month is a small conflict left standing: S2 says released October 1957, S6 says September 1957; the year (1957) is not in doubt and is what the canon records. LP side order follows S2; S3's #1-#6 are master-sequence numbers, so the per-track scope claims were mapped across (S3 #3 Reflections, #6 Misterioso). J.J. Johnson's absence from 'Reflections' is stated by S3 and by AllMusic's review text ('on five tracks') but Wikipedia carries a 'citation needed' against it — recorded as obs on the strength of the two independent statements and the flag noted here. Durations are Wikipedia's; AllMusic differs by one to four seconds on most tracks (5:42, 6:09, 9:22, 7:01, 6:22, 6:05) and the variance is not harmonised. Mono-only: S6 notes the date was cut to full-track tape before two-track recording began at Hackensack."
+  },
+  "ballot": {
+    "album": "Sonny Rollins — Sonny Rollins, Vol. 2 (1957)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The April 14, 1957 session brings Rollins, J.J. Johnson, Horace Silver, Thelonious Monk, Paul Chambers and Art Blakey into one exceptionally concentrated document of the hard-bop personnel network (S1–S3). Its distinction is musical rather than merely biographical: Monk and Silver both appear on the extended \"Misterioso,\" while \"Reflections\" exposes Rollins's engagement with Monk's language in a leaner quartet setting (S1–S3). The driving originals, contrasting Monk compositions and lyrical standards make an inviting discovery record, and AllMusic's description of it as \"a milestone in jazz history\" supplies explicit critical support (S1, S2).",
+    "case_against": "Exceptional personnel do not by themselves establish a defining album: the six-track program offers accomplished small-group playing rather than a clearly demonstrated stylistic breakthrough, with much of its distinctive historical claim concentrated in the Monk encounters. The strongest rubric signal, independent canonical consensus, remains underdocumented: the Penguin and Rolling Stone guide entries are cited secondhand without ratings or Core Collection status, and no musician testimony or demonstrated downstream influence is supplied (S2). The listed sources also do not substantiate the claimed 2026 Tone Poet reissue or uninterrupted catalogue availability, so neither should strengthen the ballot without further verification.",
+    "disagreement": "Reference 1 judges the exceptional session gravity and critical standing sufficient for consensus_core, treating the weaker defining-statement and consensus evidence as limitations on urgency; Reference 2 recommends contested because those evidentiary gaps materially limit the canonical claim. Both find the album squarely in scope and assign strong priority.",
+    "recommendation": "The council proposes that John give this strong-priority candidate a focused hearing, weighing its exceptional musical encounter against the still-unproven breadth of canonical consensus.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:mistralai/mistral-large-4-0",
+        "nous:google/gemini-4-hydrogen"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.1-sol",
+      "preset": "canon-council"
+    }
+  }
+}
