@@ -1,0 +1,580 @@
+{
+  "id": "louis-armstrong-louis-armstrong-plays-w-c-handy-1954",
+  "artist": "Louis Armstrong",
+  "album": "Louis Armstrong Plays W.C. Handy",
+  "year": 1954,
+  "label": "Columbia",
+  "apple_album_id": "1165567483",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "cool-jazz"
+  ],
+  "rationale": "Louis Armstrong has no leader credit anywhere in the canon — the only Armstrong on the site is as Ella Fitzgerald's partner on Ella and Louis — and this is the record that has to fill that hole. AllMusic's Scott Yanow calls it 'Louis Armstrong's finest record of the 1950s' and 'essential music for all serious jazz collections' (S2), and Wikipedia's reception table records AllMusic 5 stars, the Penguin Guide to Jazz Recordings 4½ stars and Tom Hull's Essential Jazz Albums of the 1950s 'A' (S1). The Louis Armstrong House Museum's research collections say Armstrong himself placed it above all his other albums (S4). Recorded across three nights, 12–14 July 1954, at Columbia's Chicago studio in the Wrigley Building with producer George Avakian (S1, S4, S6), it sets the working All Stars — Trummy Young, Barney Bigard, Billy Kyle, Arvell Shaw, Barrett Deems, with Velma Middleton singing on four numbers — against eleven W. C. Handy compositions while Handy was still alive and heard the finished masters at Columbia that September (S1, S4). The nearly nine-minute 'St. Louis Blues', 'Beale Street Blues', 'Loveless Love' and 'Ole Miss Blues' are a late-career peak of the lineage the canon already carries through Ella and Louis (1956) and the swing-era leaders; the discovery test is easy — a newcomer hears what the trumpet and the voice did to American music with no caveats required. Style note: AllMusic files the album under Dixieland, Early Jazz, New Orleans Jazz and Vocal Jazz, none of which are in the canon's style vocabulary; post-bop is the bucket the canon already uses for the 1950s pre-bop leaders (Ellington, Basie), with cool-jazz as a secondary tag alongside the canon's 1950s vocal records.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Louis Armstrong Plays W.C. Handy (album article: released 1954 on Columbia; recorded July 12–14, 1954; producer George Avakian; 11-track side-by-side track listing with durations and composers; personnel list; reception table: AllMusic 5 stars, Penguin Guide to Jazz Recordings 4½ stars, Tom Hull 'Essential Jazz Albums of the 1950s' A; quotes AllMusic calling it 'Louis Armstrong's finest record of the 1950s' and 'essential music for all serious jazz collections'; 1997 CD bonus tracks)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Louis_Armstrong_Plays_W.C._Handy"
+    },
+    "S2": {
+      "title": "AllMusic — Louis Armstrong, Louis Armstrong Plays W.C. Handy (album page: styles Dixieland, Early Jazz, New Orleans Jazz, Vocal Jazz, Jazz Instrument, Trumpet Jazz; review by Scott Yanow calling it 'Louis Armstrong's finest record of the 1950s' and 'one of the truly classic jazz sets' and 'Essential music for all serious jazz collections', naming Trummy Young, Barney Bigard, Billy Kyle, Arvell Shaw, Barrett Deems and Velma Middleton)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/louis-armstrong-plays-wc-handy-mw0000649382"
+    },
+    "S3": {
+      "title": "Michael Minn, The Louis Armstrong Discography: The All-Stars (1946–1956) — session-level entries for Chicago, July 12, 1954 (Aunt Hagar's Blues, Ole Miss Blues, Beale Street Blues; then Hesitating Blues, Loveless Love, Long Gone with Velma Middleton), July 13, 1954 (St. Louis Blues with Middleton; The Memphis Blues; Atlanta Blues), July 14, 1954 (Chantez Les Bas; Yellow Dog Blues; outtake 'Taint What You Do), master numbers CCO 5521–5531, Columbia CL 591 / CK 64925 releases, and the note that the 1997 CD (CK 64925) is the definitive restoration",
+      "type": "discography",
+      "url": "http://michaelminn.net/discographies/armstrong/all-stars/index.html"
+    },
+    "S4": {
+      "title": "Louis Armstrong House Museum, 'They're My Tops: The Making of Louis Armstrong Plays W. C. Handy' (Ricky Riccardi, Director of Research Collections) — sessions took place in Chicago on July 12, 13 and 14, 1954; opening session recorded six selections including Long Gone; next night Memphis Blues, St. Louis Blues and Atlanta Blues; July 14 Chantez-Les Bas and Yellow Dog Blues; 'the studio (located in the Wrigley Building in Chicago, most likely WBBM radio's studio)'; Handy and his wife heard the finished masters at Columbia's New York studios on September 3, 1954; Armstrong called this album the one that stood out above all his others",
+      "type": "web",
+      "url": "https://virtualexhibits.louisarmstronghouse.org/2021/04/27/theyre-my-tops-the-making-of-louis-armstrong-plays-w-c-handy/"
+    },
+    "S5": {
+      "title": "Louis Armstrong House Museum, 'The Great Chicago Concert: 65th Anniversary Celebration' — 'Avakian ... trusted his Chicago engineer Mason Coppinger, who recorded Louis Armstrong Plays W. C. Handy, to man the microphones'",
+      "type": "web",
+      "url": "https://www.louisarmstronghouse.org/virtual-exhibits/the-great-chicago-concert-65th-anniversary-celebration/"
+    },
+    "S6": {
+      "title": "Wikipedia — Columbia Records, 'Recording studios' section: Columbia Recording Studios, Chicago operated c.1939–c.1974, housed alongside CBS's Chicago stations (WBBM); 'Before 1956, the studios operated out of the Wrigley Building; after that year, they moved to 630 North McClurg Court'",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Columbia_Records"
+    },
+    "S7": {
+      "title": "iTunes Search API — Louis Armstrong, Louis Armstrong Plays W. C. Handy: collectionId 1165567483 (11 tracks, Sony Music, release date 1954-10-01, 'Originally Released 1954') and collectionId 158691605 (16 tracks, 1997 expanded edition)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Louis+Armstrong+Plays+W+C+Handy&entity=album"
+    },
+    "S8": {
+      "title": "Wikipedia — Wrigley Building (address: 400 North Michigan Avenue, Chicago), used to cite the street address of the building named as the recording location",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Wrigley_Building"
+    },
+    "S9": {
+      "title": "jazzimagesrecords.com LP listing — Louis Armstrong, Plays W.C. Handy: session-by-session tracking listing tracks A3, A4, B2, B3, B5 as July 12, 1954; A1, A5, B1, B6 as July 13, 1954; A2, B4 as July 14, 1954, and Velma Middleton on A1, A3, A5 and B5; 'Original sessions produced by George Avakian'",
+      "type": "discography",
+      "url": "https://jazzimagesrecords.com/inicio/90087-louis-armstrong-plays-wc-handy-8436563186394.html"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1954-07-12",
+      "1954-07-13",
+      "1954-07-14"
+    ],
+    "multi_session": true,
+    "studio": "Chicago, IL — Columbia Recording Studios, Chicago (Wrigley Building)",
+    "recording_sites": [
+      {
+        "session_date": "1954-07-12",
+        "site_raw": "Chicago, IL — Wrigley Building studio (Columbia Recording Studios, Chicago)",
+        "site_slug": null,
+        "site_new": {
+          "name": "Columbia Recording Studios, Chicago (Wrigley Building)",
+          "city": "Chicago, IL",
+          "kind": "studio",
+          "address": "Wrigley Building, 400 North Michigan Avenue",
+          "lat": 41.88991,
+          "lon": -87.62482,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Wrigley_Building | coords: OSM Nominatim: Wrigley Building, 400 North Michigan Avenue, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1954-07-13",
+        "site_raw": "Chicago, IL — Wrigley Building studio (Columbia Recording Studios, Chicago)",
+        "site_slug": null,
+        "site_new": {
+          "name": "Columbia Recording Studios, Chicago (Wrigley Building)",
+          "city": "Chicago, IL",
+          "kind": "studio",
+          "address": "Wrigley Building, 400 North Michigan Avenue",
+          "lat": 41.88991,
+          "lon": -87.62482,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Wrigley_Building | coords: OSM Nominatim: Wrigley Building, 400 North Michigan Avenue, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1954-07-14",
+        "site_raw": "Chicago, IL — Wrigley Building studio (Columbia Recording Studios, Chicago)",
+        "site_slug": null,
+        "site_new": {
+          "name": "Columbia Recording Studios, Chicago (Wrigley Building)",
+          "city": "Chicago, IL",
+          "kind": "studio",
+          "address": "Wrigley Building, 400 North Michigan Avenue",
+          "lat": 41.88991,
+          "lon": -87.62482,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Wrigley_Building | coords: OSM Nominatim: Wrigley Building, 400 North Michigan Avenue, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      }
+    ],
+    "producer": "George Avakian",
+    "engineer": "Mason Coppinger",
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Louis Armstrong",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Louis \"Satchmo\" Armstrong"
+        ],
+        "notes": "Also vocals on every track (S1 lists 'trumpet, vocals'); instrument recorded as trumpet, the singing noted here."
+      },
+      {
+        "name": "Trummy Young",
+        "instrument": "trombone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "James \"Trummy\" Young"
+        ],
+        "notes": "Trombone on all tracks (S1, S2, S3); some listings also show him on vocals — not credited in the Wikipedia or AllMusic personnel lists."
+      },
+      {
+        "name": "Barney Bigard",
+        "instrument": "clarinet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Billy Kyle",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also acted as the band's de facto music director for the date (S4)."
+      },
+      {
+        "name": "Arvell Shaw",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Barrett Deems",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Velma Middleton",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          "St. Louis Blues",
+          "Loveless Love",
+          "Long Gone (From the Bowlin' Green)",
+          "Hesitating Blues"
+        ],
+        "session_dates": [
+          "1954-07-12",
+          "1954-07-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4",
+          "S9"
+        ],
+        "name_variants": [],
+        "notes": "S1 and S9 assign her to A1, A3, A5 and B5 (St. Louis Blues, Loveless Love, Long Gone, Hesitating Blues); S3's session personnel confirm her on the second July 12 session (Hesitating Blues, Loveless Love, Long Gone) and on the July 13 St. Louis Blues session only, and she is absent from the July 12 first session and from the July 13 Memphis Blues/Atlanta Blues session."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "St. Louis Blues",
+        "track_number": 1,
+        "side": "A",
+        "duration": "8:50",
+        "session_date": "1954-07-13",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems",
+          "Velma Middleton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Yellow Dog Blues",
+        "track_number": 2,
+        "side": "A",
+        "duration": "4:16",
+        "session_date": "1954-07-14",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Loveless Love",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:28",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems",
+          "Velma Middleton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Aunt Hagar's Blues",
+        "track_number": 4,
+        "side": "A",
+        "duration": "4:57",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy",
+          "Tim Brymn"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Long Gone (From the Bowlin' Green)",
+        "track_number": 5,
+        "side": "A",
+        "duration": "5:08",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy",
+          "Chris Smith"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems",
+          "Velma Middleton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "The Memphis Blues (or Mister Crump)",
+        "track_number": 6,
+        "side": "B",
+        "duration": "2:59",
+        "session_date": "1954-07-13",
+        "composers": [
+          "W. C. Handy",
+          "George A. Norton"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Beale Street Blues",
+        "track_number": 7,
+        "side": "B",
+        "duration": "4:56",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Ole Miss Blues",
+        "track_number": 8,
+        "side": "B",
+        "duration": "3:25",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Chantez Les Bas (Sing 'Em Low)",
+        "track_number": 9,
+        "side": "B",
+        "duration": "4:48",
+        "session_date": "1954-07-14",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Hesitating Blues",
+        "track_number": 10,
+        "side": "B",
+        "duration": "5:20",
+        "session_date": "1954-07-12",
+        "composers": [
+          "W. C. Handy"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems",
+          "Velma Middleton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Atlanta Blues (Make Me One Pallet on Your Floor)",
+        "track_number": 11,
+        "side": "B",
+        "duration": "4:33",
+        "session_date": "1954-07-13",
+        "composers": [
+          "W. C. Handy",
+          "Dave Elman"
+        ],
+        "personnel": [
+          "Louis Armstrong",
+          "Trummy Young",
+          "Barney Bigard",
+          "Billy Kyle",
+          "Arvell Shaw",
+          "Barrett Deems"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1165567483",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/4a/89/ae/4a89aeb0-a896-c7d2-25ec-51161795d43d/886446157481.jpg/100x100bb.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Artwork URL returned by the iTunes Search API for collectionId 1165567483 (the 11-track Sony edition); that this is the original 1954 Columbia CL 591 cover is not verified. No MusicBrainz release group was confirmed for this album (the MusicBrainz search API returned no match and later 503s), so no Cover Art Archive image is cited."
+      }
+    ],
+    "notes": "Three sessions in Chicago, July 12, 13 and 14, 1954 (S4). Track-to-date assignment follows Michael Minn's sessionography (S3): July 12 — Aunt Hagar's Blues, Ole Miss Blues, Beale Street Blues, then (with Velma Middleton) Hesitating Blues, Loveless Love, Long Gone; July 13 — St. Louis Blues (with Middleton), The Memphis Blues, Atlanta Blues; July 14 — Chantez Les Bas, Yellow Dog Blues. Conflict preserved: the jazzimagesrecords listing (S9) puts Long Gone on July 13 (A5 with A1, B1, B6) rather than July 12, and the LAHM account (S4) says the opening session cut six selections including Long Gone — the Minn sessionography's master-number sequence (CCO 5521–5526 on July 12, 5527–5529 on July 13, 5530–5531 on July 14) supports July 12 for Long Gone, but the conflict is recorded and track 5 is marked epistemic_track 'unk'. A further outtake from the July 14 session, 'Taint What You Do', was not issued on the album and is excluded (S3). The 1997 Columbia CD (CK 64925) adds an Avakian interview with W. C. Handy, an Armstrong joke and three rehearsal sequences (S1, S3); they are reissue bonus material and excluded. Production conflict: Wikipedia (S1) credits George Avakian as producer and engineer, while the Louis Armstrong House Museum (S5) names Chicago engineer Mason Coppinger as the engineer who recorded the album; both are recorded here, engineer is entered as Mason Coppinger and epistemic_production is 'unk' because the sources disagree. Studio: LAHM (S4) places the sessions in 'the studio (located in the Wrigley Building in Chicago, most likely WBBM radio's studio)'; Wikipedia's Columbia Records article (S6) confirms Columbia's Chicago studios operated out of the Wrigley Building before 1956, alongside WBBM. No canonical place row existed for a Chicago Columbia studio, so a complete new place was minted (geocoded from the Wrigley Building's documented address, S8); the exact room within the building is not documented. Velma Middleton sings on four tracks per S1/S9, consistent with S3's session personnel. Track numbers run 1–11 sequentially across sides A (1–5) and B (6–11)."
+  },
+  "ballot": {
+    "album": "Louis Armstrong — Louis Armstrong Plays W.C. Handy (1954)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded and released in 1954, with no excluded-style gate triggered. The unresolved boundary is whether traditional New Orleans jazz recorded inside the window belongs in a bebop/post-bebop canon. AllMusic identifies the idiom as Dixieland, Early Jazz and New Orleans Jazz (S2); the dossier's post-bop and cool-jazz classifications are musically inaccurate."
+    },
+    "tier": "scope_call",
+    "priority": "strong",
+    "case_for": "Scott Yanow calls this Armstrong's finest record of the 1950s and essential listening (S2), Armstrong himself reportedly ranked it above all his other albums (S4), and Tom Hull's A grade provides further critical support (S1). With the revolutionary Hot Fives and Hot Sevens outside the window, this is the strongest LP-era candidate to represent Armstrong as a leader rather than solely as Ella Fitzgerald's partner. The working All Stars bring together Barney Bigard, Trummy Young, Billy Kyle and Velma Middleton under George Avakian's production (S1–S4), making the nearly nine-minute 'St. Louis Blues' an unusually vivid demonstration of the blues phrasing, rhythmic freedom and trumpet-as-voice conception that underpin modern jazz.",
+    "case_against": "The All Stars' collective polyphony, trumpet-trombone-clarinet front line and early Handy repertoire belong unmistakably to a pre-bebop tradition; admitting the record on greatness alone risks turning a bebop/post-bebop canon into a general canon of jazz recorded between 1945 and 1985. Armstrong's foundational influence is undeniable, but the dossier establishes little evidence that this particular retrospective 1954 album shaped subsequent modern jazz, rather than beautifully restating innovations made decades earlier. The consensus evidence also needs qualification: Penguin and Hull are reported secondhand through S1, and the purported Penguin rating of 4½ stars warrants verification against the guide's four-star scale.",
+    "disagreement": "Both references agree on scope_call and strong priority. They differ modestly on the weight of the consensus evidence: one regards the independent critical traditions as nearly sufficient for consensus_core on quality, while the other gives greater weight to the indirect sourcing and questionable Penguin rating.",
+    "recommendation": "The council proposes that John use this album to rule explicitly on in-window traditional New Orleans landmarks, treating it as the strongest Armstrong leader candidate if that boundary opens and replacing the misleading post-bop and cool-jazz classifications with an accurate style designation.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
