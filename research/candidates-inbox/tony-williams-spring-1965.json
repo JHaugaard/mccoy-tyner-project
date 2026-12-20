@@ -1,0 +1,322 @@
+{
+  "id": "tony-williams-spring-1965",
+  "artist": "Tony Williams",
+  "album": "Spring",
+  "year": 1965,
+  "label": "Blue Note",
+  "style_primary": "post-bop",
+  "rationale": "Tony Williams's second Blue Note date as a leader, recorded in a single session on August 12, 1965 at Van Gelder Studio, Englewood Cliffs, and released in 1966. Williams, then 19 and a member of Miles Davis's second quintet, leads a quintet of Wayne Shorter (tenor saxophone), Sam Rivers (tenor saxophone), Herbie Hancock (piano) and Gary Peacock (bass), and composed all five pieces himself, including the unaccompanied drum solo 'Echo'. The date documents the 'new thing' crossing into Blue Note post-bop: AllMusic styles it Post-Bop and Avant-Garde Jazz and calls it a session of 'extraordinary talent assembled' that 'could have been a landmark'; Wikipedia also lists modal jazz and avant-garde jazz. Critical standing is mixed rather than consensus (AllMusic 3 stars; Penguin Guide 3.5 stars), but the session gravity is exceptional: three members of the Davis quintet in the same room as Sam Rivers and Gary Peacock at the moment both currents were forming.",
+  "priority": "consider",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Tony Williams: Spring — AllMusic album page (album data, styles Post-Bop and Avant-Garde Jazz, recording date August 12 1965, review by Al Campbell describing the session as a drum-only 'Echo' plus five Williams compositions)",
+      "type": "overview",
+      "url": "https://www.allmusic.com/album/spring-mw0000649787"
+    },
+    "S2": {
+      "title": "Spring (Tony Williams album) — Wikipedia album article (track listing with sides and durations, per-track personnel, genres avant-garde jazz/post-bop/modal jazz, release 1966, producer Alfred Lion, ratings: AllMusic 3★ and Penguin Guide 3.5★)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Spring_(Tony_Williams_album)"
+    },
+    "S3": {
+      "title": "Tony Williams Catalog — jazzdisco.org sessionography (Spring session: Van Gelder Studio, Englewood Cliffs, NJ, August 12, 1965; per-track personnel; Blue Note BLP 4216, 1966)",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/tony-williams/catalog/"
+    },
+    "S4": {
+      "title": "Anthony Williams – Spring — Discogs release 3167680 (1966 US mono LP BLP 4216: credits producer Alfred Lion, recorded by Rudy Van Gelder, cover design Reid Miles, photography Francis Wolff; recorded at Van Gelder Studio, Englewood Cliffs; tracklist sides A/B and durations; recorded August 12, 1965)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/3167680-Anthony-Williams-Spring"
+    },
+    "S5": {
+      "title": "iTunes Search API — Tony Williams Spring album results (collectionId 715569482 'Spring (Remastered)', 5 tracks, Blue Note)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Tony+Williams+Spring&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "Spring by Anthony Williams — MusicBrainz release group 4cb87f2f-96f2-32cb-bace-455db195f71d",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/4cb87f2f-96f2-32cb-bace-455db195f71d"
+    },
+    "S7": {
+      "title": "Cover Art Archive — MusicBrainz release group 4cb87f2f-96f2-32cb-bace-455db195f71d (approved front cover image)",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release-group/4cb87f2f-96f2-32cb-bace-455db195f71d"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1965-08-12"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1965-08-12",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ, August 12, 1965",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Tony Williams",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Anthony Williams"
+        ],
+        "notes": "Leader and composer of all five pieces (S2, S4). Credited as 'Anthony Williams' on the original Blue Note release (S2, S4); the database's canonical name is Tony Williams."
+      },
+      {
+        "name": "Wayne Shorter",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Extras",
+          "From Before",
+          "Tee"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists tracks (1, 3, 5) and S3 lists #1-3 against jazzdisco's different track order (1 Extras, 2 Tee, 3 From Before); the two agree once aligned: Extras, From Before, Tee."
+      },
+      {
+        "name": "Sam Rivers",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Extras",
+          "From Before",
+          "Love Song",
+          "Tee"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists (1, 3-5) and S3 lists #1-4 in jazzdisco order; both agree on Extras, From Before, Love Song and Tee (not on Echo)."
+      },
+      {
+        "name": "Herbie Hancock",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "From Before",
+          "Love Song",
+          "Tee"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists (3-5) and S3 lists #2-4 (jazzdisco order); both agree on From Before, Love Song and Tee."
+      },
+      {
+        "name": "Gary Peacock",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Extras",
+          "From Before",
+          "Love Song",
+          "Tee"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists (1 & 3-5) and S3 lists #1-4 (jazzdisco order); both agree on Extras, From Before, Love Song and Tee."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Extras",
+        "track_number": 1,
+        "side": "A",
+        "duration": "8:10",
+        "session_date": "1965-08-12",
+        "composers": [
+          "Tony Williams"
+        ],
+        "personnel": [
+          "Tony Williams",
+          "Wayne Shorter",
+          "Sam Rivers",
+          "Gary Peacock"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Echo",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:02",
+        "session_date": "1965-08-12",
+        "composers": [
+          "Tony Williams"
+        ],
+        "personnel": [
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "From Before",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:50",
+        "session_date": "1965-08-12",
+        "composers": [
+          "Tony Williams"
+        ],
+        "personnel": [
+          "Tony Williams",
+          "Wayne Shorter",
+          "Sam Rivers",
+          "Herbie Hancock",
+          "Gary Peacock"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Love Song",
+        "track_number": 4,
+        "side": "B",
+        "duration": "8:25",
+        "session_date": "1965-08-12",
+        "composers": [
+          "Tony Williams"
+        ],
+        "personnel": [
+          "Tony Williams",
+          "Sam Rivers",
+          "Herbie Hancock",
+          "Gary Peacock"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Tee",
+        "track_number": 5,
+        "side": "B",
+        "duration": "10:29",
+        "session_date": "1965-08-12",
+        "composers": [
+          "Tony Williams"
+        ],
+        "personnel": [
+          "Tony Williams",
+          "Wayne Shorter",
+          "Sam Rivers",
+          "Herbie Hancock",
+          "Gary Peacock"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "4cb87f2f-96f2-32cb-bace-455db195f71d",
+    "apple_album_id": "715569482",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/4cb87f2f-96f2-32cb-bace-455db195f71d/front",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "sources": [
+          "S7"
+        ],
+        "notes": "Approved front cover in Cover Art Archive for the MusicBrainz release group (S7)."
+      }
+    ],
+    "notes": "Single session: August 12, 1965 at Van Gelder Studio, Englewood Cliffs, NJ (S3, S4; S2 Wikipedia infobox). Recorded 1965, released 1966 on Blue Note BLP 4216 / BST 84216 (S2, S3, S4). Producer Alfred Lion and recording engineer Rudy Van Gelder (S4; S2 producer); cover design Reid Miles, photography Francis Wolff (S4). AllMusic's recording-location field says only 'New York, NY' (S1) and its release date is the Aug 12 1965 recording date rather than the 1966 release (S1); the session-level sources (S3, S4) and Wikipedia (S2) put it at Van Gelder Studio, Englewood Cliffs — the AllMusic location is coarse, not a conflicting venue. Track durations differ by a few seconds between Wikipedia (used here: 8:10 / 5:02 / 6:50 / 8:25 / 10:29; S2) and Discogs (8:09 / 5:00 / 6:52 / 8:24 / 10:29; S4); reissue-transfer variation, not alternate takes. Track order differs between sources (jazzdisco's session list is 1 Extras, 2 Tee, 3 From Before, 4 Love Song, 5 Echo); the LP side order and per-track instruments used here follow S2 and S4, and S3's instrument assignments agree with S2's once the two orderings are aligned. 'Echo' is an unaccompanied drum solo — only Williams plays on it (S1, S2, S3). Styles: AllMusic Post-Bop and Avant-Garde Jazz (S1); Wikipedia avant-garde jazz, post-bop, modal jazz (S2); Discogs Free Jazz / Post Bop / Hard Bop (S4). style_primary set to post-bop, the one named by all three. Rating context: AllMusic 3 stars (S1 review, S2 rating table), Penguin Guide 3.5 stars (S2). iTunes lists a single remastered edition of 5 tracks (S5); no bonus tracks or alternates on the original LP (S2, S4)."
+  },
+  "ballot": {
+    "album": "Tony Williams — Spring (1965)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded in 1965 and released in 1966, the album sits on the Blue Note post-bop/avant-garde boundary (S1, S2), with Discogs also tagging it Free Jazz (S4). The bridge to the post-bop tradition is clear; the principal question is canonical weight rather than eligibility."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "At 19, Williams brought three-fifths of Miles Davis's second quintet together with Sam Rivers and Gary Peacock, pairing Rivers and Wayne Shorter on three tracks (S2, S3) — a remarkable meeting of consecutive Davis tenors. Williams wrote all five pieces, moving from the pianoless two-tenor setting of 'Extras' through the unaccompanied drums of 'Echo' to the full quintet on 'From Before' and 'Tee' (S2–S4). Those changing configurations offer John a chance to hear how familiar post-bop musicians approached the avant-garde, with Williams directing the experiments as composer as well as drummer.",
+    "case_against": "AllMusic's three-star assessment that the session 'could have been a landmark' signals unrealized promise (S1), while the Penguin Guide's 3.5-star rating comes secondhand through Wikipedia (S2); the dossier supplies no independent canon-list appearances or musician endorsements. Life Time makes a stronger claim as Williams's early statement as a leader, and Emergency! more decisively marks a change in the music. The loose two-tenor performances and five-minute drum solo may make Spring a less persuasive introduction to the avant-garde than its exceptional personnel suggest.",
+    "disagreement": "Both references agree on tier and priority. One treats the avant-garde edge as secondary to the record's post-bop identity and sees an especially useful teaching record for John; the other gives the free-jazz boundary more weight and doubts that the session is cohesive enough to serve that purpose.",
+    "recommendation": "The council proposes that John listen to Spring alongside Life Time and judge whether the Rivers–Shorter encounter and Williams's changing ensembles offer a distinct enough discovery to warrant a place.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

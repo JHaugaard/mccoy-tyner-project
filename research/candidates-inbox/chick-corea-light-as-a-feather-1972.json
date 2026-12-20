@@ -1,0 +1,367 @@
+{
+  "id": "chick-corea-light-as-a-feather-1972",
+  "artist": "Chick Corea",
+  "album": "Light as a Feather",
+  "year": 1972,
+  "label": "Polydor",
+  "style_primary": "fusion",
+  "rationale": "The first studio album by the band that took its name from Corea's preceding ECM record: the acoustic-'electric' Return to Forever quintet of Corea (Fender Rhodes electric piano), Joe Farrell (flute, soprano and tenor saxophone), Stanley Clarke (double bass), Flora Purim (vocals, percussion) and Airto Moreira (drums, percussion), recorded over two October 1972 sessions at IBC Studios, London and released by Polydor in January 1973. It carries 'Spain' and '500 Miles High' — two of Corea's most-played compositions — and 'Captain Marvel', which Corea, Clarke and Moreira took to Stan Getz's album of that name the same year (already in the canon). AllMusic gives it five stars ('from a historical perspective, this is the most important effort of Corea's career'); Wikipedia records five stars from AllMusic, four from the Penguin Guide and four from the Rolling Stone Jazz Record Guide, a 1972 Playboy Jazz Album of the Year, and a place in Tom Moon's 1,000 Recordings to Hear Before You Die. It is the acoustic, Brazilian-tinged side of the fusion gate — electric only in Corea's Rhodes and organised around samba/Latin pulse rather than electric-rock backbeat — the bridge between the 1960s modal/post-bop lineage and the electric Return to Forever that followed.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Chick Corea / Return to Forever: Light as a Feather — AllMusic album page (release January 1973, recording dates October 8 & 15 1972, style Fusion, review by Michael G. Nastos calling it 'the most important effort of Corea's career')",
+      "type": "overview",
+      "url": "https://www.allmusic.com/album/light-as-a-feather-mw0000256202"
+    },
+    "S2": {
+      "title": "Light as a Feather — Wikipedia album article (recorded October 8 & 15 1972 at IBC, London; released January 1973 on Polydor; genre jazz fusion; producer Chick Corea; personnel and track listing; ratings AllMusic 5★, Penguin Guide 4★, Rolling Stone Jazz Record Guide 4★, Sputnikmusic 5/5; 1972 Playboy Jazz Album of the Year; Tom Moon 1,000 Recordings to Hear Before You Die)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Light_as_a_Feather"
+    },
+    "S3": {
+      "title": "Chick Corea & Return to Forever – Light As A Feather — Discogs release 1407313 (US LP Polydor PD-5525, 1973: tracklist with sides and durations; credits producer Chick Corea, engineers Hugh Jones and Richard Manwaring, lyrics and music credits per track, vocals Flora Purim on A1 to B1 and B3; recorded at I.B.C. Studios, London; mastered by Bob Ludwig at Sterling Sound)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1407313-Chick-Corea-Return-To-Forever-Light-As-A-Feather"
+    },
+    "S4": {
+      "title": "Chick Corea, Return To Forever – Light As A Feather — Discogs release 505583 (German LP Polydor 2310 247, 1973: same engineer credits Hugh Jones and Richard Manwaring, producer Chick Corea, recorded at I.B.C. Studios London)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/505583-Chick-Corea-Return-To-Forever-Light-As-A-Feather"
+    },
+    "S5": {
+      "title": "iTunes Search API — Return to Forever Light as a Feather album results (collectionId 1443203400, 6-track edition, Polydor/Verve; also 1452803070, 16-track 1998 edition)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Return+to+Forever+Light+as+a+Feather&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "Light as a Feather — MusicBrainz release group bd0ad2df-0cb0-33e5-8619-fcee0dc0502a (Chick Corea and Return to Forever)",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/bd0ad2df-0cb0-33e5-8619-fcee0dc0502a"
+    },
+    "S7": {
+      "title": "Cover Art Archive — MusicBrainz release group bd0ad2df-0cb0-33e5-8619-fcee0dc0502a (approved front cover image)",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release-group/bd0ad2df-0cb0-33e5-8619-fcee0dc0502a"
+    },
+    "S8": {
+      "title": "IBC Studios — Wikipedia article (recording studios at 35 Portland Place, London; coordinates 51.5201472 N, 0.145472 W)",
+      "type": "reference",
+      "url": "https://en.wikipedia.org/wiki/IBC_Studios"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1972-10-08",
+      "1972-10-15"
+    ],
+    "multi_session": true,
+    "studio": "IBC Studios, London, England",
+    "recording_sites": [
+      {
+        "session_date": "1972-10-08",
+        "site_raw": "IBC Studios, London, England",
+        "site_slug": null,
+        "site_new": {
+          "name": "IBC Studios",
+          "city": "London, UK",
+          "kind": "studio",
+          "address": "35 Portland Place, London",
+          "lat": 51.52018,
+          "lon": -0.14547,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/IBC_Studios | coords: OSM Nominatim: 35 Portland Place, London, London, UK — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1972-10-15",
+        "site_raw": "IBC Studios, London, England",
+        "site_slug": null,
+        "site_new": {
+          "name": "IBC Studios",
+          "city": "London, UK",
+          "kind": "studio",
+          "address": "35 Portland Place, London",
+          "lat": 51.52018,
+          "lon": -0.14547,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/IBC_Studios | coords: OSM Nominatim: 35 Portland Place, London, London, UK — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Chick Corea",
+    "engineer": "Hugh Jones, Richard Manwaring",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Chick Corea",
+        "instrument": "electric piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Fender Rhodes electric piano (S2); credited 'Electric Piano' (S3). Producer (S3, S4). Composed the music of five of the six tracks (S2, S3)."
+      },
+      {
+        "name": "Stanley Clarke",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Double bass (S2 states explicitly that Clarke played double bass on this album; S3 credits 'Bass'). Conflict: the AllMusic review (S1) describes 'Clarke's deft and loping electric bass guitar lines' — recorded, not resolved; the album credits and Wikipedia support double bass. Composed 'Light as a Feather' (S2, S3)."
+      },
+      {
+        "name": "Joe Farrell",
+        "instrument": "flute",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also plays soprano saxophone and tenor saxophone (S2); instrument set to flute, the first-listed horn in S2. No per-track instrument assignments are given by any consulted source."
+      },
+      {
+        "name": "Flora Purim",
+        "instrument": "vocals",
+        "scope": "selected-tracks",
+        "tracks": [
+          "You're Everything",
+          "Light as a Feather",
+          "Captain Marvel",
+          "500 Miles High",
+          "Spain"
+        ],
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also percussion (S2). Vocal credits per S3: tracks A1 to B1 and B3 — i.e. every track except B2 'Children's Song' (S3; S2 gives CD1 1-4, 6). Wrote the lyric of 'Light as a Feather' (S2, S3)."
+      },
+      {
+        "name": "Airto Moreira",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Also percussion (S2, S3: 'Drums, Percussion')."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "You're Everything",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:11",
+        "session_date": null,
+        "composers": [
+          "Chick Corea",
+          "Neville Potter"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Flora Purim",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Light as a Feather",
+        "track_number": 2,
+        "side": "A",
+        "duration": "10:57",
+        "session_date": null,
+        "composers": [
+          "Stanley Clarke",
+          "Flora Purim"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Flora Purim",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Captain Marvel",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:53",
+        "session_date": null,
+        "composers": [
+          "Chick Corea"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Flora Purim",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "500 Miles High",
+        "track_number": 4,
+        "side": "B",
+        "duration": "9:07",
+        "session_date": null,
+        "composers": [
+          "Chick Corea",
+          "Neville Potter"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Flora Purim",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Children's Song",
+        "track_number": 5,
+        "side": "B",
+        "duration": "2:47",
+        "session_date": null,
+        "composers": [
+          "Chick Corea"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Spain",
+        "track_number": 6,
+        "side": "B",
+        "duration": "9:51",
+        "session_date": null,
+        "composers": [
+          "Chick Corea"
+        ],
+        "personnel": [
+          "Chick Corea",
+          "Stanley Clarke",
+          "Joe Farrell",
+          "Flora Purim",
+          "Airto Moreira"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "bd0ad2df-0cb0-33e5-8619-fcee0dc0502a",
+    "apple_album_id": "1443203400",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/bd0ad2df-0cb0-33e5-8619-fcee0dc0502a/front",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "sources": [
+          "S7"
+        ],
+        "notes": "Approved front cover in Cover Art Archive for the MusicBrainz release group (S7)."
+      }
+    ],
+    "notes": "Two sessions: October 8 and October 15, 1972 at IBC Studios, London (S2; AllMusic gives the same two dates, S1; Discogs notes 'Recorded October, 1972 at I.B.C. Studios, London', S3, S4). Recorded 1972, released January 1973 on Polydor (S1, S2); the dossier year is the recording year, matching the gate and the canon's convention. Producer Chick Corea; engineers Hugh Jones and Richard Manwaring (S3, S4). Cover design and colour photography Hamish Grimes; black-and-white photography Joseph Stevens (S3, S4). Mastered by Bob Ludwig (credited 'RL') at Sterling Sound (S3). Personnel: Corea (Fender Rhodes electric piano), Stanley Clarke (double bass), Joe Farrell (flute, soprano and tenor saxophones), Flora Purim (vocals, percussion), Airto Moreira (drums, percussion) (S2). The album is credited on the cover as 'Chick Corea Return to Forever' and on Wikipedia to Return to Forever ('Chick Corea and Return to Forever'); the artist field is set to Chick Corea to match the existing database row for the 1972 Return to Forever album and the leader-credit convention. Conflict preserved: S1 (AllMusic review) describes Clarke's 'electric bass guitar lines' while S2 states he played double bass and S3/S4 credit only 'Bass'; double bass is recorded here per the album credits. Track assignments: no source provides a complete per-track personnel map. Purim's vocal credits are explicit (A1 to B1, B3 — S3; S2 gives CD1 1-4, 6), so the other four play on all six tracks while Purim rests on B2. For 'Children's Song' (B2) S1 describes 'a trio setting' without naming the players; the track personnel listed is the four non-vocal personnel with epistemic unk, and track_assignments_complete is false. Durations differ slightly across sources (Wikipedia used here: 5:11 / 10:57 / 4:53 / 9:07 / 2:47 / 9:51; S2; Discogs US LP: 5:10 / 11:00 / 4:55 / 9:06 / 2:48 / 9:55, S3; AllMusic 5:10 / 10:54 / 4:52 / 9:05 / 2:48 / 9:49, S1) — transfer variation, not alternate takes. The original LP has six tracks; the 1998 2-CD edition adds alternates and 'Matrix' and the 1998/2011 digital editions differ (S2, S5). Genres: Wikipedia 'jazz fusion' (S2); Discogs 'Fusion, Latin Jazz' (S3); AllMusic style 'Fusion' (S1). style_primary set to fusion (the one code in the taxonomy that all three name); the record is acoustic apart from Corea's Rhodes. Recording place: IBC Studios is new to the canonical place set — Wikipedia documents the address as 35 Portland Place, London (S8); coordinates from scripts/geocode-place.py (OSM Nominatim on the documented address)."
+  },
+  "ballot": {
+    "album": "Chick Corea — Light as a Feather (1972)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded October 1972 and released January 1973 (S1, S2), so the recording-year convention places it just before the 1973+ continuity band. The fusion gate is in play, but the Brazilian rhythmic foundation and predominantly acoustic instrumentation distinguish it from rock-backbeat fusion."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "The original studio home of “Spain” and a defining recording of “500 Miles High,” this is arguably the definitive statement of the first Return to Forever quintet. Miles Davis alumni Corea and Airto Moreira carry the post-bop lineage into Brazilian song forms rather than rock fusion, with Corea, Stanley Clarke and Moreira providing a direct personnel and repertoire link to the canon’s existing Stan Getz album Captain Marvel. AllMusic awards five stars and calls it historically the most important effort of Corea’s career (S1); four-star Penguin and Rolling Stone ratings and Tom Moon’s listing are reported via S2. Its melodic immediacy and rhythmic vitality make it an exceptionally inviting introduction to 1970s jazz.",
+    "case_against": "The existing Captain Marvel already represents much of this musical territory, including “500 Miles High” and the title composition, while the earlier ECM Return to Forever documents the same quintet within months; the question is whether this album adds enough beyond “Spain” to distinguish itself. The Rhodes, Purim’s vocals and pop-inflected lyrics also pull portions of the record toward polished crossover rather than the canon’s post-bop center. Critical consensus is less firmly documented than it appears: AllMusic is the sole directly consulted critical review, the other ratings and listings come through Wikipedia, and no Penguin Core Collection designation is established.",
+    "disagreement": "Both references rate it strong and agree that it passes the bridge test. One favors contested because the fusion boundary is largely nominal and repertoire redundancy is the substantive objection; the other favors scope_call because the Rhodes-and-vocals aesthetic still requires John to decide how far the canon should extend into Latin fusion.",
+    "recommendation": "The council proposes that John give it strong consideration alongside Captain Marvel and the ECM Return to Forever, with particular attention to whether “Spain” and the quintet’s Brazilian songbook establish a distinct canonical statement.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
