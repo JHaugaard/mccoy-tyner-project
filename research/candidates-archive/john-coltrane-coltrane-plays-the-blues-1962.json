@@ -1,0 +1,297 @@
+{
+  "id": "john-coltrane-coltrane-plays-the-blues-1962",
+  "artist": "John Coltrane",
+  "album": "Coltrane Plays the Blues",
+  "year": 1962,
+  "label": "Atlantic",
+  "apple_album_id": "962196097",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "modal-jazz",
+    "post-bop"
+  ],
+  "rationale": "A pivotal quartet document and, in Coltrane biographer Ben Ratliff's words as quoted by Wikipedia, 'one of the great records in jazz': recorded October 24, 1960 at Atlantic Studios during the same sessions that produced My Favorite Things (already in the canon), it captures the first studio quartet meeting of Coltrane with McCoy Tyner, Steve Davis and Elvin Jones (Wikipedia album article; AllMusic album page). Released by Atlantic in July 1962, assembled without Coltrane's approval after he had moved to Impulse!, its six original blues-based compositions — 'Blues to Elvin', 'Blues to Bechet', 'Blues to You', 'Mr. Day', 'Mr. Syms', 'Mr. Knight' — find Coltrane doubling soprano saxophone on two and Tyner sitting out two for a pianoless trio, an experiment the Penguin Guide singles out (Wikipedia). Ratings relayed by Wikipedia: AllMusic 4.5 stars, DownBeat 4.5, Encyclopedia of Popular Music 4, Penguin Guide 4, Rolling Stone Jazz Record Guide 3; AllMusic files it under Hard Bop, Modal Music and Post-Bop. Session gravity is high (Tyner and Jones are already central to the canon), it remains an accessible bluesy entry point, and the Penguin Guide calls it 'often overlooked' — the discovery case as much as the lineage case (Wikipedia, citations to Penguin Guide and All Music Guide).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Coltrane Plays the Blues (album article: recorded October 24, 1960 at Atlantic Studios, New York City; released July 1962 on Atlantic SD 1382; producer Nesuhi Ertegün; engineer Tom Dowd; full personnel with Coltrane's soprano/tenor split and Tyner's piano absences; track listing with durations and side split; ratings AllMusic 4.5 stars, DownBeat 4.5, Encyclopedia of Popular Music 4, Penguin Guide 4, Rolling Stone Jazz Record Guide 3; Ratliff and Nisenson commentary)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Coltrane_Plays_the_Blues"
+    },
+    "S2": {
+      "title": "AllMusic — John Coltrane, Coltrane Plays the Blues (album page: styles Hard Bop, Modal Music, Post-Bop, Jazz Instrument, Saxophone Jazz; recording date October 24, 1960; recording location Atlantic Studios, New York, NY; review by Richie Unterberger; expanded track list)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/coltrane-plays-the-blues-mw0000198707"
+    },
+    "S3": {
+      "title": "iTunes Search API — John Coltrane, Coltrane Plays the Blues (collectionId 962196097, 6 tracks, released 1962-07-01, Atlantic)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=John+Coltrane+Coltrane+Plays+the+Blues&entity=album"
+    },
+    "S4": {
+      "title": "MusicBrainz — Coltrane Plays the Blues (release group f9aab952-b2c7-3f31-ad82-5cab900e834b, first release 1962, primary type Album; tags hard bop, post-bop, modal jazz)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/f9aab952-b2c7-3f31-ad82-5cab900e834b"
+    },
+    "S5": {
+      "title": "Cover Art Archive — Coltrane Plays the Blues (front cover image for MusicBrainz release eac11336-aac5-4733-961d-fe11bd53cfc7 in the original release group)",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release/eac11336-aac5-4733-961d-fe11bd53cfc7/5164588965.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1960-10-24"
+    ],
+    "multi_session": false,
+    "studio": "Atlantic Studios, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1960-10-24",
+        "site_raw": "Atlantic Studios, New York, NY",
+        "site_slug": "atlantic-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Nesuhi Ertegün",
+    "engineer": "Tom Dowd",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John Coltrane",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia personnel: soprano saxophone on 'Blues to Bechet', 'Mr. Syms', and 'Untitled Original (Exotica)'; tenor saxophone on all others. AllMusic review also notes soprano on 'Blues to Bechet' and 'Mr. Syms'."
+      },
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Blues to Elvin",
+          "Mr. Day",
+          "Mr. Syms",
+          "Mr. Knight"
+        ],
+        "session_dates": [
+          "1960-10-24"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia: piano except on 'Blues to Bechet' and 'Blues to You' (pianoless trio on those two); Penguin Guide (via Wikipedia) describes Tyner's withdrawal from some numbers as a first experiment with a pianoless trio since Prestige days."
+      },
+      {
+        "name": "Steve Davis",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia personnel lists 'bass'; AllMusic review names bassist Steve Davis on the original Plays the Blues album. Contract taxonomy term 'double bass' used."
+      },
+      {
+        "name": "Elvin Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic review notes Jones 'really busts out' on 'Blues to You' and 'Mr. Day'."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Blues to Elvin",
+        "track_number": 1,
+        "side": "A",
+        "duration": "7:53",
+        "session_date": "1960-10-24",
+        "composers": [
+          "Elvin Jones"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Blues to Bechet",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:46",
+        "session_date": "1960-10-24",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Blues to You",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:29",
+        "session_date": "1960-10-24",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Mr. Day",
+        "track_number": 4,
+        "side": "B",
+        "duration": "7:56",
+        "session_date": "1960-10-24",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Mr. Syms",
+        "track_number": 5,
+        "side": "B",
+        "duration": "5:22",
+        "session_date": "1960-10-24",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      },
+      {
+        "title": "Mr. Knight",
+        "track_number": 6,
+        "side": "B",
+        "duration": "7:31",
+        "session_date": "1960-10-24",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Steve Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "f9aab952-b2c7-3f31-ad82-5cab900e834b",
+    "apple_album_id": "962196097",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/eac11336-aac5-4733-961d-fe11bd53cfc7/5164588965.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image hosted by Cover Art Archive for MusicBrainz release eac11336 (a release in the 1962 release group); pressing not verified against the original 1962 Atlantic LP."
+      }
+    ],
+    "notes": "Single studio and single date (1960-10-24). Wikipedia notes that side-two track 2 ('Mr. Syms') was recorded in the afternoon and the other five tracks that night — same studio and date, so one recording_sites entry. The date's Atlantic sessions also yielded My Favorite Things and Coltrane's Sound; the album was assembled and released in July 1962 after Coltrane had moved to Impulse!. The 2000 Rhino reissue adds five bonus tracks (not listed in tracks, excluded as reissue-only): 'Untitled Original (Exotica)' plus alternate takes of 'Blues to Elvin' and 'Blues to You', all from October 24, 1960. AllMusic lists nine styles (Hard Bop, Modal Music, Post-Bop, Jazz Instrument, Saxophone Jazz...); style_primary hard-bop with style_tags modal-jazz and post-bop. Producer/engineer from Wikipedia production personnel. Personnel cross-checked: AllMusic review names Tyner, Steve Davis and Elvin Jones on the original album; Discogs was not fetched for this release."
+  },
+  "ballot": {
+    "album": "John Coltrane — Coltrane Plays the Blues (1962)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The October 1960 Atlantic sessions capture the emerging Coltrane–Tyner–Jones partnership with Steve Davis on bass, and these six blues-based originals offer an unusually accessible introduction to its musical language. The pianoless performances of “Blues to Bechet” and “Blues to You,” alongside Coltrane’s early soprano work, reveal possibilities beyond the quartet sound heard on My Favorite Things (S1, S2). The Penguin Guide’s description of the album as “often overlooked” and Ben Ratliff’s verdict that it is “one of the great records in jazz” (both relayed through S1) make a compelling case for personal discovery.",
+    "case_against": "Atlantic assembled the album without Coltrane’s approval after his departure for Impulse!, weakening its claim to be a defining artistic statement (S1). My Favorite Things already represents the same October 1960 recording sessions, and the dossier establishes little subsequent influence attributable specifically to this LP. Strong individual reviews do not establish independent canon-list consensus: no major essential-list placements are documented, Rolling Stone awards three stars, and most critical judgments reach the dossier secondhand through Wikipedia.",
+    "disagreement": "Both references agree on tier, priority and scope, but disagree over the claim that October 24 marked this quartet’s first studio meeting. One accepts the dossier’s account; the other points to the October 21 start of the My Favorite Things sessions. The historical-first claim should be withheld pending verification.",
+    "recommendation": "The council proposes that John audition the album as a blues-rooted companion to My Favorite Things, focusing on whether the pianoless trio performances offer enough distinctive discovery value to justify a separate place in the canon.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

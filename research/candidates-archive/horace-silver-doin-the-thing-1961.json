@@ -1,0 +1,369 @@
+{
+  "id": "horace-silver-doin-the-thing-1961",
+  "artist": "Horace Silver",
+  "album": "Doin' the Thing: At the Village Gate",
+  "year": 1961,
+  "label": "Blue Note",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "soul-jazz"
+  ],
+  "rationale": "The only live album by the 'classic' Horace Silver Quintet \u2014 Blue Mitchell (trumpet), Junior Cook (tenor saxophone), Gene Taylor (double bass), Roy Brooks (drums) \u2014 recorded May 19-20, 1961 at the Village Gate in New York and released on Blue Note (BLP 4076, August 1961; Wikipedia album article; Discogs master 155011). It documents the Silver band that grew out of the already-included Finger Poppin' (1959) and Blowin' the Blues Away (1959) \u2014 same front line (Mitchell and Cook) and bassist (Taylor), with Roy Brooks in the drum chair by this date (jazzdisco.org shows Louis Hayes on the 1959 sessions) \u2014 stretching out on Silver originals including 'Filthy McNasty' and 'Doin' the Thing'. Wikipedia's reception table records AllMusic 4.5 stars \u2014 Scott Yanow's review calls it Silver 'and his most acclaimed quintet stretching out' \u2014 and The Rolling Stone Jazz Record Guide 3 stars; AllMusic files the album under Hard Bop, Soul Jazz, Jazz Instrument and Piano Jazz. The jazzdisco.org sessionography distributes the programme across both nights: May 19 \u2014 'Doin' The Thing', 'Filthy McNasty', 'Cool Eyes (theme)'; May 20 \u2014 'The Gringo', 'Kiss Me Right'. Wikipedia notes it is the only live album to feature this quintet, which makes it the live-document counterpart to a central run of Silver albums already in the canon.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "AllMusic \u2014 Horace Silver / Horace Silver Quintet, Doin' the Thing (At the Village Gate) (album page: recording date May 19 & May 20, 1961; recording location Village Gate, New York, NY; styles Hard Bop, Soul Jazz, Jazz Instrument, Piano Jazz; Scott Yanow review; AllMusic artist-credit listing credits Rudy Van Gelder as engineer/remastering)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/doin-the-thing-at-the-village-gate-mw0000653239"
+    },
+    "S2": {
+      "title": "Wikipedia \u2014 Doin' the Thing (album article: recorded May 19 & May 20, 1961 at the Village Gate, New York City; track listing with durations and bonus tracks; personnel and production including Alfred Lion and Rudy Van Gelder; Reception table with AllMusic 4.5 stars and Rolling Stone Jazz Record Guide 3 stars; 'only live album released featuring the classic Horace Silver Quintet')",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Doin%27_the_Thing"
+    },
+    "S3": {
+      "title": "jazzdisco.org \u2014 Horace Silver Catalog (sessionography: Blue Note BLP 4076, Doin' The Thing; personnel and per-date track allocation \u2014 May 19, 1961 and May 20, 1961, Village Gate, Greenwich Village, NY)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/horace-silver/catalog/"
+    },
+    "S4": {
+      "title": "Discogs \u2014 The Horace Silver Quintet, Doin' The Thing - At The Village Gate (master 155011 / release 1599385: recorded May 19 & 20, 1961 at The Village Gate, New York City; credits Blue Mitchell, Junior Cook, Horace Silver, Gene Taylor, Roy Brooks, Alfred Lion producer, Rudy Van Gelder recording by; original LP tracklist and BLP 4076 catalogue)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1599385-The-Horace-Silver-Quintet-Doin-The-Thing-At-The-Village-Gate"
+    },
+    "S5": {
+      "title": "iTunes Search API \u2014 Horace Silver, Doin' the Thing: The Horace Silver Quintet At the Village Gate (collectionId 715516295, 6 tracks, Blue Note, USA)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Horace+Silver+Doin+the+Thing&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz \u2014 release group 391a0968-ce85-3cce-bb13-52d5194b5eb1, Doin' the Thing: Live at the Village Gate (The Horace Silver Quintet, first release 1961-08, hard bop tag)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/391a0968-ce85-3cce-bb13-52d5194b5eb1"
+    },
+    "S7": {
+      "title": "Cover Art Archive \u2014 front cover for release-group 391a0968-ce85-3cce-bb13-52d5194b5eb1",
+      "type": "web",
+      "url": "https://coverartarchive.org/release-group/391a0968-ce85-3cce-bb13-52d5194b5eb1"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-05-19",
+      "1961-05-20"
+    ],
+    "multi_session": true,
+    "studio": "Village Gate, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1961-05-19",
+        "site_raw": "Village Gate, New York City",
+        "site_slug": "village-gate",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1961-05-20",
+        "site_raw": "Village Gate, New York City",
+        "site_slug": "village-gate",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Horace Silver",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of all selections."
+      },
+      {
+        "name": "Blue Mitchell",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Discogs release notes: performs by courtesy of Riverside Records."
+      },
+      {
+        "name": "Junior Cook",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Gene Taylor",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Eugene Taylor"
+        ],
+        "notes": "Sources print 'bass'; the canon's instrument vocabulary uses double bass (jazzdisco.org elsewhere prints Eugene Taylor)."
+      },
+      {
+        "name": "Roy Brooks",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Filthy McNasty",
+        "track_number": 1,
+        "side": "A",
+        "duration": "11:02",
+        "session_date": "1961-05-19",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Doin' the Thing",
+        "track_number": 2,
+        "side": "A",
+        "duration": "11:16",
+        "session_date": "1961-05-19",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Kiss Me Right",
+        "track_number": 3,
+        "side": "B",
+        "duration": "9:18",
+        "session_date": "1961-05-20",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "The Gringo",
+        "track_number": 4,
+        "side": "B",
+        "duration": null,
+        "session_date": "1961-05-20",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "The Theme",
+        "track_number": 5,
+        "side": "B",
+        "duration": null,
+        "session_date": "1961-05-19",
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "It Ain't S'posed to Be Like That",
+        "track_number": 6,
+        "side": null,
+        "duration": "6:21",
+        "session_date": null,
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Cool Eyes (complete version)",
+        "track_number": 7,
+        "side": null,
+        "duration": "3:56",
+        "session_date": null,
+        "composers": [
+          "Horace Silver"
+        ],
+        "personnel": [
+          "Horace Silver",
+          "Blue Mitchell",
+          "Junior Cook",
+          "Gene Taylor",
+          "Roy Brooks"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "391a0968-ce85-3cce-bb13-52d5194b5eb1",
+    "apple_album_id": "715516295",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/391a0968-ce85-3cce-bb13-52d5194b5eb1/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "CAA front cover for the MusicBrainz release group; exact pressing not individually verified."
+      }
+    ],
+    "notes": "Two sessions at the Village Gate: May 19 and May 20, 1961 (S2, S4). jazzdisco.org (S3) allocates tunes: May 19 \u2014 'Doin' The Thing', 'Filthy McNasty', 'Cool Eyes (theme)'; May 20 \u2014 'The Gringo', 'Kiss Me Right'. Track titles follow the original US mono LP (Blue Note BLP 4076, Discogs S4): A1 Filthy McNasty, A2 Doin' The Thing, B1 Kiss Me Right, B2 The Gringo, B3 The Theme. Wikipedia (S2) merges B2-B3 as 'The Gringo/Cool Eyes (The Theme)' at 12:03; separate durations for 'The Gringo' and 'The Theme' are not documented, so duration is null for both and the combined 12:03 is recorded here. Track 5 'The Theme' is the item jazzdisco.org calls 'Cool Eyes (theme)' (May 19). Tracks 6-7 are CD bonus tracks listed by Wikipedia; no per-track session date is documented for them. All five musicians are listed for both sessions by the sessionography and throughout the album by every source; per-track assignments are not individually documented, so track_assignments_complete is false. Production: Alfred Lion (producer) and Rudy Van Gelder (recording engineer) per S2 and S4; S1's AllMusic credit listing also credits Van Gelder. AllMusic styles: Hard Bop, Soul Jazz, Jazz Instrument, Piano Jazz (S1); Wikipedia: hard bop (S2)."
+  },
+  "ballot": {
+    "album": "Horace Silver \u2014 Doin' the Thing: At the Village Gate (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The only live album released featuring Silver's classic Mitchell\u2013Cook\u2013Taylor\u2013Brooks quintet (S2), this Village Gate date reveals how his tightly arranged hard bop opened up in front of an audience. The eleven-minute performances of \u2018Filthy McNasty\u2019 and the title track give the musicians room to develop the blues-and-gospel vocabulary that connects hard bop to soul jazz (S1\u2013S3). Its greatest strength is discovery value: \u2018Filthy McNasty\u2019 makes the communal pleasure of the idiom immediately intelligible, and Scott Yanow's 4.5-star AllMusic assessment endorses the pleasure of hearing Silver's most acclaimed quintet stretching out (S1, S2).",
+    "case_against": "Silver's defining achievement was the marriage of memorable compositions to concise, sharply sculpted arrangements; the extended blowing here sacrifices some of that distinction without establishing an equally consequential new direction. The existing studio run already documents this musical vocabulary, and the uniqueness of a live release is an archival distinction rather than proof of canonical importance. Critical consensus is thin: AllMusic's 4.5 stars stand against three from The Rolling Stone Jazz Record Guide (S2), with no independent canon-list endorsements, musician testimony or substantial evidence of downstream influence supplied.",
+    "disagreement": "Both references agree on contested/consider and find no scope boundary. They differ on personnel continuity: one accepts the dossier's claim that the same lineup made all three earlier studio albums, while the other flags Louis Hayes rather than Roy Brooks as the drummer on the two 1959 dates, a correction that should be verified against S3.",
+    "recommendation": "John should audition \u2018Filthy McNasty\u2019 alongside the studio recordings and judge whether the quintet's live interplay adds a distinct discovery experience, with the personnel-continuity claim verified before any decision.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
