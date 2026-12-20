@@ -1,0 +1,393 @@
+{
+  "id": "mahavishnu-orchestra-birds-of-fire-1973",
+  "artist": "Mahavishnu Orchestra",
+  "album": "Birds of Fire",
+  "year": 1973,
+  "label": "Columbia",
+  "style_primary": "jazz-rock",
+  "style_tags": [
+    "fusion"
+  ],
+  "rationale": "Birds of Fire is the second and last studio album by the original Mahavishnu Orchestra lineup \u2014 John McLaughlin (guitars), Jerry Goodman (violin), Jan Hammer (keyboards, Moog synthesizer, Fender Rhodes), Rick Laird (bass) and Billy Cobham (drums, percussion) \u2014 recorded in August 1972 at Trident Studios, London and in New York (sources disagree whether the New York room was CBS Studios or Electric Lady Studios \u2014 see notes), and released January 19, 1973 on Columbia (Wikipedia album article; AllMusic; Discogs). It follows The Inner Mounting Flame (1971), already in the canon, with the same five players, and consists entirely of McLaughlin compositions, including 'Miles Beyond', dedicated to Miles Davis. Wikipedia's reception table records AllMusic 5 stars (Richard S. Ginell's review), The Penguin Guide to Jazz Recordings 3.5 stars, The Rolling Stone Jazz Record Guide 5 stars, Christgau's Record Guide A\u2212 and Sputnikmusic 5/5; Wikipedia also records a 1974 Grammy nomination for Best Pop Instrumental Performance for the title track, inclusion of 'Celestial Terrestrial Commuters' in Jazz: The Smithsonian Anthology, a US RIAA gold certification and a Billboard 200 peak of 15. For the opened fusion gate this is a scope_call/contested arrival: it continues the same lineup and line as The Inner Mounting Flame and McLaughlin's canon appearances (Extrapolation 1969; Miles Davis's electric sessions), while its organizing vocabulary is rock-band dynamics and electric virtuosity.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "bridge_case": "Lineage runs through the same five players as The Inner Mounting Flame (already in the canon) and through John McLaughlin's canon appearances (Extrapolation, 1969; his electric-period work with Miles Davis); Cobham also appears on Miles Davis records in the canon. The documented inclusion of 'Celestial Terrestrial Commuters' on Jazz: The Smithsonian Anthology is a further tie back to a mainstream jazz canon. Against: rock dynamics \u2014 high-volume guitar/synth, machine-gun drumming, an RIAA gold certification and a Billboard 200 peak of 15 \u2014 and a band-statement case that rests on being the second record from a group already admitted rather than on a self-standing jazz argument.",
+  "scope_flag": "Opened fusion gate, 1973: continuity vs. drift. Does Birds of Fire extend the post-bebop/electric lineage the canon already carries (The Inner Mounting Flame 1971, Bitches Brew, A Tribute to Jack Johnson, Return to Forever), or found a rock-virtuoso idiom outside that lineage? Per the rubric, 1973+ arrivals lean scope_call/contested; the council should name the fusion boundary in the ballot.",
+  "sources": {
+    "S1": {
+      "title": "AllMusic \u2014 Mahavishnu Orchestra, Birds of Fire (mw0000649622: styles Fusion, Jazz-Rock, Jazz Instrument; recording date 1972; recording locations CBS, New York, NY and Trident Studios, London, England; Richard S. Ginell review; credits Billy Cobham drums/percussion, Jerry Goodman violin, Jan Hammer Fender Rhodes/keyboards/Moog, Rick Laird bass, John McLaughlin composer/guitar, Mahavishnu Orchestra producer, Jim Green and Ken Scott engineer)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/birds-of-fire-mw0000649622"
+    },
+    "S2": {
+      "title": "Wikipedia \u2014 Birds of Fire (album article: recorded August 1972; studios CBS, New York and Trident, London; released January 19, 1973; Columbia/CBS; producer Mahavishnu Orchestra; full track listing with sides and durations; personnel; technical credits Ken Scott and Jim Green; reception table AllMusic 5 stars, Penguin Guide 3.5 stars, Rolling Stone Jazz Record Guide 5 stars, Christgau A\u2212, Sputnikmusic 5/5; 1974 Grammy nomination; Smithsonian Anthology inclusion; RIAA gold; Billboard 200 #15; 'Miles Beyond' dedicated to Miles Davis; all tracks composed by John McLaughlin)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Birds_of_Fire"
+    },
+    "S3": {
+      "title": "Discogs \u2014 Mahavishnu Orchestra, Birds of Fire (master 72290 / release 1056434: engineered at Trident Studios, London and CBS Studios, New York; credits Rick Laird bass, Billy Cobham drums, John McLaughlin guitar, Jan Hammer keyboards/Moog synthesizer, Jim Green and Ken Scott engineer; Composed By John McLaughlin (A1, A3 to B4), Miles Davis (A2); styles Post Bop, Fusion, Jazz-Rock; notes 'Engineered at Trident Studios, London and CBS, New York')",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/1056434-Mahavishnu-Orchestra-Birds-Of-Fire"
+    },
+    "S4": {
+      "title": "iTunes Search API \u2014 Mahavishnu Orchestra, Birds of Fire (collectionId 298144082, 10 tracks, released 1973-03-26, Fusion, Sony Music)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Mahavishnu+Orchestra+Birds+of+Fire&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz \u2014 release group c06d6702-eacb-324b-b9fd-d19c8331e178, Birds of Fire (Mahavishnu Orchestra, first release 1973, fusion/jazz-rock tags)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/c06d6702-eacb-324b-b9fd-d19c8331e178"
+    },
+    "S6": {
+      "title": "Cover Art Archive \u2014 front cover for release-group c06d6702-eacb-324b-b9fd-d19c8331e178",
+      "type": "web",
+      "url": "https://coverartarchive.org/release-group/c06d6702-eacb-324b-b9fd-d19c8331e178"
+    },
+    "S7": {
+      "title": "Jazz Vinyl Guide \u2014 Birds of Fire (recording history: two-city session; Ken Scott engineered the London sessions at Trident and, not being in the New York musicians' union, could not enter the control room for the CBS sessions where Jim Green is credited; all compositions McLaughlin's including 'Miles Beyond' dedicated to Miles Davis; original Columbia KC 31996)",
+      "type": "web",
+      "url": "https://jazzvinylguide.com/albums/birds-of-fire.html"
+    },
+    "S8": {
+      "title": "Wikipedia \u2014 Trident Studios (recording facility at 17 St Anne's Court, Soho, London, operated 1968-1981; coordinates 51.5144\u00b0N, 0.1342\u00b0W)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Trident_Studios"
+    },
+    "S9": {
+      "title": "Burning Ambulance \u2014 Mahavishnu Orchestra (Phil Freeman review: 'The second album, Birds of Fire, ... required multiple sessions at two studios\u2014New York's Electric Lady and London's Trident')",
+      "type": "web",
+      "url": "https://burningambulance.com/2012/01/03/mahavishnu-orchestra/"
+    },
+    "S10": {
+      "title": "The Afterword \u2014 'God's Orchestra', chapter from Colin Harper's Bathed in Lightning (John McLaughlin, the 60s and the Emerald Beyond): 'Birds Of Fire ... had begun life at Trident Studios, London, during the short trip in August ... finished off at Electric Lady Studios in New York'",
+      "type": "web",
+      "url": "https://theafterword.co.uk/gods-orchestra-a-chapter-from-bathed-in-lightning-on-the-mahavishnu-orchestra-1971-73/"
+    },
+    "S11": {
+      "title": "Smithsonian Folkways \u2014 Jazz: The Smithsonian Anthology liner notes (SFW40820 PDF), Mahavishnu Orchestra 'Celestial Terrestrial Commuters': 'RECORDED: August 1972, at Trident Studios, London; Electric Lady Studios, New York; CBS Studios, New York'",
+      "type": "other",
+      "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf"
+    },
+    "S12": {
+      "title": "Discogs \u2014 The Original Mahavishnu Orchestra: The Complete Columbia Albums Collection (release 4649350) notes: 'Tracks 2-1 to 2-4 and 2-6 to 2-10 recorded at Trident Studios, London and Electric Lady Studios, New York City, in August 1972.'",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/4649350-The-Original-Mahavishnu-Orchestra-The-Complete-Columbia-Albums-Collection"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1972-08"
+    ],
+    "multi_session": true,
+    "studio": "Trident Studios, London, England (New York studio disputed: CBS vs Electric Lady; see notes)",
+    "recording_sites": [
+      {
+        "session_date": "1972-08",
+        "site_raw": "Trident Studios, London, England (all sources agree) \u2014 New York studio in conflict: CBS Studios (S1, S2, S3, S11) vs Electric Lady Studios (S9, S10, S12); the Smithsonian notes list Trident, Electric Lady and CBS (S11)",
+        "site_slug": null,
+        "site_new": {
+          "name": "Trident Studios",
+          "city": "London, UK",
+          "kind": "studio",
+          "address": "17 St Anne's Court, Soho, London",
+          "lat": 51.51447,
+          "lon": -0.13425,
+          "location_epistemic": "obs",
+          "location_source": "https://en.wikipedia.org/wiki/Trident_Studios | coords: OSM Nominatim: 17 St Anne's Court, Soho, London, London, UK \u2014 geocoded from documented address"
+        },
+        "epistemic": "unk",
+        "source": "S1, S2, S3, S9, S10, S11, S12"
+      }
+    ],
+    "producer": "Mahavishnu Orchestra",
+    "engineer": "Ken Scott, Jim Green",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John McLaughlin",
+        "instrument": "electric guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia lists 'guitars'; AllMusic credits 'Guitar'. Composer of the album."
+      },
+      {
+        "name": "Jerry Goodman",
+        "instrument": "violin",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jan Hammer",
+        "instrument": "electric piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia: keyboards, Moog synthesizer, Fender Rhodes; AllMusic: Fender Rhodes, Keyboards, Moog Synthesizer. Closest taxonomy term chosen for the Fender Rhodes; the Moog synthesizer is not a taxonomy instrument."
+      },
+      {
+        "name": "Rick Laird",
+        "instrument": "electric bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; canon vocabulary distinguishes electric bass (the instrument played here)."
+      },
+      {
+        "name": "Billy Cobham",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia and AllMusic also credit percussion."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Birds of Fire",
+        "track_number": 1,
+        "side": "A",
+        "duration": "5:50",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Miles Beyond",
+        "track_number": 2,
+        "side": "A",
+        "duration": "4:47",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Celestial Terrestrial Commuters",
+        "track_number": 3,
+        "side": "A",
+        "duration": "2:54",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Sapphire Bullets of Pure Love",
+        "track_number": 4,
+        "side": "A",
+        "duration": "0:24",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Thousand Island Park",
+        "track_number": 5,
+        "side": "A",
+        "duration": "3:23",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Hope",
+        "track_number": 6,
+        "side": "A",
+        "duration": "1:59",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "One Word",
+        "track_number": 7,
+        "side": "B",
+        "duration": "9:57",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Sanctuary",
+        "track_number": 8,
+        "side": "B",
+        "duration": "5:05",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Open Country Joy",
+        "track_number": 9,
+        "side": "B",
+        "duration": "3:56",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      },
+      {
+        "title": "Resolution",
+        "track_number": 10,
+        "side": "B",
+        "duration": "2:09",
+        "session_date": "1972-08",
+        "composers": [
+          "John McLaughlin"
+        ],
+        "personnel": [],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "c06d6702-eacb-324b-b9fd-d19c8331e178",
+    "apple_album_id": "298144082",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/c06d6702-eacb-324b-b9fd-d19c8331e178/front",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "CAA front cover for the MusicBrainz release group; exact pressing not individually verified."
+      }
+    ],
+    "notes": "Recorded August 1972 across London and New York; sources give only the month, not days (S2; S1 gives recording date 1972). Venue conflict preserved: every source agrees the album was recorded at Trident Studios, London (S1, S2, S3, S7, S11). The New York studio is disputed \u2014 Wikipedia, AllMusic, the main Discogs release and the Smithsonian notes name CBS Studios, New York (S1, S2, S3, S11); Discogs's Complete Columbia Albums Collection notes, Colin Harper's Bathed in Lightning chapter and Burning Ambulance name Electric Lady Studios, New York (S9, S10, S12); the Smithsonian notes list all three venues (Trident, Electric Lady, CBS) for 'Celestial Terrestrial Commuters' (S11). Because the sources give only August 1972 there is one undated album session and one recording_sites entry: it carries the undisputed Trident venue as a new place (Trident Studios, 17 St Anne's Court, Soho, London; coordinates from scripts/geocode-place.py) with epistemic 'unk', and the New York conflict recorded here and in site_raw rather than silently choosing CBS or Electric Lady. Wikipedia's 'CBS' link resolves to the CBS Studio Building, 49 East 52nd Street, the room this canon already maps as cbs-studios-new-york. Jazz Vinyl Guide (S7) explains the two engineer credits: Ken Scott engineered the London sessions at Trident and, not being in the New York musicians' union, could not enter the control room for the CBS sessions; Jim Green is credited there instead. Producer is the band itself (S1, S2, S4). The lineup is the five-piece band; no per-track personnel is documented, so tracks carry empty personnel arrays and track_assignments_complete is false. Composer conflict: Discogs (S3) credits 'Miles Beyond' (A2) to Miles Davis while Wikipedia (S2) states all tracks are composed by John McLaughlin and that 'Miles Beyond' is dedicated to Miles Davis, and S7 agrees every composition is McLaughlin's; the McLaughlin composer credit is used for all tracks and the Discogs disagreement is recorded here. Duration conflict: Wikipedia gives the album length as 39:53 while AllMusic lists 39:44. Wikipedia also records the 1974 Grammy nomination for Best Pop Instrumental Performance ('Birds of Fire'), inclusion of 'Celestial Terrestrial Commuters' on Jazz: The Smithsonian Anthology, RIAA gold and a Billboard 200 peak of 15."
+  },
+  "ballot": {
+    "album": "Mahavishnu Orchestra \u2014 Birds of Fire (1973)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded August 1972 and released in 1973, the album straddles the rubric's 1973 continuity threshold. Fusion is admissible, but the opened fusion gate and anti-drift rule require John to decide whether this record extends the electric Miles Davis lineage or establishes a distinct rock-virtuoso idiom."
+    },
+    "tier": "scope_call",
+    "priority": "consider",
+    "case_for": "The original Mahavishnu quintet's final studio statement arguably realizes its distinctive vocabulary most fully, combining intricate odd meters, guitar\u2013violin unisons and explosive improvisation with the quieter textures of 'Thousand Island Park.' McLaughlin and Cobham provide a direct personnel bridge to electric Miles Davis, made explicit by the dedication of 'Miles Beyond' (S1, S2, S7). Five-star assessments from AllMusic and The Rolling Stone Jazz Record Guide, Christgau's A\u2212 and especially the selection of 'Celestial Terrestrial Commuters' for Jazz: The Smithsonian Anthology support a case reaching beyond fusion enthusiasts, although the dossier reports these honors principally through Wikipedia (S2).",
+    "case_against": "The Inner Mounting Flame already establishes the same quintet's connection to electric Miles; Birds of Fire may refine that achievement without adding a distinct, load-bearing link to the post-bebop tradition. Its tightly composed riffs, amplified virtuosity and rock-band dynamics increasingly organize the music rather than simply furnishing new colors for jazz improvisation. The Penguin Guide's reported 3.5 stars suggest respect rather than overwhelming jazz-reference consensus, and the crucial Smithsonian selection remains unverified against the anthology itself (S2).",
+    "disagreement": "One reference favors contested because the decisive question is whether the album contributes a distinct defining statement beyond The Inner Mounting Flame; it also regards application of the 1973 continuity rule as ambiguous given the 1972 recording date. The other favors scope_call because the fusion boundary itself is decisive and treats the 1973 release as triggering the continuity test. Both recommend consider rather than the dossier's strong.",
+    "recommendation": "The council proposes that John compare Birds of Fire directly with The Inner Mounting Flame and decide whether its more fully developed electric vocabulary deepens the Davis lineage enough to justify a distinct place in this canon.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

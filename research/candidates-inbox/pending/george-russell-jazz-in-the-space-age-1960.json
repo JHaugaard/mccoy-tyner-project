@@ -1,0 +1,697 @@
+{
+  "id": "george-russell-jazz-in-the-space-age-1960",
+  "artist": "George Russell",
+  "album": "Jazz in the Space Age",
+  "year": 1960,
+  "label": "Decca",
+  "apple_album_id": "1443911422",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "modal-jazz",
+    "avant-garde-jazz"
+  ],
+  "rationale": "The missing bridge between George Russell albums already in the canon — New York, N.Y. (1959), Ezz-thetics (1961) and The Outer View (1962) — his third release as a leader, recorded in two New York sessions in May and on August 1, 1960 and issued on Decca (Discogs release page; AllMusic album page; Wikipedia album article). The three-part 'Chromatic Universe' suite mixes free improvisation with written passages (AllMusic review by Ken Dryden), and the large ensemble is a who's-who of the canon's personnel network: Bill Evans and Paul Bley on two pianos, Ernie Royal, Frank Rehak, Bob Brookmeyer, Hal McKusick, Barry Galbraith, Milt Hinton, Don Lamond and Charlie Persip (Wikipedia personnel; Discogs track-level credits). Ratings relayed by Wikipedia: AllMusic 4.5 stars, Rolling Stone Jazz Record Guide 5 stars, Penguin Guide to Jazz Recordings 4 stars; AllMusic files it under Post-Bop and Discogs under avant-garde jazz, modal and big band. It documents Russell's Lydian chromatic concept in orchestral form and extends a lineage the canon already carries (New York, N.Y. to Ezz-thetics), with high session gravity and a distinctive third-stream/discovery case.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Jazz in the Space Age (album article: released on Decca DL 9219 in 1960; recorded May 1960 and August 1960 in New York; full personnel list; six-track list with durations; ratings AllMusic 4.5 stars, Rolling Stone Jazz Record Guide 5 stars, Penguin Guide 4 stars; AllMusic review quotes)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Jazz_in_the_Space_Age"
+    },
+    "S2": {
+      "title": "AllMusic — George Russell & His Orchestra, Jazz in the Space Age (album page: style Post-Bop; release date June 1961; recording date May 1960 – August 1, 1960; recording location New York, NY; review by Ken Dryden describing the two sessions; credits table listing piano by George Russell, Bill Evans and Paul Bley, trumpets, trombones, saxophones, guitar, bass, drums)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/jazz-in-the-space-age-mw0000037878"
+    },
+    "S3": {
+      "title": "Discogs — George Russell And His Orchestra Featuring Bill Evans, Jazz in the Space Age (release 2936326, Decca DL 9219, US 1960: track-level credits assigning players to A1/A3/B1/B3 vs A2/B2, note 'Recorded May (tracks A1, A3, B1, B3) and August 1 (tracks A2, B2), 1960, New York'; styles Avant-garde Jazz, Modal, Big Band, Space-Age; track list with sides)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/2936326-George-Russell-And-His-Orchestra-Featuring-Bill-Evans-Jazz-In-The-Space-Age"
+    },
+    "S4": {
+      "title": "iTunes Search API — George Russell & His Orchestra, Jazz In The Space Age (feat. Bill Evans) (collectionId 1443911422, 6 tracks, UMG 2004 reissue of the 1960 Decca album)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=George+Russell+Jazz+in+the+Space+Age&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz — Jazz in the Space Age (release group 46dc5b6b-63d2-306c-8070-8c41b388fce2, first release date 1960, primary type Album, artist George Russell and His Orchestra)",
+      "type": "discography",
+      "url": "https://musicbrainz.org/release-group/46dc5b6b-63d2-306c-8070-8c41b388fce2"
+    },
+    "S6": {
+      "title": "Cover Art Archive — Jazz in the Space Age (front cover image for MusicBrainz release b693f987-a15e-42e0-9e07-b2ee82b2bf1c in the original release group)",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release/b693f987-a15e-42e0-9e07-b2ee82b2bf1c/14115320598.jpg"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1960-05",
+      "1960-08-01"
+    ],
+    "multi_session": true,
+    "studio": "New York, NY (venue unidentified)",
+    "recording_sites": [
+      {
+        "session_date": "1960-05",
+        "site_raw": "New York, NY (venue unidentified — Discogs: 'Recorded May ... 1960, New York')",
+        "site_slug": "new-york-city-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1960-08-01",
+        "site_raw": "New York, NY (venue unidentified — Discogs: 'August 1 ... 1960, New York')",
+        "site_slug": "new-york-city-venue-unidentified",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": null,
+    "engineer": null,
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "George Russell",
+        "instrument": "piano",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S1"
+        ],
+        "name_variants": [],
+        "notes": "Leader, composer of all six pieces, arranger and conductor (Wikipedia; Discogs credits 'Composed By — George Russell'). AllMusic credits table lists him as Composer, Piano, Primary Artist, so instrument recorded as piano; the arranger/conductor role has no taxonomy term. Track-level piano assignment for Russell is not documented in the sources."
+      },
+      {
+        "name": "Ernie Royal",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)' = the May session."
+      },
+      {
+        "name": "Al Kiger",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Alan Kieger",
+          "Allen Kiger"
+        ],
+        "notes": "Discogs credits 'Alan Kieger (tracks: A1, A3, B1, B3)'; Wikipedia and AllMusic spell Al Kiger / Alan Kieger; canonical spelling 'Al Kiger' adopted from the existing DB person row."
+      },
+      {
+        "name": "Marky Markowitz",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dimensions",
+          "Waltz from Outer Space"
+        ],
+        "session_dates": [
+          "1960-08-01"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Mark \"Marky\" Markowitz",
+          "Irvin Markowitz"
+        ],
+        "notes": "Discogs credits 'Mark \"Marky\" Markowitz (tracks: A2, B2)' = the August 1 session; AllMusic review names him as added on the second session; Wikipedia spells Marky Markowitz."
+      },
+      {
+        "name": "Frank Rehak",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)'."
+      },
+      {
+        "name": "David Baker",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Dave Baker"
+        ],
+        "notes": "Discogs credits 'Dave Baker (tracks: A1, A3, B1, B3)'; Wikipedia lists David Baker. Both spellings exist as DB person rows; Wikipedia's 'David Baker' adopted."
+      },
+      {
+        "name": "Bob Brookmeyer",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dimensions",
+          "Waltz from Outer Space"
+        ],
+        "session_dates": [
+          "1960-08-01"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Wikipedia lists valve trombone; closest contract taxonomy term is trombone. Discogs credits '(tracks: A2, B2)' = the August 1 session."
+      },
+      {
+        "name": "Jimmy Buffington",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Jim Buffington",
+          "James Buffington"
+        ],
+        "notes": "Discogs credits 'Jimmy Buffington (tracks: A1, A3, B1, B3)' as Jim Buffington; AllMusic credits James Buffington; Wikipedia lists Jimmy Buffington. Canonical spelling 'Jimmy Buffington' adopted from the existing DB person row."
+      },
+      {
+        "name": "Walt Levinsky",
+        "instrument": "alto saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S2"
+        ],
+        "name_variants": [
+          "Walter Levinsky"
+        ],
+        "notes": "Discogs credits 'Walt Levinsky (tracks: A1, A3, B1, B3)'; AllMusic credits Walter Levinsky, Sax (Alto); AllMusic review also names Walt Levinsky in the first session. Not listed in Wikipedia's personnel section (Wikipedia lists only Hal McKusick on alto)."
+      },
+      {
+        "name": "Hal McKusick",
+        "instrument": "alto saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dimensions",
+          "Waltz from Outer Space"
+        ],
+        "session_dates": [
+          "1960-08-01"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A2, B2)' = the August 1 session."
+      },
+      {
+        "name": "David Young",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [
+          "Dave Young",
+          "David A. Young"
+        ],
+        "notes": "Discogs credits 'David Young (4) (tracks: A1, A3, B1, B3)'; Wikipedia lists Dave Young; AllMusic credits David A. Young, Sax (Tenor). 'David Young' adopted (Wikipedia/AllMusic/Discogs lead form)."
+      },
+      {
+        "name": "Sol Schlinger",
+        "instrument": "baritone saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)'."
+      },
+      {
+        "name": "Bill Evans",
+        "instrument": "piano",
+        "scope": "unknown",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits 'Featuring, Piano — Bill Evans' with no track restriction; AllMusic credits table lists Bill Evans Piano; AllMusic review names Bill Evans and Paul Bley as the two pianists of the first session. Sources do not specify whether Evans plays on the August 1 session, so scope is 'unknown' and he is not asserted in per-track personnel lists."
+      },
+      {
+        "name": "Paul Bley",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)' = the May session."
+      },
+      {
+        "name": "Barry Galbraith",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)'."
+      },
+      {
+        "name": "Howard Collins",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)'."
+      },
+      {
+        "name": "Milt Hinton",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits 'Bass — Milt Hinton' with no track restriction, so present on both sessions; AllMusic review names him in the first session."
+      },
+      {
+        "name": "Don Lamond",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chromatic Universe, Part 1",
+          "Chromatic Universe, Part 2",
+          "The Lydiot",
+          "Chromatic Universe, Part 3"
+        ],
+        "session_dates": [
+          "1960-05"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A1, A3, B1, B3)'."
+      },
+      {
+        "name": "Charlie Persip",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Dimensions",
+          "Waltz from Outer Space"
+        ],
+        "session_dates": [
+          "1960-08-01"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "name_variants": [],
+        "notes": "Discogs credits '(tracks: A2, B2)' = the August 1 session."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Chromatic Universe, Part 1",
+        "track_number": 1,
+        "side": "A",
+        "duration": "3:33",
+        "session_date": "1960-05",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Ernie Royal",
+          "Al Kiger",
+          "Frank Rehak",
+          "David Baker",
+          "Jimmy Buffington",
+          "Walt Levinsky",
+          "David Young",
+          "Sol Schlinger",
+          "Paul Bley",
+          "Barry Galbraith",
+          "Howard Collins",
+          "Milt Hinton",
+          "Don Lamond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "track_number": 2,
+        "side": "A",
+        "duration": "13:11",
+        "session_date": "1960-08-01",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Marky Markowitz",
+          "Bob Brookmeyer",
+          "Hal McKusick",
+          "Charlie Persip",
+          "Milt Hinton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "title": "Chromatic Universe, Part 2",
+        "track_number": 3,
+        "side": "A",
+        "duration": "3:47",
+        "session_date": "1960-05",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Ernie Royal",
+          "Al Kiger",
+          "Frank Rehak",
+          "David Baker",
+          "Jimmy Buffington",
+          "Walt Levinsky",
+          "David Young",
+          "Sol Schlinger",
+          "Paul Bley",
+          "Barry Galbraith",
+          "Howard Collins",
+          "Milt Hinton",
+          "Don Lamond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "title": "The Lydiot",
+        "track_number": 4,
+        "side": "B",
+        "duration": "10:04",
+        "session_date": "1960-05",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Ernie Royal",
+          "Al Kiger",
+          "Frank Rehak",
+          "David Baker",
+          "Jimmy Buffington",
+          "Walt Levinsky",
+          "David Young",
+          "Sol Schlinger",
+          "Paul Bley",
+          "Barry Galbraith",
+          "Howard Collins",
+          "Milt Hinton",
+          "Don Lamond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "title": "Waltz from Outer Space",
+        "track_number": 5,
+        "side": "B",
+        "duration": "6:59",
+        "session_date": "1960-08-01",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Marky Markowitz",
+          "Bob Brookmeyer",
+          "Hal McKusick",
+          "Charlie Persip",
+          "Milt Hinton"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "title": "Chromatic Universe, Part 3",
+        "track_number": 6,
+        "side": "B",
+        "duration": "4:55",
+        "session_date": "1960-05",
+        "composers": [
+          "George Russell"
+        ],
+        "personnel": [
+          "Ernie Royal",
+          "Al Kiger",
+          "Frank Rehak",
+          "David Baker",
+          "Jimmy Buffington",
+          "Walt Levinsky",
+          "David Young",
+          "Sol Schlinger",
+          "Paul Bley",
+          "Barry Galbraith",
+          "Howard Collins",
+          "Milt Hinton",
+          "Don Lamond"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S1"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "46dc5b6b-63d2-306c-8070-8c41b388fce2",
+    "apple_album_id": "1443911422",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/b693f987-a15e-42e0-9e07-b2ee82b2bf1c/14115320598.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image hosted by Cover Art Archive for MusicBrainz release b693f987 in the original 1960 release group; pressing not verified against the original Decca DL 9219 LP."
+      }
+    ],
+    "notes": "Two sessions, per the Discogs release note: May 1960 (tracks A1, A3, B1, B3 = 'Chromatic Universe' Parts 1-3 and 'The Lydiot') and August 1, 1960 (tracks A2, B2 = 'Dimensions' and 'Waltz from Outer Space'), both in New York. Wikipedia and AllMusic give recording dates only as May-August 1960 and location 'New York, NY'; neither names the studio, so recording_sites maps to the canonical city-only bucket new-york-city-venue-unidentified (no venue documented). AllMusic gives release date June 1961; Discogs and Wikipedia date the original release to 1960 (Decca DL 9219) — dossier year 1960 follows Discogs/Wikipedia. Producer and engineer are not named in the AllMusic credits table or the Discogs credits (Discogs lists composer, liner notes by Burt Korall, and design/mastering only), so both are null with epistemic_production 'unk'. Bill Evans is credited without a track restriction on Discogs; AllMusic's review places him in the first session and says the second session 'adds' Markowitz, Brookmeyer, McKusick and Persip 'to the earlier group', which conflicts with Discogs' track-specific assignment of Ernie Royal, Al Kiger, Frank Rehak, David Baker, Jimmy Buffington, Walt Levinsky, David Young, Sol Schlinger, Paul Bley, Barry Galbraith, Howard Collins and Don Lamond to the May tracks only; the dossier follows Discogs' track-level credits for scopes and leaves Evans and George Russell's own piano role unscoped. Wikipedia's personnel list omits Walt Levinsky (AllMusic and Discogs both credit him). Name variants recorded for Al Kiger / Alan Kieger, Marky Markowitz / Mark 'Marky' Markowitz, David Baker / Dave Baker, Jimmy Buffington / James Buffington / Jim Buffington, Walt Levinsky / Walter Levinsky, David Young / Dave Young / David A. Young. Tracks 1-6 numbered sequentially across sides."
+  },
+  "ballot": {
+    "album": "George Russell — Jazz in the Space Age (1960)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The modal/avant-garde and third-stream edge is a disputed soft boundary: 'Chromatic Universe' incorporates free improvisation within written orchestral passages (S2), but the album remains anchored in Russell's Lydian post-bop tradition. The 1960 versus June 1961 release-date conflict (S1/S3/S5 versus S2) has no bearing on eligibility."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The extraordinary meeting of Bill Evans and Paul Bley on two pianos brings lyrical modalism and emerging free improvisation into the same 1960 orchestral setting, surrounded by a formidable New York ensemble (S1–S3). The three-part 'Chromatic Universe' makes Russell's Lydian Chromatic Concept audible through the interplay of written passages and improvisational freedom, offering a structured introduction to the avant-garde and a revealing alternative to Evans's familiar trio work (S2). As an ambitious orchestral statement between New York, N.Y. and Ezz-thetics, it illuminates Russell's expanding harmonic vocabulary and enjoys substantial critical esteem: AllMusic 4.5 stars, Rolling Stone Jazz Record Guide 5 and Penguin Guide 4, as reported by S1.",
+    "case_against": "High guide ratings are not independent canon-list consensus: the dossier establishes no Penguin Core Collection designation or comparable list appearances, and the Penguin and Rolling Stone ratings are secondhand (S1). The 'missing bridge' claim also overstates chronological continuity: New York, N.Y. already demonstrates Russell's orchestral Lydian writing, while the small-group Stratusphunk offers a more direct stylistic route to Ezz-thetics. The dense arrangements and fragmented 'Chromatic Universe' suite may reward an informed listener more than a newcomer, weakening the discovery case. Conflicting August-session accounts (S2 versus S3) and unresolved track-level piano credits also limit how precisely the personnel argument can be documented.",
+    "disagreement": "Both references favor contested/consider, but one regards the free passages as incidental to an unequivocally in-scope orchestral post-bop record, while the other sees a genuine soft modal/avant-garde boundary. They also differ on whether the album is a direct stylistic bridge to Russell's subsequent work or a parallel orchestral exploration whose chronological position exaggerates its importance.",
+    "recommendation": "John should audition 'Chromatic Universe' and 'Dimensions' alongside New York, N.Y. and Ezz-thetics to judge whether the Evans–Bley encounter and orchestral experiments offer a distinctive discovery worth pursuing, with the personnel discrepancies flagged for verification.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
