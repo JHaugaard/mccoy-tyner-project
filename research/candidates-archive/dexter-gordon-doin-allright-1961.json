@@ -1,0 +1,350 @@
+{
+  "id": "dexter-gordon-doin-allright-1961",
+  "artist": "Dexter Gordon",
+  "album": "Doin' Allright",
+  "year": 1961,
+  "label": "Blue Note",
+  "style_primary": "hard-bop",
+  "style_tags": [],
+  "rationale": "Dexter Gordon's first Blue Note leader date, recorded May 6, 1961 at Van Gelder Studio, Englewood Cliffs, NJ, and released in 1961 on Blue Note (BLP 4077 / BST 84077). AllMusic's Scott Yanow calls it 'the first of three successful comebacks' and notes that Gordon's Blue Note recordings 'led to his rediscovery' after a decade of neglect (S1, S2). The quintet is a hard-bop session-gravity node: the young Freddie Hubbard (trumpet) on his way into the canon, Horace Parlan (piano), George Tucker (double bass) and Al Harewood (drums) (S1-S4). It is the opening statement of the run that continues through Go! (1962) and Our Man in Paris (1963), both already in the canon, and it introduced two Gordon staples: 'You've Changed' (a permanent part of his book) and 'Society Red' (later used in the film Round Midnight) (S1). Reception: AllMusic 4 stars, The Penguin Guide 4 stars, The Rolling Stone Jazz Record Guide 4 stars (S2); Discogs files the original LP under Hard Bop (S4).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "BLP 4077",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Dexter Gordon, Doin' Allright (album page: recording date May 6, 1961; recording location Van Gelder Studios, Englewood Cliffs, NJ; styles Hard Bop, Jazz Instrument, Saxophone Jazz; Scott Yanow review calling it 'the first of three successful comebacks' and naming Hubbard, Parlan, Tucker, Harewood; 7-track CD listing with the two alternate takes)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/doin-allright-mw0000200382"
+    },
+    "S2": {
+      "title": "Wikipedia - Doin' Allright (album article: recorded May 6, 1961 at Van Gelder Studio, Englewood Cliffs, New Jersey; Blue Note BST 84077; producer Alfred Lion; full personnel; track listing with durations and the two CD bonus tracks; Reception table with AllMusic 4 stars, Rolling Stone Jazz Record Guide 4 stars, Penguin Guide 4 stars)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Doin%27_Allright"
+    },
+    "S3": {
+      "title": "jazzdisco.org - Dexter Gordon Catalog / Blue Note Records 4000 series (sessionography: Blue Note BLP 4077, Doin' Allright; Freddie Hubbard, Dexter Gordon, Horace Parlan, George Tucker, Al Harewood; Van Gelder Studio, Englewood Cliffs, NJ, May 6, 1961; take numbers and per-CD bonus track allocation)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/blue-note-records/catalog-4000-series/"
+    },
+    "S4": {
+      "title": "Discogs - Dexter Gordon, Doin' Allright (release 3380655, Blue Note BLP 4077 mono LP: recorded at Van Gelder Studio, Englewood Cliffs, New Jersey; recorded May 6, 1961; credits Alfred Lion producer, Rudy Van Gelder recorded by; A/B side tracklist with composer credits; Hard Bop style)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/3380655-Dexter-Gordon-Doin-Allright"
+    },
+    "S5": {
+      "title": "iTunes Search API - Dexter Gordon, Doin' Allright (The Rudy Van Gelder Edition) (collectionId 723551508, 7 tracks, Blue Note, USA, releaseDate 1961-08-01)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Dexter+Gordon+Doin+Allright&entity=album"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-05-06"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1961-05-06",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Alfred Lion",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Dexter Gordon",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader; composer of 'For Regulars Only', 'Society Red' and 'I Want More'."
+      },
+      {
+        "name": "Freddie Hubbard",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Horace Parlan",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "George Tucker",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass."
+      },
+      {
+        "name": "Al Harewood",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "I Was Doing All Right",
+        "track_number": 1,
+        "side": "A",
+        "duration": "9:18",
+        "session_date": "1961-05-06",
+        "composers": [
+          "George Gershwin",
+          "Ira Gershwin"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "You've Changed",
+        "track_number": 2,
+        "side": "A",
+        "duration": "7:26",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Bill Carey",
+          "Carl T. Fischer"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "For Regulars Only",
+        "track_number": 3,
+        "side": "A",
+        "duration": "5:45",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Dexter Gordon"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Society Red",
+        "track_number": 4,
+        "side": "B",
+        "duration": "12:21",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Dexter Gordon"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "It's You or No One",
+        "track_number": 5,
+        "side": "B",
+        "duration": "6:13",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Jule Styne",
+          "Sammy Cahn"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "I Want More (alternate take)",
+        "track_number": 6,
+        "side": null,
+        "duration": "6:11",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Dexter Gordon"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": true,
+        "alternate_take": true,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "For Regulars Only (alternate take)",
+        "track_number": 7,
+        "side": null,
+        "duration": "6:20",
+        "session_date": "1961-05-06",
+        "composers": [
+          "Dexter Gordon"
+        ],
+        "personnel": [
+          "Dexter Gordon",
+          "Freddie Hubbard",
+          "Horace Parlan",
+          "George Tucker",
+          "Al Harewood"
+        ],
+        "bonus_track": true,
+        "alternate_take": true,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "723551508",
+    "cover_art": [],
+    "notes": "Single session: May 6, 1961 at Van Gelder Studio, Englewood Cliffs, NJ (S2, S3, S4). S3 (jazzdisco.org) lists five masters with take numbers (tk.5, tk.12, tk.13, tk.20, tk.21) plus alternates on the 1988 CD; everything from the one session. Original LP sides per S4 (BLP 4077): A1 I Was Doing All Right, A2 You've Changed, A3 For Regulars Only, B1 Society Red, B2 It's You or No One. CD bonus tracks (tracks 6-7) per S2: 'I Want More' and 'For Regulars Only' (alternate take); S1 (AllMusic) prints both with '(Alternate Take)', S2 and S3 print 'I Want More' with no qualifier — track 6 alternate_take follows S1 and the conflict is recorded here. Release dating: S2 gives August 1961, S4 gives Oct 1961, S1 lists Release Date May 6, 1961 (the recording date); all sources place the album's release in 1961. All five musicians are listed on every track by every source; per-track credits are not itemized beyond the ensemble listing, so track_assignments_complete is false. Production: Alfred Lion producer and Rudy Van Gelder recording engineer per S4; S1's recording location and S2's infobox (producer Alfred Lion) corroborate. Engineer credit is also stamped RVG in the dead wax (S4)."
+  },
+  "ballot": {
+    "album": "Dexter Gordon — Doin' Allright (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Gordon's Blue Note leader debut marks what Scott Yanow calls 'the first of three successful comebacks' (S1), opening the run that produced Go! and Our Man in Paris. The pairing of a founding bebop tenor with a rising Freddie Hubbard, backed by the established Horace Parlan–George Tucker–Al Harewood rhythm section (S1–S4), makes the connection between 1940s bebop and 1961 hard bop audible. Gordon's spacious, behind-the-beat phrasing on 'You've Changed' and the extended 'Society Red' gives a newcomer an inviting way into his sound, and both pieces endured in his repertoire (S1).",
+    "case_against": "The three four-star ratings reported in Wikipedia's reception table (S2) establish critical esteem, but the dossier supplies no independent canon-list selections, Penguin Core Collection designation or musician citations. The evidence for Gordon's career revival is considerably stronger than the evidence that this particular album shaped how later musicians played. Go! makes a stronger claim as the defining statement of his Blue Note sound, while Dexter Calling, recorded just three days later, challenges even this date's claim to be the essential document of the comeback.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John compare Doin' Allright with Dexter Calling and judge whether the Gordon–Hubbard pairing makes this the comeback session he wants listeners to discover.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

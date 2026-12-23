@@ -1,0 +1,609 @@
+{
+  "id": "woody-shaw-rosewood-1977",
+  "artist": "Woody Shaw",
+  "album": "Rosewood",
+  "year": 1977,
+  "label": "Columbia Records",
+  "style_primary": "post-bop",
+  "rationale": "Woody Shaw's first album for a major label (Columbia JC 35309), recorded in three sessions at Columbia's 30th Street Studio in December 1977 and released in 1978. It is the record that put Shaw at the centre of the post-bop trumpet lineage: four of its six pieces use a 14-piece 'concert ensemble' (Steve Turre, Janice Robinson, Frank Wess, Art Webb, Jimmy Vass, Joe Henderson, Carter Jefferson, Rene McLean, Onaje Allan Gumbs, Clint Houston, Victor Lewis, Sammy Figueroa, Armen Halburian, Lois Colin) and two use the sextet with Joe Henderson or Carter Jefferson. The Wikipedia album article records the reception: AllMusic 5 stars (Scott Yanow: 'This modal music ranks with his best work'; 'a consensus Jazz Album Of The Year in 1977'), Penguin Guide to Jazz Recordings 4 stars, Grammy nominations in 1979 for Best Jazz Instrumental Performance (Soloist) and (Group), and DownBeat's 1978 Readers Poll Jazz Album of the Year and Best Trumpeter. The canon already holds Shaw's 1970 debut Blackstone Legacy; Rosewood is the widely cited capstone of his 1970s run and the bridge from hard bop/modal Jazz Messengers lineage to the 1980s post-bop trumpet school (Wynton Marsalis cites Shaw).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Woody Shaw: Rosewood — AllMusic album page including full Credits tab (styles, recording dates, review: 5 stars, 'consensus Jazz Album Of The Year in 1977', producer credit)",
+      "type": "overview",
+      "url": "https://www.allmusic.com/album/rosewood-mw0000040718"
+    },
+    "S2": {
+      "title": "Rosewood (album) — Wikipedia album article (track list, personnel by track, reception: AllMusic 5 stars, Penguin Guide 4 stars; 1979 Grammy nominations; DownBeat 1977/1978 poll awards)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Rosewood_(album)"
+    },
+    "S3": {
+      "title": "Woody Shaw Catalog — jazzdisco.org sessionography (three December 1977 Columbia 30th Street Studio sessions, dates, personnel and per-title assignments)",
+      "type": "sessionography",
+      "url": "https://www.jazzdisco.org/woody-shaw/catalog/"
+    },
+    "S4": {
+      "title": "Woody Shaw – Rosewood — Discogs release 3685673 (tracklist sides and durations, credits, producer/engineer, recording note)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/3685673-Woody-Shaw-Rosewood"
+    },
+    "S5": {
+      "title": "iTunes Search API — Woody Shaw 'Rosewood' album lookup (apple_album_id 516412401)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Woody+Shaw+Rosewood&entity=album&limit=10"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1977-12-15",
+      "1977-12-17",
+      "1977-12-19"
+    ],
+    "multi_session": true,
+    "studio": "Columbia 30th Street Studio, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1977-12-15",
+        "site_raw": "Columbia 30th Street Studio, NYC",
+        "site_slug": "cbs-30th-street-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1977-12-17",
+        "site_raw": "Columbia 30th Street Studio, NYC",
+        "site_slug": "cbs-30th-street-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1977-12-19",
+        "site_raw": "Columbia 30th Street Studio, NYC",
+        "site_slug": "cbs-30th-street-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Michael Cuscuna",
+    "engineer": "Don Puluse",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Woody Shaw",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on flugelhorn (S2 assigns flugelhorn to track 6, 'Theme for Maxine'; S3 lists 'trumpet, flugelhorn' for all three sessions). Also arranger and composer of 'Rosewood', 'Rahsaan's Run' and 'Theme for Maxine'."
+      },
+      {
+        "name": "Carter Jefferson",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops",
+          "Rahsaan's Run",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17",
+          "1977-12-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on soprano saxophone (S2, S4); S3 assigns him to track 1 of the 1977-12-19 session ('Rahsaan's Run') and to both titles of the 1977-12-15 and 1977-12-17 sessions."
+      },
+      {
+        "name": "Joe Henderson",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "The Legend of the Cheops",
+          "Sunshowers",
+          "Theme for Maxine"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17",
+          "1977-12-19"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S3 assigns him to the 2nd title of the 1977-12-17 session ('Sunshowers') and the 2nd title of the 1977-12-19 session ('Theme for Maxine'); S2's personnel list also places him on 'Everytime I See You' (track 2), which S3 does not — conflict recorded in notes."
+      },
+      {
+        "name": "Frank Wess",
+        "instrument": "flute",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on piccolo (S2, S4). S3 assigns him to the 1st title of the 1977-12-17 session ('Everytime I See You'); S2 also lists him on track 5 ('Sunshowers') — conflict recorded in notes."
+      },
+      {
+        "name": "Art Webb",
+        "instrument": "flute",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Vass",
+        "instrument": "alto saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "James Vass"
+        ],
+        "notes": "Doubles on soprano saxophone; Wikipedia prints the name as 'James Vass', jazzdisco.org as 'Jimmy Vass'."
+      },
+      {
+        "name": "Steve Turre",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubles on bass trombone (S3, S2)."
+      },
+      {
+        "name": "Janice Robinson",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S3 assigns her to the 1st title of the 1977-12-17 session ('Everytime I See You'); S2 also lists her on track 5 ('Sunshowers') — conflict recorded in notes."
+      },
+      {
+        "name": "Rene McLean",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "Everytime I See You",
+          "The Legend of the Cheops",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Not listed in the Wikipedia or Discogs credits; jazzdisco.org lists Rene McLean (tenor/soprano saxophone) in the 1977-12-15 and 1977-12-17 sessions. Doubles on soprano saxophone."
+      },
+      {
+        "name": "Onaje Allan Gumbs",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Onaje Allen Gumbs"
+        ],
+        "notes": "Doubles on electric piano (S2, S3); composer of 'Everytime I See You' (spelled 'Every Time I See You' on Discogs)."
+      },
+      {
+        "name": "Clint Houston",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'Sunshowers'."
+      },
+      {
+        "name": "Victor Lewis",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Composer of 'The Legend of the Cheops'."
+      },
+      {
+        "name": "Sammy Figueroa",
+        "instrument": "congas",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "The Legend of the Cheops"
+        ],
+        "session_dates": [
+          "1977-12-15"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists congas on tracks 1 and 3; S3 lists him in the 1977-12-15 session (which produced those two titles)."
+      },
+      {
+        "name": "Armen Halburian",
+        "instrument": "percussion",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Rosewood",
+          "The Legend of the Cheops",
+          "Sunshowers"
+        ],
+        "session_dates": [
+          "1977-12-15",
+          "1977-12-17"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S3 assigns him to the 2nd title of the 1977-12-17 session ('Sunshowers')."
+      },
+      {
+        "name": "Lois Colin",
+        "instrument": "harp",
+        "scope": "selected-tracks",
+        "tracks": [
+          "The Legend of the Cheops"
+        ],
+        "session_dates": [
+          "1977-12-15"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Louis Colin"
+        ],
+        "notes": "S3 assigns harp to the 2nd title of the 1977-12-15 session ('The Legend of the Cheops') only; S2 also lists harp on track 1 ('Rosewood'). AllMusic spells the name 'Louis Colin'. Conflict recorded in notes."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Rosewood",
+        "track_number": 1,
+        "side": "A",
+        "duration": "7:11",
+        "session_date": "1977-12-15",
+        "composers": [
+          "Woody Shaw"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Janice Robinson",
+          "Steve Turre",
+          "Art Webb",
+          "Frank Wess",
+          "Jimmy Vass",
+          "Joe Henderson",
+          "Carter Jefferson",
+          "Rene McLean",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis",
+          "Sammy Figueroa",
+          "Armen Halburian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Everytime I See You",
+        "track_number": 2,
+        "side": "A",
+        "duration": "7:14",
+        "session_date": "1977-12-17",
+        "composers": [
+          "Onaje Allan Gumbs"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Janice Robinson",
+          "Steve Turre",
+          "Art Webb",
+          "Frank Wess",
+          "Jimmy Vass",
+          "Carter Jefferson",
+          "Rene McLean",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Legend of the Cheops",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:03",
+        "session_date": "1977-12-15",
+        "composers": [
+          "Victor Lewis"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Janice Robinson",
+          "Steve Turre",
+          "Art Webb",
+          "Frank Wess",
+          "Jimmy Vass",
+          "Joe Henderson",
+          "Carter Jefferson",
+          "Rene McLean",
+          "Lois Colin",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis",
+          "Sammy Figueroa",
+          "Armen Halburian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Rahsaan's Run",
+        "track_number": 4,
+        "side": "B",
+        "duration": "5:10",
+        "session_date": "1977-12-19",
+        "composers": [
+          "Woody Shaw"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Carter Jefferson",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sunshowers",
+        "track_number": 5,
+        "side": "B",
+        "duration": "7:48",
+        "session_date": "1977-12-17",
+        "composers": [
+          "Clint Houston"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Steve Turre",
+          "Art Webb",
+          "Jimmy Vass",
+          "Joe Henderson",
+          "Carter Jefferson",
+          "Rene McLean",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis",
+          "Armen Halburian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Theme for Maxine",
+        "track_number": 6,
+        "side": "B",
+        "duration": "7:15",
+        "session_date": "1977-12-19",
+        "composers": [
+          "Woody Shaw"
+        ],
+        "personnel": [
+          "Woody Shaw",
+          "Joe Henderson",
+          "Onaje Allan Gumbs",
+          "Clint Houston",
+          "Victor Lewis"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "516412401",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/37/af/3a/37af3a92-9c1a-40ec-41c7-0f38fafffb46/886443423862.jpg/100x100bb.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "iTunes Search API artwork for collectionId 516412401 (matched by artist, title and 1978 release year); MusicBrainz was returning HTTP 503 on the day of gather, so no release-group MBID or Cover Art Archive URL was captured."
+      }
+    ],
+    "notes": "Three sessions at Columbia's 30th Street Studio, New York, on December 15, 17 and 19, 1977 (S3, S4 notes; Wikipedia infobox 'CBS 30th Street Studio'). Dec 15: 'Rosewood' and 'The Legend of the Cheops'; Dec 17: 'Everytime I See You' and 'Sunshowers'; Dec 19: 'Rahsaan's Run' and 'Theme for Maxine' (the sextet dates). Producer Michael Cuscuna (S1, S2, S4); engineer Don Puluse (S4); executive producer Maxine Gregg (S4). Label: Columbia JC 35309, released 1978; year field records the 1977 recording year. SOURCE CONFLICTS between S3 (jazzdisco.org session detail) and S2 (Wikipedia personnel list): (1) Joe Henderson — S3 places him only on 'Sunshowers' in the Dec 17 session, S2 also lists him on 'Everytime I See You'; (2) Frank Wess — S3 restricts him to 'Everytime I See You' in the Dec 17 session, S2 also lists him on 'Sunshowers'; (3) Janice Robinson — S3 places her on the Dec 17 session's first title only ('Everytime I See You'), S2 also lists her on 'Sunshowers'; (4) Lois Colin — S3 restricts harp to 'The Legend of the Cheops', S2 also lists it on 'Rosewood'. Per-track recording follows S3 (the session-level source of record); conflicts are noted on the personnel entries. Rene McLean is listed by S3 in the Dec 15 and Dec 17 sessions but is absent from the S2 and S4 credits. The CD reissue adds three bonus tracks ('Isabel, the Liberator', 'Joshua C.', 'Why?'); AllMusic's credits tab includes musicians from those later sessions (Curtis Fuller, Gary Bartz, James Spaulding, Larry Willis, Stafford James, Naná Vasconcelos, Judi Singh), which are not part of the December 1977 sessions and are excluded here. Track title on Discogs: 'Every Time I See You' (two words); Wikipedia and AllMusic print 'Everytime I See You'. Duration 'The Legend of the Cheops' is 6:03 per Wikipedia, 6:04 per Discogs; 'Theme for Maxine' 7:15 per Wikipedia, 7:14 per Discogs."
+  },
+  "ballot": {
+    "album": "Woody Shaw — Rosewood (1977)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1973–1985 continuity test applies. Recorded in December 1977 and released in 1978, Rosewood extends the 1960s modal and acoustic post-bop tradition. Electric piano, harp and percussion supply orchestral color rather than a fusion organizing principle; both references judge continuity a clear pass."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Shaw's Columbia breakthrough makes a compelling bridge between 1960s modal jazz and the 1980s acoustic post-bop revival, demonstrating the vitality of that tradition at the height of the fusion era. AllMusic awards five stars, with Scott Yanow ranking it among Shaw's best modal work; the Penguin Guide gives four stars, alongside a DownBeat Readers Poll Album of the Year award and two Grammy nominations (S1, S2). Joe Henderson supplies a direct Blue Note lineage connection, while Frank Wess, Steve Turre and Shaw's working rhythm section give the sessions exceptional depth (S3, S4). The contrast between the expansive arrangements of the title track and the quintet fire of 'Rahsaan's Run' makes this an unusually inviting introduction to Shaw's mature musical language.",
+    "case_against": "The reception evidence establishes substantial acclaim but falls short of independent, enduring canon consensus: a readers poll and Grammy nominations are not equivalent to critical canonization, and Penguin's four stars do not establish Core Collection status. The large-ensemble polish on four of six tracks may date the record and dilute the immediacy of Shaw's trumpet playing compared with The Moontrane or Stepping Stones, both credible rivals as his defining statement. The dossier also leaves the Marsalis influence claim unsourced, contains unresolved personnel conflicts (S2 versus S3), and incorrectly describes the two five-player December 19 performances as sextet dates.",
+    "disagreement": "One reference favors contested because the continuity test is comfortably satisfied and the substantive debate concerns Rosewood's canonical stature and standing among Shaw's defining recordings. The other favors scope_call to preserve the rubric's post-1972 boundary presumption despite agreeing that the music passes the continuity test. Both assign strong priority; contested better reflects the substantive musical disagreement without obscuring the boundary.",
+    "recommendation": "The council proposes that John give Rosewood strong consideration as a bridge into late-1970s acoustic post-bop, comparing its orchestral ambition with the small-group immediacy of The Moontrane and Stepping Stones before ruling.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

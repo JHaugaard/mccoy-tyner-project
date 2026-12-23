@@ -1,0 +1,365 @@
+{
+  "id": "art-pepper-intensity-1960",
+  "artist": "Art Pepper",
+  "album": "Intensity",
+  "year": 1960,
+  "label": "Contemporary",
+  "style_primary": "cool-jazz",
+  "style_tags": [
+    "post-bop"
+  ],
+  "rationale": "Art Pepper's last studio album before his long prison sentence, recorded November 23 and 25, 1960 at Contemporary Records Studio in Los Angeles and released on Contemporary (M3607 / S7607) in 1963 (S2, S3, S4). It is the record where the West Coast altoist clearly opens up toward Coltrane and Ornette Coleman: AllMusic's Scott Yanow writes that Pepper 'was just starting to show the influence of John Coltrane and Ornette Coleman in his style, freeing up his playing and displaying a greater intensity during his improvisations', and the Contemporary sleeve notes quote critic Richard Hadlock saying Pepper was 'well on his way toward a new kind of playing freedom in 1960' (S1, S2). Reception: AllMusic 4.5 stars, DownBeat 4 stars (May 23, 1963), The Penguin Guide 4 stars, The Rolling Stone Jazz Record Guide 4 stars (S2). It stands beside Art Pepper Meets the Rhythm Section (1957, already included) as the second pole of his pre-1975 canon — the same melodic gifts pushed to greater tension with a working quartet (Dolo Coker, Jimmy Bond, Frank Butler) rather than the Miles Davis rhythm section (S2, S4). AllMusic lists Cool, Hard Bop, Post-Bop and West Coast Jazz among its styles; Discogs files it under Post Bop and Cool Jazz (S1, S4).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "M3607",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Art Pepper, Intensity (album page: recording date November 23, 1960 & November 25, 1960; recording location Contemporary Records Studio, Los Angeles, CA; styles Cool, Hard Bop, Post-Bop, West Coast Jazz; credits Roy DuNann engineer, Lester Koenig producer; Scott Yanow review; 8-track reissue listing including 'Five Points')",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/intensity-mw0000194057"
+    },
+    "S2": {
+      "title": "Wikipedia - Intensity (Art Pepper album) (article: recorded November 23-25, 1960 at Contemporary Records Studio, Los Angeles; released 1963 on Contemporary/OJC; producer Lester Koenig; personnel Pepper, Dolo Coker, Jimmy Bond, Frank Butler; track listing with durations; Reception table with AllMusic 4.5 stars, DownBeat 4 stars, Penguin Guide 4 stars, Rolling Stone Jazz Record Guide 4 stars; sleeve-note quote from Richard Hadlock)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Intensity_(Art_Pepper_album)"
+    },
+    "S3": {
+      "title": "jazzdisco.org - Art Pepper Catalog (sessionography: Art Pepper - Intensity, Contemporary M3607 1963; Art Pepper, alto sax; Dolo Coker, piano; Jimmy Bond, bass; Frank Butler, drums; Contemporary Records, Los Angeles, CA, November 23 and 25, 1960; track list; OJC CD reissue adds one bonus track 'Five Points')",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/art-pepper/catalog/"
+    },
+    "S4": {
+      "title": "Discogs - Art Pepper, Intensity (release 8940866, Contemporary M3607 first mono pressing: recorded at Contemporary Records in Los Angeles, November 23 & 25, 1960; credits Lester Koenig producer, Roy DuNann engineer, Dolo Coker piano, Jimmy Bond bass, Frank Butler drums, Art Pepper alto saxophone; A/B side tracklist with composer credits and durations)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/8940866-Art-Pepper-Intensity"
+    },
+    "S5": {
+      "title": "iTunes Search API - Art Pepper, Intensity (Reissue) (collectionId 1443259508, 8 tracks, Fantasy/Contemporary, USA, releaseDate 1960)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Art+Pepper+Intensity&entity=album"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1960-11-23",
+      "1960-11-25"
+    ],
+    "multi_session": true,
+    "studio": "Contemporary Records Studio, Los Angeles, CA",
+    "recording_sites": [
+      {
+        "session_date": "1960-11-23",
+        "site_raw": "Contemporary Records, Los Angeles, CA",
+        "site_slug": "contemporary-records-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1960-11-25",
+        "site_raw": "Contemporary Records, Los Angeles, CA",
+        "site_slug": "contemporary-records-studio",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Lester Koenig",
+    "engineer": "Roy DuNann",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Art Pepper",
+        "instrument": "alto saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader; composer of the CD bonus track 'Five Points'."
+      },
+      {
+        "name": "Dolo Coker",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Bond",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass."
+      },
+      {
+        "name": "Frank Butler",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "I Can't Believe That You're in Love with Me",
+        "track_number": 1,
+        "side": "A",
+        "duration": "4:25",
+        "session_date": null,
+        "composers": [
+          "Jimmy McHugh",
+          "Clarence Gaskill"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "I Love You",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:25",
+        "session_date": null,
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Come Rain or Come Shine",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:45",
+        "session_date": null,
+        "composers": [
+          "Harold Arlen",
+          "Johnny Mercer"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Long Ago (And Far Away)",
+        "track_number": 4,
+        "side": "A",
+        "duration": "4:24",
+        "session_date": null,
+        "composers": [
+          "Jerome Kern",
+          "Ira Gershwin"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Gone with the Wind",
+        "track_number": 5,
+        "side": "B",
+        "duration": "6:00",
+        "session_date": null,
+        "composers": [
+          "Allie Wrubel",
+          "Herb Magidson"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "I Wished on the Moon",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:37",
+        "session_date": null,
+        "composers": [
+          "Ralph Rainger",
+          "Dorothy Parker"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Too Close for Comfort",
+        "track_number": 7,
+        "side": "B",
+        "duration": "6:46",
+        "session_date": null,
+        "composers": [
+          "Jerry Bock",
+          "Larry Holofcener",
+          "George David Weiss"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Five Points",
+        "track_number": 8,
+        "side": null,
+        "duration": "11:35",
+        "session_date": null,
+        "composers": [
+          "Art Pepper"
+        ],
+        "personnel": [
+          "Art Pepper",
+          "Dolo Coker",
+          "Jimmy Bond",
+          "Frank Butler"
+        ],
+        "bonus_track": true,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1443259508",
+    "cover_art": [],
+    "notes": "Two sessions: November 23 and November 25, 1960 at Contemporary Records Studio, Los Angeles (S1, S3, S4). Sources do not allocate individual tracks to one or the other date, so per-track session_date is null and recording_sites carries one entry per documented date. S2 gives the recorded span as 'November 23-25, 1960'; S1 and S4 give November 23 and November 25 explicitly. Release: recorded 1960, released 1963 on Contemporary M3607/S7607 (S2, S4) — AllMusic dates the album 1960 and iTunes lists 1960, Wikipedia and Discogs give 1963; the album year used here is 1960 (recording year). Bonus track: 'Five Points' appears on the CD reissues (OJC OJCCD-387-2, S3; AllMusic 8-track listing, S1) and not on the original LP. All four musicians are listed for the album by every source; per-track assignments are not itemized beyond the quartet, so track_assignments_complete is false. Production: Lester Koenig producer (S1, S2, S4) and Roy DuNann engineer (S1, S4). Style: AllMusic styles Cool, Hard Bop, Post-Bop, West Coast Jazz (S1); Discogs style Post Bop, Cool Jazz (S4); style_primary cool-jazz follows the West Coast lineage and Art Pepper Meets the Rhythm Section (1957) in this canon, with post-bop as a style tag."
+  },
+  "ballot": {
+    "album": "Art Pepper — Intensity (1960)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "Pepper's last studio album before his long absence captures a revealing transition from West Coast lyricism toward the fiercer improvisation of his comeback years. Scott Yanow identifies the emerging influence of Coltrane and Ornette Coleman (S1), while Richard Hadlock independently describes Pepper's growing freedom in 1960 (S2). Seven familiar standards, a cohesive quartet and Roy DuNann's engineering make that transformation unusually accessible to a new listener (S1, S3, S4). Alongside Art Pepper Meets the Rhythm Section, it could give the canon a compelling account of Pepper's development rather than a single portrait.",
+    "case_against": "The four-star-or-better reception reported in S2 establishes critical esteem, but the print reviews are unverified at source and the dossier supplies neither core-collection recognition nor evidence of influence on subsequent musicians. Smack Up, recorded a month earlier and featuring Ornette Coleman's 'Tears Inside,' arguably documents Pepper's engagement with the emerging avant-garde more directly, while Art Pepper + Eleven makes a stronger claim as a defining West Coast statement. The original LP's seven standards and comparatively modest personnel network leave the canonical case resting largely on the significance of Pepper's evolving improvisational voice.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John compare Intensity with Smack Up before deciding which record most convincingly illuminates Pepper's 1960 stylistic turn.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

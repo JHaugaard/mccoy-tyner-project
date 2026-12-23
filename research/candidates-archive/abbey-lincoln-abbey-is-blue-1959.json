@@ -1,0 +1,699 @@
+{
+  "id": "abbey-lincoln-abbey-is-blue-1959",
+  "artist": "Abbey Lincoln",
+  "album": "Abbey Is Blue",
+  "year": 1959,
+  "label": "Riverside Records",
+  "style_primary": "hard-bop",
+  "rationale": "Abbey Lincoln's fourth album and her last for Riverside before the Max Roach era, recorded across four 1959 Reeves Sound Studios sessions and released as RLP 12-308. It is the record where the standards singer turns toward the Civil Rights-era material that would define her — the first vocal version of 'Afro Blue', Oscar Brown Jr.'s 'Brother, Where Are You?' and 'Long as You're Living' — sung over two explicit ensemble settings: the Max Roach quintet with Stanley and Tommy Turrentine, Julian Priester, Cedar Walton and Bobby Boswell, and the Kenny Dorham/Wynton Kelly/Sam Jones/Philly Joe Jones group with Les Spann. Reception recorded on the Wikipedia album article: AllMusic 4.5 stars (Scott Yanow, 'a very memorable set'), AllAboutJazz 4.5 stars ('a breakthrough performance in jazz singing'), DownBeat 4 stars, Penguin Guide to Jazz Recordings 3.5 stars, Rolling Stone Jazz Record Guide 4 stars, PopMatters 8/10. Session gravity is high: the Max Roach quintet tracks are the same personnel as Roach's contemporaneous Mercury work with Lincoln, and the album bridges the vocal-jazz tradition of Billie Holiday (already in the canon) with the hard-bop/modal scene around Roach's Freedom Now Suite.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Abbey Lincoln: Abbey Is Blue — AllMusic album page including full Credits tab (styles, recording location, review, producer/engineer credits)",
+      "type": "overview",
+      "url": "https://www.allmusic.com/album/abbey-is-blue-mw0000649616"
+    },
+    "S2": {
+      "title": "Abbey Is Blue — Wikipedia album article (track list, personnel by track, reception ratings: AllMusic 4.5, AllAboutJazz 4.5, DownBeat 4, Penguin Guide 3.5, Rolling Stone Jazz Record Guide 4, PopMatters 8/10)",
+      "type": "encyclopedic",
+      "url": "https://en.wikipedia.org/wiki/Abbey_Is_Blue"
+    },
+    "S3": {
+      "title": "Abbey Lincoln Discography — jazzdiscography.com sessionography (four 1959 Reeves Sound Studios sessions, dates, personnel per session)",
+      "type": "sessionography",
+      "url": "https://jazzdiscography.com/Artists/Lincoln/al-disc.php"
+    },
+    "S4": {
+      "title": "Abbey Lincoln – Abbey Is Blue — Discogs release 2570410 (tracklist sides and durations, per-track credits, producer and engineer)",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/2570410-Abbey-Lincoln-Abbey-Is-Blue"
+    },
+    "S5": {
+      "title": "iTunes Search API — Abbey Lincoln 'Abbey Is Blue' album lookup (apple_album_id 1567145558)",
+      "type": "identifier",
+      "url": "https://itunes.apple.com/search?term=Abbey+Lincoln+Abbey+Is+Blue&entity=album&limit=10"
+    },
+    "S6": {
+      "title": "MusicBrainz release group — Abbey Is Blue by Abbey Lincoln (2fa972a2-9165-3423-9ab1-38ed7b07e807, first release 1959)",
+      "type": "identifier",
+      "url": "https://musicbrainz.org/release-group/2fa972a2-9165-3423-9ab1-38ed7b07e807"
+    },
+    "S7": {
+      "title": "Cover Art Archive — Abbey Is Blue release group front cover",
+      "type": "cover-art",
+      "url": "https://coverartarchive.org/release-group/2fa972a2-9165-3423-9ab1-38ed7b07e807/front"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1959-03-25",
+      "1959-03-26",
+      "1959-05-12",
+      "1959-11"
+    ],
+    "multi_session": true,
+    "studio": "Reeves Sound Studios, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1959-03-25",
+        "site_raw": "Reeves Sound Studios, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-03-26",
+        "site_raw": "Reeves Sound Studios, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-05-12",
+        "site_raw": "Reeves Sound Studios, New York City",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1959-11",
+        "site_raw": "Reeves Sound Studios, New York City (spring and fall 1959)",
+        "site_slug": "reeves-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Bill Grauer Jr. and Orrin Keepnews",
+    "engineer": "Jack Higgins",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Abbey Lincoln",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Kenny Dorham",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Lonely House",
+          "Thursday's Child",
+          "Come Sunday",
+          "Softly, As in a Morning Sunrise",
+          "Lost in the Stars"
+        ],
+        "session_dates": [
+          "1959-03-25",
+          "1959-03-26",
+          "1959-05-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 and S4 assign Dorham to tracks 2, 4, 7–9 (not 'Brother, Where Are You?'). S3's 1959-03-26 session lists Dorham and includes 'Brother, Where Are You?' with no per-track exception; the conflict is recorded on track 5."
+      },
+      {
+        "name": "Tommy Turrentine",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Afro Blue",
+          "Let Up",
+          "Laugh, Clown, Laugh",
+          "Long As You're Living"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also co-composer of 'Long As You're Living'."
+      },
+      {
+        "name": "Julian Priester",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Afro Blue",
+          "Let Up",
+          "Laugh, Clown, Laugh",
+          "Long As You're Living"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Also co-composer of 'Long As You're Living'."
+      },
+      {
+        "name": "Stanley Turrentine",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Afro Blue",
+          "Let Up",
+          "Laugh, Clown, Laugh",
+          "Long As You're Living"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Les Spann",
+        "instrument": "guitar",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Lonely House",
+          "Thursday's Child",
+          "Come Sunday",
+          "Softly, As in a Morning Sunrise",
+          "Lost in the Stars"
+        ],
+        "session_dates": [
+          "1959-03-25",
+          "1959-03-26",
+          "1959-05-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Doubling: plays flute on 'Brother, Where Are You?' (track 5), guitar on tracks 2, 4, 7–9 (S2, S4; S3 gives the same split)."
+      },
+      {
+        "name": "Wynton Kelly",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Lonely House",
+          "Thursday's Child"
+        ],
+        "session_dates": [
+          "1959-03-26",
+          "1959-05-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists Kelly on tracks 2, 4, 5; S4's per-track credits assign him only to A2 and A4 (not 'Brother, Where Are You?'); S3's 1959-03-26 session lists Kelly with no per-track exception. Conflict recorded on track 5."
+      },
+      {
+        "name": "Cedar Walton",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Let Up",
+          "Laugh, Clown, Laugh"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "S3 notes Walton on the second and third titles of the ca. November 1959 session only; no piano is credited on 'Afro Blue' or 'Long As You're Living'."
+      },
+      {
+        "name": "Phil Wright",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Come Sunday",
+          "Softly, As in a Morning Sunrise",
+          "Lost in the Stars"
+        ],
+        "session_dates": [
+          "1959-03-25"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Bobby Boswell",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Afro Blue",
+          "Let Up",
+          "Laugh, Clown, Laugh",
+          "Long As You're Living"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Bob Boswell"
+        ],
+        "notes": "Discogs credits him as 'Bob Boswell'; AllMusic and Wikipedia give 'Bobby Boswell'."
+      },
+      {
+        "name": "Sam Jones",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Lonely House",
+          "Thursday's Child",
+          "Brother, Where Are You?",
+          "Come Sunday",
+          "Softly, As in a Morning Sunrise",
+          "Lost in the Stars"
+        ],
+        "session_dates": [
+          "1959-03-25",
+          "1959-03-26",
+          "1959-05-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Philly Joe Jones",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Lonely House",
+          "Thursday's Child",
+          "Brother, Where Are You?",
+          "Come Sunday",
+          "Softly, As in a Morning Sunrise",
+          "Lost in the Stars"
+        ],
+        "session_dates": [
+          "1959-03-25",
+          "1959-03-26",
+          "1959-05-12"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Max Roach",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Afro Blue",
+          "Let Up",
+          "Laugh, Clown, Laugh",
+          "Long As You're Living"
+        ],
+        "session_dates": [
+          "1959-11"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Roach's regular quintet of the period backs Lincoln on these four titles (S1 review)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Afro Blue",
+        "track_number": 1,
+        "side": "A",
+        "duration": "3:25",
+        "session_date": "1959-11",
+        "composers": [
+          "Mongo Santamaria",
+          "Oscar Brown Jr."
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Tommy Turrentine",
+          "Julian Priester",
+          "Stanley Turrentine",
+          "Bobby Boswell",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Lonely House",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:33",
+        "session_date": "1959-05-12",
+        "composers": [
+          "Kurt Weill",
+          "Langston Hughes"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Kenny Dorham",
+          "Les Spann",
+          "Wynton Kelly",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Let Up",
+        "track_number": 3,
+        "side": "A",
+        "duration": "5:19",
+        "session_date": "1959-11",
+        "composers": [
+          "Abbey Lincoln"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Tommy Turrentine",
+          "Julian Priester",
+          "Stanley Turrentine",
+          "Cedar Walton",
+          "Bobby Boswell",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Thursday's Child",
+        "track_number": 4,
+        "side": "A",
+        "duration": "3:34",
+        "session_date": "1959-03-26",
+        "composers": [
+          "Elisse Boyd",
+          "Murray Grand"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Kenny Dorham",
+          "Les Spann",
+          "Wynton Kelly",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Brother, Where Are You?",
+        "track_number": 5,
+        "side": "A",
+        "duration": "3:05",
+        "session_date": "1959-03-26",
+        "composers": [
+          "Oscar Brown Jr."
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Les Spann",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Laugh, Clown, Laugh",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:17",
+        "session_date": "1959-11",
+        "composers": [
+          "Ted Fio Rito",
+          "Sam M. Lewis",
+          "Joe Young"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Tommy Turrentine",
+          "Julian Priester",
+          "Stanley Turrentine",
+          "Cedar Walton",
+          "Bobby Boswell",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Come Sunday",
+        "track_number": 7,
+        "side": "B",
+        "duration": "5:07",
+        "session_date": "1959-03-25",
+        "composers": [
+          "Duke Ellington"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Kenny Dorham",
+          "Les Spann",
+          "Phil Wright",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Softly, As in a Morning Sunrise",
+        "track_number": 8,
+        "side": "B",
+        "duration": "2:41",
+        "session_date": "1959-03-25",
+        "composers": [
+          "Oscar Hammerstein II",
+          "Sigmund Romberg"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Kenny Dorham",
+          "Les Spann",
+          "Phil Wright",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Lost in the Stars",
+        "track_number": 9,
+        "side": "B",
+        "duration": "4:06",
+        "session_date": "1959-03-25",
+        "composers": [
+          "Kurt Weill",
+          "Maxwell Anderson"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Kenny Dorham",
+          "Les Spann",
+          "Phil Wright",
+          "Sam Jones",
+          "Philly Joe Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Long As You're Living",
+        "track_number": 10,
+        "side": "B",
+        "duration": "2:31",
+        "session_date": "1959-11",
+        "composers": [
+          "Oscar Brown Jr.",
+          "Julian Priester",
+          "Tommy Turrentine"
+        ],
+        "personnel": [
+          "Abbey Lincoln",
+          "Tommy Turrentine",
+          "Julian Priester",
+          "Stanley Turrentine",
+          "Bobby Boswell",
+          "Max Roach"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "2fa972a2-9165-3423-9ab1-38ed7b07e807",
+    "apple_album_id": "1567145558",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/2fa972a2-9165-3423-9ab1-38ed7b07e807/front",
+        "is_original_cover": true,
+        "epistemic": "obs",
+        "notes": ""
+      }
+    ],
+    "notes": "Four 1959 sessions at Reeves Sound Studios, New York: March 25 (tracks 7–9), March 26 (tracks 4–5), May 12 (track 2), and ca. November 1959 (tracks 1, 3, 6, 10 — the Max Roach quintet; the original liner notes say only 'Spring and Fall, 1959' and jazzdisco.org gives the year 1959 without a month, so the session_date 1959-11 is the jazzdiscography.com 'ca. November 1959' best date). Engineered by Jack Higgins per AllMusic credits and Discogs; produced by Bill Grauer Jr. and Orrin Keepnews. SOURCE CONFLICT (track 5, 'Brother, Where Are You?'): Discogs per-track credits and the Wikipedia personnel list omit Kenny Dorham and Wynton Kelly from this title (guitar/flute by Les Spann, Sam Jones, Philly Joe Jones, Lincoln only), while jazzdiscography.com's March 26 session lists Dorham and Kelly with no per-track exception. The personnel entries follow Discogs/Wikipedia; the conflict is marked on track 5 (epistemic unk) and track_assignments_complete is false. AllMusic's review text says Dorham, Kelly, Spann, Jones and Philly Joe Jones play on 'seven of the ten numbers', which does not resolve track 5 cleanly. Two unissued titles from the March 26 session ('Hum Drum Blues', 'I'll Drown In My Own Tears') are not part of the album. Release year: Wikipedia and AllMusic give 1959; the mono RLP 12-308 first pressing is dated 1960 by Discogs while stereo RLP 1153 is dated 1959."
+  },
+  "ballot": {
+    "album": "Abbey Lincoln — Abbey Is Blue (1959)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Abbey Is Blue captures Lincoln finding her mature voice: her own “Let Up,” Oscar Brown Jr.’s “Brother, Where Are You?” and an early vocal reading of “Afro Blue” trace the path from the Billie Holiday tradition toward We Insist! and Straight Ahead. The session gravity is exceptional, with Max Roach’s working quintet on four tracks and a second ensemble drawing on Kenny Dorham, Wynton Kelly, Sam Jones and Philly Joe Jones (S3, S4). The contrast between the rhythmic urgency of “Afro Blue” and the stark intimacy of “Lonely House” makes this an unusually accessible introduction to vocal jazz within the hard-bop tradition. AllMusic awards 4.5 stars (S1), and AllAboutJazz calls it “a breakthrough performance in jazz singing” (via S2).",
+    "case_against": "The strongest argument against is that Straight Ahead and Lincoln’s central performance on We Insist! realize more fully the artistic identity that Abbey Is Blue is still discovering. Four sessions with two distinct ensembles give the album breadth but arguably less cohesion than those later statements. Favorable reviews do not establish canonical consensus: the Penguin Guide gives 3.5 stars, most reception evidence comes through a single aggregator (S2), and the dossier supplies no independent essentials-list placements or musician citations. The claimed first vocal recording of “Afro Blue” also lacks explicit supporting evidence, and the personnel dispute on “Brother, Where Are You?” remains unresolved (S2–S4).",
+    "disagreement": "Both references agree on contested and find no scope boundary. One favors consider because the album is transitional rather than definitive; the other favors strong because its musical accessibility, session gravity and distinctive place in Lincoln’s development give it independent discovery value.",
+    "recommendation": "The council proposes that John give Abbey Is Blue strong consideration alongside Straight Ahead and We Insist!, judging whether hearing Lincoln’s transformation unfold offers something those more definitive statements cannot.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.5[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
