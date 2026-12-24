@@ -1,0 +1,433 @@
+{
+  "id": "miles-davis-live-at-the-plugged-nickel-1965",
+  "artist": "Miles Davis",
+  "album": "Live at the Plugged Nickel",
+  "year": 1965,
+  "label": "Columbia",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "hard-bop",
+    "modal-jazz"
+  ],
+  "rationale": "The Second Great Quintet (Davis / Shorter / Hancock / Carter / Tony Williams) recorded live at Chicago's Plugged Nickel club on December 22-23, 1965, during a two-week holiday engagement (S2, S3, S4). Columbia recorded all seven sets over the two nights; the first issue appeared as At Plugged Nickel, Chicago, Vol. 1 and Vol. 2 on CBS/Sony in Japan in 1976 and was released worldwide by Columbia in 1982 as the double LP Live at the Plugged Nickel (Contemporary Masters Series, C2 38266); the full recordings came only with the 1995 box The Complete Live at the Plugged Nickel 1965 (S2, S3, S4, S5). The stand is the canonical document of the quintet's 'anti-music' reinvention: on the flight to Chicago Tony Williams proposed playing against expectation, and the band agreed not to tell Davis (S4). Hancock recalls the band stretching tempos and forms to the verge of unrecognizability, and Shorter describes the freedom ('this is what freedom means') the group found in those sets (S4). Contemporary witness Jodie Christian (AACM founder) was in the audience and recalled a band that 'played both free-form and conventional' (S2), and Dave Douglas has cited Shorter's solo on 'On Green Dolphin Street' among his essential improvisations (JazzTimes, cited in S2). AllMusic's Stephen Cook calls the double LP a live snapshot of the band 'at their peak' with Shorter 'stealing the spotlight' (S1). It sits directly beside the studio Second Great Quintet records already in the canon (E.S.P. 1965, Miles Smiles 1966, Sorcerer 1967, Nefertiti 1967) and is the live counterpart to that arc. Style tags: Wikipedia files it under post-bop / hard bop / modal jazz (S2); AllMusic lists bop, cool, hard bop, post-bop, modal and jazz-funk among many cross-listed styles (S1). Note the export applies the recording year (1965) as the album year per the closing slate; the release history 1976 Japan / 1982 US / 1995 complete is recorded here.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "C2 38266",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Miles Davis, Live at the Plugged Nickel, 22-23 December 1965 (album page: release date 1982; styles Bop, Cool, Fusion, Hard Bop, Jazz-Funk, Jazz-Rock, Post-Bop, Modal Music, Jazz Instrument, Trumpet Jazz; credits Miles Davis trumpet, Wayne Shorter tenor sax, Herbie Hancock piano, Ron Carter bass, Tony Williams drums; review by Stephen Cook; 9-track listing 'Walkin'', 'Agitation', 'On Green Dolphin Street', 'So What', 'The Theme', ''Round About Midnight', 'Stella by Starlight', 'All Blues', 'Yesterdays'; additional releases: 1976 Japan LP CBS Records 88606, 2012 LP Klimt MJJ 349CLP; no engineer credit listed)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/live-at-the-plugged-nickel-22-23-december-1965-mw0000867334"
+    },
+    "S2": {
+      "title": "Wikipedia - Live at the Plugged Nickel (article: recorded December 22-23, 1965 at the Plugged Nickel, Chicago; released 1976 Japan CBS/Sony and 1982 worldwide Columbia Contemporary Masters Series; producer Teo Macero; length 100:58; full track listing for Vol. 1 and Vol. 2 with writers and durations; personnel: Miles Davis trumpet, Wayne Shorter tenor saxophone, Herbie Hancock piano, Ron Carter double bass, Tony Williams drums; genres post-bop, hard bop, modal jazz; audience recollection of Jodie Christian and Dave Douglas quote from JazzTimes)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Live_at_the_Plugged_Nickel"
+    },
+    "S3": {
+      "title": "Peter Losin, Miles Ahead - At the Plugged Nickel (Columbia C2 38266) (discography entry: 9 tracks with per-track recording dates - Record 1 tracks 1-5 all December 23, 1965; Record 2 track 1 'Round Midnight December 22, 1965, tracks 2-4 December 23, 1965; durations; personnel for both December 22 and December 23 sessions: Miles Davis tpt, Wayne Shorter ts, Herbie Hancock p, Ron Carter b, Tony Williams d)",
+      "type": "discography",
+      "url": "https://www.plosin.com/MilesAhead/Disco.aspx?id=Plug-2LP"
+    },
+    "S4": {
+      "title": "Wikipedia - The Complete Live at the Plugged Nickel 1965 (article: recorded December 22-23, 1965 at the Plugged Nickel nightclub, Chicago; two-week engagement December 21 to January 2; background on the 'anti-music' decision by Williams, Hancock, Carter and Shorter; genres post-bop, hard bop, modal jazz; earlier issues At Plugged Nickel, Chicago Vol. 1 and Vol. 2 (Japan) rereleased as Live at the Plugged Nickel by Columbia)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/The_Complete_Live_at_the_Plugged_Nickel_1965"
+    },
+    "S5": {
+      "title": "iTunes Search API - Miles Davis (results: 'At Plugged Nickel, Chicago (Live)', collectionId 833070903, 10 tracks, Columbia, releaseDate 1976-01-01, USA; 'The Complete Live At the Plugged Nickel (1965)', collectionId 833078096, 39 tracks, releaseDate 1965-12-23)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Miles+Davis+Live+at+the+Plugged+Nickel&entity=album"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1965-12-22",
+      "1965-12-23"
+    ],
+    "multi_session": true,
+    "studio": "Plugged Nickel, Chicago, IL",
+    "recording_sites": [
+      {
+        "session_date": "1965-12-22",
+        "site_raw": "Plugged Nickel, Chicago",
+        "site_slug": null,
+        "site_new": {
+          "name": "Plugged Nickel",
+          "city": "Chicago, IL",
+          "kind": "club",
+          "address": "1321 N. Wells Street",
+          "lat": 41.90638,
+          "lon": -87.63405,
+          "location_epistemic": "obs",
+          "location_source": "https://www.plosin.com/milesAhead/PluggedNickel.aspx | coords: OSM Nominatim: 1321 N. Wells Street, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1965-12-23",
+        "site_raw": "Plugged Nickel, Chicago",
+        "site_slug": null,
+        "site_new": {
+          "name": "Plugged Nickel",
+          "city": "Chicago, IL",
+          "kind": "club",
+          "address": "1321 N. Wells Street",
+          "lat": 41.90638,
+          "lon": -87.63405,
+          "location_epistemic": "obs",
+          "location_source": "https://www.plosin.com/milesAhead/PluggedNickel.aspx | coords: OSM Nominatim: 1321 N. Wells Street, Chicago, IL — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      }
+    ],
+    "producer": "Teo Macero",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Miles Davis",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader."
+      },
+      {
+        "name": "Wayne Shorter",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "AllMusic credits print 'Sax (Tenor)'."
+      },
+      {
+        "name": "Herbie Hancock",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Ron Carter",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass."
+      },
+      {
+        "name": "Tony Williams",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Walkin'",
+        "track_number": 1,
+        "side": null,
+        "duration": "11:03",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Richard Carpenter"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Agitation",
+        "track_number": 2,
+        "side": null,
+        "duration": "10:50",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "On Green Dolphin Street",
+        "track_number": 3,
+        "side": null,
+        "duration": "11:14",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Bronisław Kaper",
+          "Ned Washington"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "So What",
+        "track_number": 4,
+        "side": null,
+        "duration": "13:38",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "The Theme",
+        "track_number": 5,
+        "side": null,
+        "duration": "0:17",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "'Round Midnight",
+        "track_number": 6,
+        "side": null,
+        "duration": "8:40",
+        "session_date": "1965-12-22",
+        "composers": [
+          "Thelonious Monk",
+          "Cootie Williams",
+          "Bernie Hanighen"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Stella by Starlight",
+        "track_number": 7,
+        "side": null,
+        "duration": "13:16",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Victor Young",
+          "Ned Washington"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "All Blues",
+        "track_number": 8,
+        "side": null,
+        "duration": "12:00",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Yesterdays/The Theme",
+        "track_number": 9,
+        "side": null,
+        "duration": "10:00",
+        "session_date": "1965-12-23",
+        "composers": [
+          "Jerome Kern",
+          "Otto Harbach",
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Miles Davis",
+          "Wayne Shorter",
+          "Herbie Hancock",
+          "Ron Carter",
+          "Tony Williams"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "833070903",
+    "cover_art": [],
+    "notes": "Two-night live engagement: December 22-23, 1965 at the Plugged Nickel (1321 N. Wells Street, Chicago, Old Town), during a December 21-January 2 booking (S4; venue address per Losin's Miles Ahead, https://www.plosin.com/milesAhead/PluggedNickel.aspx). Recording year 1965 per the closing slate; the double LP described here is the 1982 Columbia C2 38266 worldwide issue (1976 Japan CBS/Sony 88606 was the earlier two-volume release), and the complete seven sets appeared only on the 1995 box The Complete Live at the Plugged Nickel 1965 (S1, S2, S4). Track-level session dates follow Losin (S3): only 'Round Midnight is from December 22; the other eight tracks are from December 23. The source print side-less 'Record 1' (tracks 1-5) / 'Record 2' (tracks 6-9) grouping, so `side` is null. Wikipedia gives the last track as 20:00; Losin gives 10:00 (edited) and a 90:58 Davis-present total - the Losin figure is used and the conflict noted. Engineer not documented in the sources consulted (AllMusic's credits list none; Wikipedia names only Teo Macero as producer) - engineer left null rather than guessed. Apple album id 833070903 is the Apple edition of the same programme ('At Plugged Nickel, Chicago (Live)', 10 tracks, 1976); the 39-track Complete box is 833078096. MusicBrainz lookup returned HTTP 503 at gather time; MBID left null. A new canonical place (plugged-nickel) is proposed with street-level documentation."
+  },
+  "ballot": {
+    "album": "Miles Davis — Live at the Plugged Nickel (1965)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "consensus_core",
+    "priority": "strong",
+    "case_for": "The definitive live counterpart to the Second Great Quintet's studio arc from E.S.P. through Nefertiti, this recording reveals what those albums cannot: Davis, Shorter, Hancock, Carter and Williams dismantling familiar repertoire from within. Williams's reported 'anti-music' pact (S4) crystallizes a defining post-bop innovation — stretching tempo, harmony and form toward freedom without abandoning the underlying tune. Dave Douglas's citation of Shorter's 'On Green Dolphin Street' solo as an essential improvisation (JazzTimes via S2) demonstrates its continuing musical relevance, while AllMusic's Stephen Cook calls the double LP a snapshot of the band 'at their peak' (S1).",
+    "case_against": "The strongest objection is that the reputation of the Plugged Nickel recordings may belong principally to the complete seven-set document rather than this edited 1982 double LP, which draws eight of its nine tracks from December 23 alone (S3). The delayed releases in 1976 and 1982 (S2, S4) mean the album itself could not have influenced late-1960s jazz contemporaneously. Independent canon-list evidence for this particular edition is thin, and the deliberately destabilized performances may reward listeners who already know the repertoire more than newcomers encountering the quintet cold.",
+    "disagreement": "Both references agree on consensus_core, strong priority and unambiguous scope. They differ on discovery value: one considers the uneven trumpet playing and deliberate subversion a difficult introduction compared with Miles Smiles, while the other finds the transformation of familiar standards more immediately engaging than the later studio albums.",
+    "recommendation": "The council proposes that John give the 1982 Columbia double LP strong consideration as the quintet's essential live counterpart, while verifying the edition metadata and distinguishing its critical standing from that of the complete box.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

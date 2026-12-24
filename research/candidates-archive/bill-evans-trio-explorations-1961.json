@@ -1,0 +1,341 @@
+{
+  "id": "bill-evans-trio-explorations-1961",
+  "artist": "Bill Evans Trio",
+  "album": "Explorations",
+  "year": 1961,
+  "label": "Riverside",
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz",
+    "post-bop"
+  ],
+  "rationale": "Recorded February 2, 1961 at Bell Sound Studios in New York, Explorations is the second and final studio album by Bill Evans's classic trio with Scott LaFaro and Paul Motian, and the studio bridge between Portrait in Jazz (1959) and the June 1961 Village Vanguard dates (Sunday at the Village Vanguard, Waltz for Debby) already in the canon (S2). Wikipedia describes it as the record that 'brilliantly illustrates [Evans's] innovative concept of simultaneous improvisation' (S2), a claim the trio's biographers and AllMusic's Thom Jurek echo — Jurek calls it 'an extraordinary example of the reach and breadth of this trio at its peak' (S1, S2). It won the Billboard Jazz Critics Best Piano LP poll for 1961 (S2). The programme of eight tunes (five standards plus three modern compositions: John Carisi's 'Israel', Miles Davis's 'Nardis', Earl Zindars's 'Elsa') contains no Evans originals; 'Elsa', 'Nardis' and 'Haunted Heart' became Evans staples (S2, S1). Receipts: Wikipedia's ratings block lists AllMusic 4.5/5, The Penguin Guide to Jazz 4/5, The Rolling Stone Jazz Record Guide 5/5, Encyclopedia of Popular Music 4/5 (S2). The session was tense — LaFaro was unhappy about Evans's addiction and played a borrowed bass (S2) — but the record is a cornerstone of the interactive piano-trio language already represented in the canon by the two Village Vanguard albums. Style: AllMusic files it under Modal Music, Post-Bop, Jazz Instrument, Piano Jazz (S1); consistent with the canon's Bill Evans entries (Portrait in Jazz, Waltz for Debby, Sunday at the Village Vanguard use modal-jazz).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "RLP 351",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Bill Evans / Bill Evans Trio, Explorations (album page: release date February 2, 1961; duration 51:16; styles Modal Music, Post-Bop, Jazz Instrument, Piano Jazz; recording date February 2, 1961; recording location Bell Sound Studios, New York Ci; review by Thom Jurek; Credits tab: Bill Evans piano / primary artist, Scott LaFaro bass, Paul Motian drums, Bill Stoddard engineer, Orrin Keepnews producer / liner notes, Ken Deardoff cover design, Steve Schapiro photography, plus composer credits and 'The Boy Next Door' as bonus track)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/explorations-mw0000191775"
+    },
+    "S2": {
+      "title": "Wikipedia - Explorations (Bill Evans album) (article: released March 1961, Riverside; recorded February 2, 1961, Bell Sound Studios, New York City; producer Orrin Keepnews; length 39:48 original LP; genre jazz; track listing with side, writers and durations - Israel 6:12, Haunted Heart 3:28, Beautiful Love [Take 2] 5:04, Elsa 5:10, Nardis 5:49, How Deep Is the Ocean? 3:31, I Wish I Knew 4:39, Sweet and Lovely 5:52; 1987 OJC reissue adds Beautiful Love (take 1) and The Boy Next Door; 2011 CD adds takes of How Deep Is the Ocean? and I Wish I Knew; personnel Bill Evans piano, Scott LaFaro bass, Paul Motian drums; additional personnel Orrin Keepnews producer, Bill Stoddard engineer, Jack Matthews mastering engineer; won Billboard Jazz Critics Best Piano LP poll 1961; ratings AllMusic 4.5/5, Penguin 4/5, Rolling Stone Jazz Record Guide 5/5, Encyclopedia of Popular Music 4/5)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Explorations_(Bill_Evans_album)"
+    },
+    "S3": {
+      "title": "JazzDiscography.com (jazzdisco.org) Bill Evans Discography - session 'Bill Evans Trio', Bell Sound Studios, NYC, February 2, 1961: Bill Evans piano; Scott La Faro bass; Paul Motian drums; Israel, Haunted Heart, Beautiful Love (take 2), Elsa, Nardis, How Deep Is The Ocean?, I Wish I Knew, Sweet And Lovely, plus Beautiful Love (take 1) and The Boy Next Door; Riverside RLP 351 / RLP 9351 Bill Evans Trio - Explorations 1961; OJC-037 1982, OJCCD-037-2 1987; Riverside R-45462 'Elsa / How Deep Is The Ocean?' single 1961",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/bill-evans/discography/"
+    },
+    "S4": {
+      "title": "iTunes Search API - Bill Evans Explorations (results: 'Explorations (Remastered)', collectionId 1440794254, 10 tracks, Fantasy, releaseDate 1987-01-01, USA; 'Explorations (Original Jazz Classics Remasters)', collectionId 1443217826, 13 tracks, Concord, 2011)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Bill+Evans+Explorations&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz / Cover Art Archive - release-group f1405811-162d-3c75-b3ca-c9992cf1b39b 'Explorations' by Bill Evans Trio (Album, first release 1961, tags jazz / modal / instrumental jazz); Cover Art Archive front image for release 03a16344-efb3-48f8-baa6-2ec53cb53782",
+      "type": "database",
+      "url": "https://musicbrainz.org/release-group/f1405811-162d-3c75-b3ca-c9992cf1b39b"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-02-02"
+    ],
+    "multi_session": false,
+    "studio": "Bell Sound Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1961-02-02",
+        "site_raw": "Bell Sound Studios, NYC",
+        "site_slug": "bell-sound-studios",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Orrin Keepnews",
+    "engineer": "Bill Stoddard",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Bill Evans",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader."
+      },
+      {
+        "name": "Scott LaFaro",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [
+          "Scott La Faro"
+        ],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass. jazzdisco prints 'Scott La Faro'. Wikipedia notes he played a borrowed instrument at this session."
+      },
+      {
+        "name": "Paul Motian",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Israel",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:12",
+        "session_date": "1961-02-02",
+        "composers": [
+          "John Carisi"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Haunted Heart",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:28",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Arthur Schwartz",
+          "Howard Dietz"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Beautiful Love",
+        "track_number": 3,
+        "side": "A",
+        "duration": "5:04",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Wayne King",
+          "Egbert Van Alstyne",
+          "Victor Young"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": true,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Elsa",
+        "track_number": 4,
+        "side": "A",
+        "duration": "5:10",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Earl Zindars"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Nardis",
+        "track_number": 5,
+        "side": "B",
+        "duration": "5:49",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Miles Davis"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "How Deep Is the Ocean?",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:31",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Irving Berlin"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "I Wish I Knew",
+        "track_number": 7,
+        "side": "B",
+        "duration": "4:39",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Harry Warren",
+          "Mack Gordon"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Sweet and Lovely",
+        "track_number": 8,
+        "side": "B",
+        "duration": "5:52",
+        "session_date": "1961-02-02",
+        "composers": [
+          "Gus Arnheim",
+          "Jules LeMare",
+          "Harry Tobias"
+        ],
+        "personnel": [
+          "Bill Evans",
+          "Scott LaFaro",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "f1405811-162d-3c75-b3ca-c9992cf1b39b",
+    "apple_album_id": "1440794254",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/03a16344-efb3-48f8-baa6-2ec53cb53782/10892707215.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for release-group f1405811-162d-3c75-b3ca-c9992cf1b39b via release 03a16344-...; pressing/originality not independently verified."
+      }
+    ],
+    "notes": "Single session: February 2, 1961, Bell Sound Studios, New York City (S2, S3, S1). Bell Sound Studios is the canonical place row bell-sound-studios. Reissue-only material not in the track array: the 1987 Original Jazz Classics CD added 'Beautiful Love (take 1)' and 'The Boy Next Door'; the 2011 CD added alternate takes of 'How Deep Is the Ocean?' and 'I Wish I Knew' (S2, S3). The LP's 'Beautiful Love' is take 2 (S2, S3), so alternate_take is flagged true on the original programme track. Composer credit conflict: Wikipedia credits 'Beautiful Love' to Wayne King, Egbert Van Alstyne and Victor Young (S2) while AllMusic adds Haven Gillespie and lists 'Johnny Carisi' for Israel (S1); the Wikipedia set is recorded and the AllMusic additions noted here. Durations follow Wikipedia's original-LP listing (S2); AllMusic's reissue page lists 06:11 for Israel against 6:12 (S1). The 8 title programme is the original Riverside LP (RLP 351, 1961); AllMusic's page covers a 10-track edition (51:16) and lists 'The Boy Next Door' as a bonus track. Producer Orrin Keepnews, engineer Bill Stoddard (S1, S2); Wikipedia also names Jack Matthews as mastering engineer on the reissue. Apple album id 1440794254 is the 10-track 'Explorations (Remastered)' edition (1987 Fantasy); the 2011 OJC Remasters edition is 1443217826."
+  },
+  "ballot": {
+    "album": "Bill Evans Trio — Explorations (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "consensus_core",
+    "priority": "strong",
+    "case_for": "The second and final studio album by Evans, Scott LaFaro and Paul Motian captures a defining innovation in piano-trio jazz: bass as an independent contrapuntal voice, drums shaping rather than merely marking time, and all three musicians improvising simultaneously (S1, S2). Between Portrait in Jazz and the Village Vanguard recordings, Explorations offers a particularly lucid studio demonstration of that language, from the lyrical intimacy of “Haunted Heart” and “Elsa” to the rhythmic interplay of “Israel” and “Nardis.” The 1961 Billboard Jazz Critics Best Piano LP poll victory and five-star Rolling Stone Jazz Record Guide assessment reinforce AllMusic's Thom Jurek, who calls it “an extraordinary example of the reach and breadth of this trio at its peak” (S1, S2).",
+    "case_against": "Portrait in Jazz introduced the trio's revolutionary language, and the Village Vanguard albums remain its most celebrated realization; Explorations may deepen that story without supplying an indispensable chapter. Its eight-track programme contains no Evans originals, making its distinctive contribution almost entirely interpretive (S2). The evidence for independent critical consensus is also thinner than the five-source dossier suggests: most ratings come through Wikipedia's compilation, S3–S5 are discographical or catalogue sources, and no direct canon-list citation, Penguin Core Collection designation or musician testimony is supplied.",
+    "disagreement": "Both references agree on tier, priority and scope, but differ on the weight of the Penguin rating: one questions whether the reported 4/5 should be 4/4 under Penguin's traditional scale, while the other treats it as evidence of slightly less than overwhelming acclaim.",
+    "recommendation": "The council proposes that John give Explorations strong priority as the definitive mature studio document of the Evans–LaFaro–Motian trio, while reserving must-have status for the Village Vanguard recordings.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

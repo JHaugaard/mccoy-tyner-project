@@ -1,0 +1,296 @@
+{
+  "id": "cedar-walton-eastern-rebellion-1975",
+  "artist": "Cedar Walton",
+  "album": "Eastern Rebellion",
+  "year": 1975,
+  "label": "Timeless",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "post-bop"
+  ],
+  "rationale": "The self-titled debut of Eastern Rebellion — Cedar Walton's cooperative with Sam Jones and Billy Higgins, here a quartet with George Coleman — recorded December 10, 1975 at C.I. Recording Studio, New York and released in 1976 as the first album on the Dutch Timeless label (SJP 101) (S2, S3, S4). It is the founding document of what became one of the most durable working rhythm sections of the 1970s and 80s: Walton, Jones and Higgins, heard on five long straight-ahead originals and standards — Walton's 'Bolivia' (Walton's most famous composition, per AllMusic's Scott Yanow), Coltrane's 'Naima', Coleman's '5/4 Thing', Jones's 'Bittersweet' and Walton's 'Mode for Joe' (S1, S2, S4). Reception is strong for a self-led date: AllMusic rates it 4.5 stars, calling it 'a classic set featuring four giants of the modern mainstream' and 'A gem' (S1, S2), and The Penguin Guide to Jazz described it as 'one of the pianist's finest albums' (4 stars) (S2). AllMusic files it under Hard Bop, Jazz Instrument and Piano Jazz (S1). Continuity check for a 1973+ arrival: the record extends the 1960s hard-bop / post-bop lineage directly — three of the four men were on Blue Note and Prestige dates of the 1950s-60s (Walton with the Jazz Messengers, Jones with Adderley and Miles, Higgins with the Jazz Messengers and Ornette Coleman), and the repertoire ('Naima') reaches back to the canon's centre; nothing about the record founds a new idiom. The date sits on the opened-gate side of 1972, so the boundary is flagged for John's ruling.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "SJP 101",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Eastern Rebellion (album page: recording date December 10, 1975; recording location CI Recording Studio, NY, NY; styles Hard Bop, Jazz Instrument, Piano Jazz; review by Scott Yanow calling it 'a classic set featuring four giants of the modern mainstream', 'an advanced straight-ahead set', 'A gem', praising 'Bolivia', '5/4 Thing' and 'Bittersweet'; credits Cedar Walton, George Coleman, Sam Jones, Billy Higgins)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/eastern-rebellion-vol-1-mw0000652875"
+    },
+    "S2": {
+      "title": "Wikipedia - Eastern Rebellion (article: recorded December 10, 1975, C.I. Recording Studio, New York City; released 1976 on Timeless SJP 101; producer Cedar Walton; first release on the Dutch Timeless label; track listing with durations and composers; personnel Cedar Walton piano, George Coleman tenor saxophone, Sam Jones bass, Billy Higgins drums; Reception: AllMusic 4.5 stars, The Penguin Guide to Jazz 4 stars 'one of the pianist's finest albums')",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Rebellion"
+    },
+    "S3": {
+      "title": "jazzdisco.org - Cedar Walton Discography, 1975: Eastern Rebellion (session entry: George Coleman tenor sax, Cedar Walton piano, Sam Jones bass, Billy Higgins drums; CI Recording, NYC, December 10, 1975; tracks Bolivia, Naima, 5/4 Thing, Bittersweet, Mode For Joe; Timeless SJP 101 1976, US Timeless TI 306 1979)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/cedar-walton/discography/"
+    },
+    "S4": {
+      "title": "Michael Fitzgerald, Eastern Rebellion Leader Entry (jazzdiscography.com: Date December 10, 1975, Location C.I. Recording Studio, New York City, Label Timeless; George Coleman (ts), Cedar Walton (p), Sam Jones (b), Billy Higgins (d); sides a-01 Bolivia 10:10 (Walton), a-02 Naima 8:37 (Coltrane), b-01 5/4 Thing 7:53 (Coleman), b-02 Bittersuite [aka Bittersweet] 6:54 (Jones), b-03 Mode For Joe 7:51 (Walton); issues Timeless SJP 101, TI 306, CD SJP 101)",
+      "type": "discography",
+      "url": "https://jazzdiscography.com/Leaders/EasternRebellion-ldr.php"
+    },
+    "S5": {
+      "title": "wolf's kompaktkiste - cedar walton (collector discography of the Music On Vinyl reissue MOVLP2950: recording date Dec. 10, 1975, studio CI Recording Studio NYC; engineer Elvin Campbell; mixing 'Brother Dave'; producer Cedar Walton; executive producer Wim Wigt)",
+      "type": "discography",
+      "url": "https://kompaktkiste.de/cedarwalton.htm"
+    },
+    "S6": {
+      "title": "iTunes Search API - Cedar Walton, George Coleman, Sam Jones & Billy Higgins (result 'Eastern Rebellion', collectionId 291652381, 5 tracks, Timeless Records, releaseDate 1975-12-10, USA)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=Cedar+Walton+Eastern+Rebellion&entity=album"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1975-12-10"
+    ],
+    "multi_session": false,
+    "studio": "C.I. Recording Studio, New York, NY",
+    "recording_sites": [
+      {
+        "session_date": "1975-12-10",
+        "site_raw": "C.I. Recording Studio, New York City, NY",
+        "site_slug": null,
+        "site_new": {
+          "name": "C.I. Recording Studio",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": "110 West 57th Street",
+          "lat": 40.76441,
+          "lon": -73.97821,
+          "location_epistemic": "obs",
+          "location_source": "Billboard International Directory of Recording Studios 1974 (C I Recording, Inc., 110 West 57th Street, New York 10019) | coords: OSM Nominatim: 110 West 57th Street, New York, NY — geocoded from documented address"
+        },
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Cedar Walton",
+    "engineer": "Elvin Campbell",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Cedar Walton",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": "Leader, composer of 'Bolivia' and 'Mode for Joe', producer."
+      },
+      {
+        "name": "George Coleman",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": "Composer of '5/4 Thing'."
+      },
+      {
+        "name": "Sam Jones",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass. Composer of 'Bittersweet'."
+      },
+      {
+        "name": "Billy Higgins",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S6"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Bolivia",
+        "track_number": 1,
+        "side": "A",
+        "duration": "10:10",
+        "session_date": "1975-12-10",
+        "composers": [
+          "Cedar Walton"
+        ],
+        "personnel": [
+          "Cedar Walton",
+          "George Coleman",
+          "Sam Jones",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Naima",
+        "track_number": 2,
+        "side": "A",
+        "duration": "8:37",
+        "session_date": "1975-12-10",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "Cedar Walton",
+          "George Coleman",
+          "Sam Jones",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "5/4 Thing",
+        "track_number": 3,
+        "side": "B",
+        "duration": "7:53",
+        "session_date": "1975-12-10",
+        "composers": [
+          "George Coleman"
+        ],
+        "personnel": [
+          "Cedar Walton",
+          "George Coleman",
+          "Sam Jones",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Bittersweet",
+        "track_number": 4,
+        "side": "B",
+        "duration": "6:54",
+        "session_date": "1975-12-10",
+        "composers": [
+          "Sam Jones"
+        ],
+        "personnel": [
+          "Cedar Walton",
+          "George Coleman",
+          "Sam Jones",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Mode for Joe",
+        "track_number": 5,
+        "side": "B",
+        "duration": "7:51",
+        "session_date": "1975-12-10",
+        "composers": [
+          "Cedar Walton"
+        ],
+        "personnel": [
+          "Cedar Walton",
+          "George Coleman",
+          "Sam Jones",
+          "Billy Higgins"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "291652381",
+    "cover_art": [],
+    "notes": "Single session, December 10, 1975, at C.I. Recording Studio, New York City (S2, S3, S4, S5). Recording (1975) and release (1976, Timeless SJP 101) years differ; the album year is the recording year per the closing slate. Track 4 is spelled 'Bittersweet' on Wikipedia/AllMusic/jazzdisco and 'Bittersuite [aka Bittersweet]' in Fitzgerald's leader entry (S4); 'Bittersweet' is used. Engineer credit 'Elvin Campbell' comes from one collector discography describing the Music On Vinyl reissue sleeve (S5) and is uncorroborated by AllMusic/Wikipedia/jazzdisco; treat as single-source. Executive producer Wim Wigt per S5. A new canonical place (ci-recording-studio, 110 West 57th Street) is proposed; the address is documented in the Billboard International Directory of Recording Studios 1974. MusicBrainz lookup returned HTTP 503 at gather time; MBID left null."
+  },
+  "ballot": {
+    "album": "Cedar Walton — Eastern Rebellion (1975)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded December 10, 1975, released in 1976 (S2–S4). The 1973–1985 continuity test applies, but both references agree the album comfortably extends the 1960s acoustic hard-bop tradition. None of the opened genre gates applies."
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Eastern Rebellion's debut is a compelling candidate for Walton's definitive leader statement, bringing George Coleman, Sam Jones and Billy Higgins together around a repertoire anchored by “Bolivia,” which Scott Yanow identifies as Walton's most famous composition (S1–S4). Walton's return to “Mode for Joe,” which he wrote and played on Joe Henderson's 1966 Blue Note album, makes the continuity with the earlier canon unusually tangible. The immediate groove of “Bolivia” and rhythmic invention of Coleman's “5/4 Thing” make this a persuasive introduction to the vitality of acoustic post-bop in 1975. AllMusic awards 4.5 stars, while The Penguin Guide reportedly gives four and calls it “one of the pianist's finest albums” (S1, S2).",
+    "case_against": "Two enthusiastic reviews, one relayed secondhand through Wikipedia, do not establish independent canon-list consensus or documented influence on subsequent musicians (S1, S2). The album consolidates an established vocabulary more clearly than it changes one, and the enduring popularity of “Bolivia” does not by itself establish the influence of this particular recording. The group's debut should not be mistaken for the birth of the Walton–Jones–Higgins partnership, which had already recorded together, and the dossier does not establish why this date is indispensable among the period's acoustic mainstream records.",
+    "disagreement": "The first reference favors contested because continuity is settled and the real question is canonical weight; the second favors scope_call because John should explicitly decide whether exemplary post-1972 preservation constitutes sufficient extension of the tradition. They also differ on how confidently to credit this rhythm section with shaping the subsequent acoustic revival. Both assign strong priority.",
+    "recommendation": "The council proposes that John give this a strong-priority hearing as a potential defining Walton statement, judging whether the quartet's vitality and direct 1960s lineage outweigh the limited evidence of broader canonical influence.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "john-coltrane-soultrane-1958",
+  "artist": "John Coltrane",
+  "album": "Soultrane",
+  "year": 1958,
+  "label": "Prestige",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop"
+  ],
+  "rationale": "Recorded February 7, 1958 at Van Gelder Studio in Hackensack, three days after Coltrane's Columbia session for Miles Davis's Milestones, Soultrane is Coltrane's showcase record with the Red Garland Trio (Garland, Paul Chambers, Art Taylor) in its working Prestige configuration (S2, S1, S3). It is the album where critic Ira Gitler coined the phrase 'sheets of sound' in the liner notes (S2, S1), and its reworking of Irving Berlin's 'Russian Lullaby' is the notorious breakneck demonstration of that style, alongside the long ballad reading of Billy Eckstine's 'I Want to Talk About You' that Coltrane would revisit for the rest of his career (S2, S1). Every one of the five tunes is a standard or another writer's composition; the title comes from Tadd Dameron's 'Soultrane' on Mating Call (1956), though that tune is not on this LP (S2). Reception: Wikipedia's ratings block records 4.5/5 from AllMusic, 4.5 (four-and-a-half stars) from The Penguin Guide to Jazz, 5/5 from The Rolling Stone Jazz Record Guide, 4/5 from The Encyclopedia of Popular Music, and an A− from Tom Hull (S2); AllMusic's Lindsay Planer calls the session a sampler of Coltrane's performance facets and observes that the album has been under-attended because it sits between Lush Life and Blue Train (S1). It sits beside the Prestige-era Coltrane records already in the canon (Blue Train, Giant Steps, Coltrane Plays the Blues) and documents the exact working quartet that appears on the Garland trio records of the same weeks. Style: AllMusic files it under Hard Bop, Jazz Instrument, Saxophone Jazz (S1); Wikipedia lists hard bop (S2); MusicBrainz tags include hard bop (S6).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "catalog_number": "PRLP 7142",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - John Coltrane, Soultrane (album page: release date February 7, 1958; duration 39:56; styles Hard Bop, Jazz Instrument, Saxophone Jazz; recording date February 7, 1958; recording location Van Gelder Studios, Hackensack, NJ; review by Lindsay Planer; Credits tab: John Coltrane sax tenor / primary artist, Red Garland piano, Paul Chambers bass (upright), Art Taylor drums, Rudy Van Gelder audio engineer / engineer / remastering, Bob Weinstock producer / audio production / supervisor, Del Costello executive producer, Ira Gitler liner notes, Esmond Edwards cover art / artwork / photography; all five tracks crediting the quartet)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/soultrane-mw0000649452"
+    },
+    "S2": {
+      "title": "Wikipedia - Soultrane (album article: released October 1958, Prestige catalogue no. 7142; recorded February 7, 1958, Van Gelder studio, Hackensack, New Jersey, three days after a Columbia session for Miles Davis's Milestones; genre jazz/hard bop; producer Bob Weinstock; 'sheets of sound' coined by Ira Gitler in the liner notes; track listing with writers and durations - Good Bait 12:08, I Want to Talk About You 10:53, You Say You Care 6:16, Theme for Ernie 4:57, Russian Lullaby 5:33; personnel John Coltrane tenor saxophone, Red Garland piano, Paul Chambers bass, Art Taylor drums; production Rudy Van Gelder engineering/remastering, Del Costello and Bob Weinstock production, Ira Gitler liner notes; review ratings AllMusic 4.5/5, Encyclopedia of Popular Music 4/5, Tom Hull A-, Penguin Guide 4.5/5, Rolling Stone Jazz Record Guide 5/5)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Soultrane"
+    },
+    "S3": {
+      "title": "JazzDiscography.com (jazzdisco.org) John Coltrane Discography - session 'John Coltrane With The Red Garland Trio', Van Gelder Studio, Hackensack, NJ, February 7, 1958: John Coltrane tenor sax; Red Garland piano; Paul Chambers bass; Arthur Taylor drums; matrix 1460 Russian Lullaby, 1461 Theme For Ernie, 1462 You Say You Care, 1463 Good Bait, 1464 I Want To Talk About You; Prestige PRLP 7142 John Coltrane - Soultrane 1958, reissued PRST 7531 1968, OJC-021 1982, OJCCD-021-2 1987",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/john-coltrane/discography/"
+    },
+    "S4": {
+      "title": "Discogs release 32866245 - John Coltrane With Red Garland, Soultrane (Prestige 7142 / PRLP 7142, US LP mono, October 1958): recorded at Van Gelder Studio, Hackensack, New Jersey; credits Paul Chambers bass, Esmond Edwards cover, Art Taylor drums, Ira Gitler liner notes, Red Garland piano, Van Gelder recording, Bob Weinstock supervision, John Coltrane tenor saxophone; note 'Recorded in New York City; February 7, 1958'",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/32866245-John-Coltrane-With-Red-Garland-Soultrane"
+    },
+    "S5": {
+      "title": "iTunes Search API - John Coltrane Soultrane (results: 'Soultrane (Remastered)', collectionId 1440948339, 6 tracks, Concord, releaseDate 1958-02-07, USA; 'Soultrane (Remastered 2026)', collectionId 6809964942, 5 tracks; 'Soultrane' also absent elsewhere)",
+      "type": "discography",
+      "url": "https://itunes.apple.com/search?term=John+Coltrane+Soultrane&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz / Cover Art Archive - release-group f8718b6e-ba89-3341-8f87-a7ac479dbf3f 'Soultrane' by John Coltrane (Album, first release 1958-10, tags jazz / hard bop / bebop); Cover Art Archive front image for release d1bb706a-daf0-49bd-adb8-ef01ab23e75c",
+      "type": "database",
+      "url": "https://musicbrainz.org/release-group/f8718b6e-ba89-3341-8f87-a7ac479dbf3f"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1958-02-07"
+    ],
+    "multi_session": false,
+    "studio": "Van Gelder Studio, Hackensack, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1958-02-07",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Bob Weinstock",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John Coltrane",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader. AllMusic's credits list also carries a stray 'Vocals' role on Coltrane; no source puts any vocal on the album (all five tunes are instrumental quartets), so the credit is treated as a metadata artifact and not recorded as a performance."
+      },
+      {
+        "name": "Red Garland",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Some pressings credit the album to 'John Coltrane with Red Garland'."
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass. AllMusic prints 'Bass, Bass (Upright)'."
+      },
+      {
+        "name": "Art Taylor",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Arthur Taylor"
+        ],
+        "notes": "jazzdisco prints 'Arthur Taylor'; Discogs CD issue prints 'Arthur Taylor'."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Good Bait",
+        "track_number": 1,
+        "side": "A",
+        "duration": "12:08",
+        "session_date": "1958-02-07",
+        "composers": [
+          "Count Basie",
+          "Tadd Dameron"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "I Want to Talk About You",
+        "track_number": 2,
+        "side": "A",
+        "duration": "10:53",
+        "session_date": "1958-02-07",
+        "composers": [
+          "Billy Eckstine"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "You Say You Care",
+        "track_number": 3,
+        "side": "B",
+        "duration": "6:16",
+        "session_date": "1958-02-07",
+        "composers": [
+          "Leo Robin",
+          "Jule Styne"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Theme for Ernie",
+        "track_number": 4,
+        "side": "B",
+        "duration": "4:57",
+        "session_date": "1958-02-07",
+        "composers": [
+          "Fred Lacey"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Russian Lullaby",
+        "track_number": 5,
+        "side": "B",
+        "duration": "5:33",
+        "session_date": "1958-02-07",
+        "composers": [
+          "Irving Berlin"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "f8718b6e-ba89-3341-8f87-a7ac479dbf3f",
+    "apple_album_id": "1440948339",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/d1bb706a-daf0-49bd-adb8-ef01ab23e75c/39664319140.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for release-group f8718b6e-ba89-3341-8f87-a7ac479dbf3f via release d1bb706a-...; pressing/originality not independently verified."
+      }
+    ],
+    "notes": "Single session: February 7, 1958, Van Gelder Studio, Hackensack, NJ (S2, S3, S1). Place: all sources except one Discogs note put the session at Van Gelder's Hackensack studio; the Discogs release notes carry the original-sleeve line 'Recorded in New York City; February 7, 1958' — an artifact of Prestige's sleeve wording, not a competing studio claim (the same Discogs page credits 'Recorded At Van Gelder Studio, Hackensack, New Jersey'). The date (February 7, 1958) is well before Van Gelder's July 1959 move, so the Hackensack row is the right canonical place. Durations: Wikipedia gives 12:08 / 10:53 / 6:16 / 4:57 / 5:33; AllMusic's reissue page gives 12:05 / 10:52 / 06:14 / 04:56 / 05:30 — the Wikipedia (original-LP) figures are recorded and the conflict noted. Track order follows the original Prestige LP sides (A: Good Bait, I Want to Talk About You; B: You Say You Care, Theme for Ernie, Russian Lullaby); jazzdisco's matrix numbers (1460-1464) run in reverse programme order and are recording-order, not release order. Apple album id 1440948339 is the 'Soultrane (Remastered)' edition (6 tracks, Concord, release date listed 1958-02-07); a 2026 remaster (6809964942, 5 tracks) is also listed. Producer Bob Weinstock with Del Costello as executive producer (S1, S2)."
+  },
+  "ballot": {
+    "album": "John Coltrane — Soultrane (1958)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "consensus_core",
+    "priority": "strong",
+    "case_for": "Soultrane is arguably the definitive single-session portrait of Coltrane's Prestige years, the album whose liner notes gave his emerging harmonic language its enduring name, Ira Gitler's “sheets of sound” (S1, S2). The breakneck “Russian Lullaby” makes that language audible, while the expansive “I Want to Talk About You” introduces a ballad vehicle Coltrane would return to throughout his career (S1, S2). Recorded three days after a Milestones session, the quartet with Red Garland, Paul Chambers and Art Taylor captures the transition between Blue Train and Giant Steps with exceptional clarity (S2, S3). Consistently high critical ratings (S2) reinforce the discovery case: few records make Coltrane's lyricism and harmonic velocity so immediately accessible together.",
+    "case_against": "All five compositions are borrowed (S2), making this a defining performance document rather than the compositional landmark that Blue Train or Giant Steps represents. The celebrated “sheets of sound” describes a broader development audible across Coltrane's 1957–58 recordings, so the phrase's birthplace is not necessarily the music's indispensable document. Moreover, high review scores are not independent canon-list consensus: the dossier establishes no major essential-list placements or musician testimony, and AllMusic's Lindsay Planer acknowledges the album's relative neglect (S1). The reported Penguin Guide rating also needs verification against the guide's four-star scale.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John give Soultrane strong priority as the defining portrait of Coltrane's Prestige quartet period, after correcting the dossier's label misattributions and verifying the Penguin Guide citation.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "id": "billie-holiday-songs-for-distingue-lovers-1957",
+  "artist": "Billie Holiday",
+  "album": "Songs for Distingué Lovers",
+  "year": 1957,
+  "label": "Verve",
+  "run_type": "blind-gather-rerun",
+  "summary": "Late-period Billie Holiday small-group session produced by Norman Granz, recorded January 1957 at Capitol Studios, Hollywood, released on Verve (MGV 8257). Six Great American Songbook standards with an all-star band: Harry 'Sweets' Edison, Ben Webster, Jimmy Rowles, Barney Kessel, with Red Mitchell/Alvin Stoller and (per original LP credits) Joe Mondragon/Larry Bunker splitting the rhythm section [obs: S1, S3, S4]. AllMusic calls it part of the last series of extensive small-group recordings Holiday made in the studio [obs: S4]. Wikipedia's ratings table shows favorable critical reception across AllMusic, Encyclopedia of Popular Music, Penguin Guide, Rolling Stone, and Tom Hull [obs: S1].",
+  "rationale": {
+    "consensus": {
+      "claim": "Professional ratings compiled on the album's Wikipedia page: AllMusic, The Encyclopedia of Popular Music, The Penguin Guide to Jazz Recordings, The New Rolling Stone Album Guide, and Tom Hull all rate the album; Penguin Guide cites it (9th ed. p.716).",
+      "epistemic": "obs",
+      "sources": [
+        "S1"
+      ]
+    },
+    "defining_statement": {
+      "claim": "AllMusic (Scott Yanow): the album 'forms part of the last series of extensive small-group recordings that Lady Day would make in the studio'; the all-star band is 'a major asset' with short solos for Edison, Webster, and Kessel.",
+      "epistemic": "obs",
+      "sources": [
+        "S4"
+      ]
+    },
+    "session_gravity": {
+      "claim": "Sessions reunited Holiday with trumpeter Harry Edison and tenor saxophonist Ben Webster, her 1930s-40s Count Basie Orchestra / Vocalion-Okeh collaborators (Wikipedia); pianist Jimmy Rowles and guitarist Barney Kessel complete the front line (Wikipedia, Discogs, sessionography, AllMusic).",
+      "epistemic": "obs",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    "historical_note": {
+      "claim": "Sessionography: 18 tracks recorded across five January 1957 dates, the last studio season produced by Norman Granz; first stereo recordings of her career came from these sessions [obs: S2]. Wikipedia corroborates the January 3-9, 1957 Capitol Studios recording dates [obs: S1].",
+      "epistemic": "obs",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "type": "web",
+      "title": "Wikipedia: Songs for Distingué Lovers (album article)",
+      "url": "https://en.wikipedia.org/wiki/Songs_for_Distingu%C3%A9_Lovers",
+      "description": "Album infobox (released 1958, recorded January 1957, Capitol Studios Hollywood, Verve, producer Norman Granz), professional ratings table (AllMusic, Encyclopedia of Popular Music, Penguin Guide 9th ed., New Rolling Stone Album Guide, Tom Hull A-), track listing with composers and durations, and Personnel section (Holiday, Edison, Webster, Rowles, Kessel, Red Mitchell, Alvin Stoller, Joe Mondragon, Larry Bunker with per-side coverage)."
+    },
+    {
+      "id": "S2",
+      "type": "web",
+      "title": "Billie Holiday Songs sessionography: 1957 sessions (billieholidaysongs.com)",
+      "url": "http://www.billieholidaysongs.com/recording-sessions/1957-sessions/",
+      "description": "Session-level authority for the January 1957 Los Angeles dates: sessions #79-83 (Jan 3, 4, 7, 8, 9, 1957) with full personnel per session, Verve matrix (MT) numbers, track-to-session mapping for all 18 tracks split across All or Nothing at All, Body and Soul, and Songs for Distingué Lovers, and the note that these include her first stereo recordings and were the last studio season produced by Norman Granz."
+    },
+    {
+      "id": "S3",
+      "type": "web",
+      "title": "Discogs: Billie Holiday - Songs For Distingué Lovers (Verve 2304 243, reissue of MGV 8257)",
+      "url": "https://www.discogs.com/release/2992128-Billie-Holiday-Songs-For-Distingu%C3%A9-Lovers",
+      "description": "Tracklist with durations and composers, per-track musician credits (Joe Mondragon bass A3-B2, Red Mitchell bass A1/A2/B3, Alvin Stoller drums A1/A2/B3, Larry Bunker drums A3-B2, Edison, Webster, Rowles, Kessel throughout), per-track recording dates in the release notes (A1 Jan 7; A2/B3 Jan 3; A3/B1/B2 Jan 8, Los Angeles), Norman Granz supervision/liner notes, and 1958 US original-release catalog numbers (MGV-8257 mono / MG VS-6021 stereo)."
+    },
+    {
+      "id": "S4",
+      "type": "web",
+      "title": "AllMusic: Songs for Distingué Lovers - Billie Holiday (album page with Scott Yanow review)",
+      "url": "https://www.allmusic.com/album/songs-for-distingu%C3%A9-lovers-mw0000250079",
+      "description": "AllMusic album page: Scott Yanow review describing the album as part of the last series of extensive small-group recordings Holiday made in the studio, listing the personnel (Edison, Webster, Rowles, Kessel, Red Mitchell, Stoller or Bunker), release date January 1957, styles (Swing, Vocal Jazz, Standards), and the note that some reissues add six songs from the same January 1957 sessions."
+    },
+    {
+      "id": "S5",
+      "type": "api",
+      "title": "iTunes Search API: Billie Holiday 'Songs for Distingué Lovers'",
+      "url": "https://itunes.apple.com/search?term=Billie+Holiday+Songs+for+Distingue+Lovers&entity=album",
+      "description": "iTunes Search API result: collectionId 1469576406, 6 tracks, copyright ℗ 1957 The Verve Music Group, release date 1957-01-01, genre Jazz. Used for apple_album_id."
+    },
+    {
+      "id": "S6",
+      "type": "api",
+      "title": "MusicBrainz release-group lookup: Songs for Distingué Lovers / Billie Holiday",
+      "url": "https://musicbrainz.org/ws/2/release-group/?query=releasegroup:%22Songs%20for%20Distingu%C3%A9%20Lovers%22%20AND%20artist:%22Billie%20Holiday%22&fmt=json",
+      "description": "MusicBrainz web service: release group 16696277-f28c-3333-8c15-455a3e1fb898, type Album, first-release-date 1958, 15 releases, artist Billie Holiday (d59c4cda-11d9-48db-8bfe-b557ee602aed)."
+    },
+    {
+      "id": "S7",
+      "type": "api",
+      "title": "Cover Art Archive: release-group 16696277-f28c-3333-8c15-455a3e1fb898",
+      "url": "https://coverartarchive.org/release-group/16696277-f28c-3333-8c15-455a3e1fb898",
+      "description": "Cover Art Archive JSON for the release group: approved front-cover image (via release 0f90a307-37f2-4a77-a31b-1bbb2784b084), thumbnails at 250/500/1200px."
+    }
+  ],
+  "personnel_record": {
+    "recording_dates": [
+      "1957-01-03",
+      "1957-01-04",
+      "1957-01-07",
+      "1957-01-08"
+    ],
+    "multi_session": true,
+    "studio": "Capitol Studios, Hollywood, CA",
+    "recording_sites": [
+      {
+        "session_date": "1957-01-03",
+        "site_raw": "Capitol Studios, Hollywood, CA (Los Angeles)",
+        "site_slug": "capitol-records-studio-capitol-tower",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1",
+        "notes": "Wikipedia names Capitol Studios, Hollywood; sessionography says Los Angeles. January 1957 is after the Capitol Tower opened in April 1956, so the Tower slug applies."
+      },
+      {
+        "session_date": "1957-01-04",
+        "site_raw": "Los Angeles",
+        "site_slug": "capitol-records-studio-capitol-tower",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2",
+        "notes": "Sessionography locates the January 1957 season in Los Angeles; Wikipedia places the album at Capitol Studios, Hollywood. Jan 1957 post-dates the Tower's April 1956 opening."
+      },
+      {
+        "session_date": "1957-01-07",
+        "site_raw": "Capitol Studios, Hollywood, CA (Los Angeles)",
+        "site_slug": "capitol-records-studio-capitol-tower",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      },
+      {
+        "session_date": "1957-01-08",
+        "site_raw": "Capitol Studios, Hollywood, CA (Los Angeles)",
+        "site_slug": "capitol-records-studio-capitol-tower",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S1"
+      }
+    ],
+    "producer": "Norman Granz",
+    "engineer": null,
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Billie Holiday",
+        "instrument": "vocals",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07",
+          "1957-01-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Harry Edison",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07",
+          "1957-01-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Harry 'Sweets' Edison",
+          "Sweets Edison"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Ben Webster",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07",
+          "1957-01-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Rowles",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07",
+          "1957-01-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [
+          "Jimmie Rowles"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "Barney Kessel",
+        "instrument": "guitar",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07",
+          "1957-01-08"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Red Mitchell",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Day In, Day Out",
+          "A Foggy Day",
+          "I Didn't Know What Time It Was"
+        ],
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "CONFLICT: Discogs and the Wikipedia Personnel section (original LP credits) put Mitchell on A1, A2, B3 only; the billieholidaysongs.com sessionography lists Red Mitchell on ALL of the Jan 3, 4, 7 and 8 sessions (which would cover every album track). Both readings preserved; per-track coverage left unk."
+      },
+      {
+        "name": "Alvin Stoller",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Day In, Day Out",
+          "A Foggy Day",
+          "I Didn't Know What Time It Was"
+        ],
+        "session_dates": [
+          "1957-01-03",
+          "1957-01-04",
+          "1957-01-07"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "CONFLICT: same Mitchell/Stoller vs Mondragon/Bunker disagreement as Red Mitchell."
+      },
+      {
+        "name": "Joe Mondragon",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Stars Fell on Alabama",
+          "One For My Baby (And One More For The Road)",
+          "Just One of Those Things"
+        ],
+        "session_dates": [
+          "1957-01-08"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Credited on A3-B2 by Discogs and the Wikipedia Personnel section (original LP liner credits); NOT listed anywhere in the billieholidaysongs.com sessionography, which credits Red Mitchell on the Jan 8 session. Conflict preserved."
+      },
+      {
+        "name": "Larry Bunker",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Stars Fell on Alabama",
+          "One For My Baby (And One More For The Road)",
+          "Just One of Those Things"
+        ],
+        "session_dates": [
+          "1957-01-08"
+        ],
+        "epistemic": "unk",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Credited on A3, B1, B2 by Discogs and Wikipedia; AllMusic says 'Alvin Stoller or Larry Bunker on drums'. The sessionography places Bunker only on the Jan 9 session (#83), whose tracks went to Body and Soul, and keeps Stoller on Jan 8. Conflict preserved."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Day In, Day Out",
+        "track_number": 1,
+        "side": "A",
+        "duration": "6:44",
+        "session_date": "1957-01-07",
+        "composers": [
+          "Rube Bloom",
+          "Johnny Mercer"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Red Mitchell",
+          "Alvin Stoller"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "A Foggy Day",
+        "track_number": 2,
+        "side": "A",
+        "duration": "4:38",
+        "session_date": "1957-01-03",
+        "composers": [
+          "George Gershwin",
+          "Ira Gershwin"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Red Mitchell",
+          "Alvin Stoller"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Stars Fell on Alabama",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:27",
+        "session_date": "1957-01-08",
+        "composers": [
+          "Frank Perkins",
+          "Mitchell Parish"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Joe Mondragon",
+          "Larry Bunker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "notes": "Session date Jan 8 agreed by S2 (MT 299) and S3. Rhythm section disputed: Mondragon/Bunker (S3, S1) vs Mitchell/Stoller (S2)."
+      },
+      {
+        "title": "One For My Baby (And One More For The Road)",
+        "track_number": 4,
+        "side": "B",
+        "duration": "5:37",
+        "session_date": "1957-01-08",
+        "composers": [
+          "Harold Arlen",
+          "Johnny Mercer"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Joe Mondragon",
+          "Larry Bunker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "notes": "Session date Jan 8 agreed by S2 (MT 302) and S3. Rhythm section disputed as above."
+      },
+      {
+        "title": "Just One of Those Things",
+        "track_number": 5,
+        "side": "B",
+        "duration": "5:27",
+        "session_date": null,
+        "composers": [
+          "Cole Porter"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Joe Mondragon",
+          "Larry Bunker"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "notes": "CONFLICT on session date: sessionography places MT 293 on the Jan 4 session (S2); Discogs notes say Jan 8 (S3). Recorded with null date and unk. Rhythm section also disputed as above."
+      },
+      {
+        "title": "I Didn't Know What Time It Was",
+        "track_number": 6,
+        "side": "B",
+        "duration": "5:54",
+        "session_date": null,
+        "composers": [
+          "Richard Rodgers",
+          "Lorenz Hart"
+        ],
+        "personnel": [
+          "Billie Holiday",
+          "Harry Edison",
+          "Ben Webster",
+          "Jimmy Rowles",
+          "Barney Kessel",
+          "Red Mitchell",
+          "Alvin Stoller"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "unk",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "notes": "CONFLICT on session date: sessionography places MT 292 on the Jan 4 session (S2); Discogs notes say Jan 3 (S3). Recorded with null date and unk. Rhythm section (Mitchell/Stoller) agreed by S2 and S3."
+      }
+    ],
+    "track_assignments_complete": false,
+    "musicbrainz_release_group_mbid": "16696277-f28c-3333-8c15-455a3e1fb898",
+    "apple_album_id": "1469576406",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release-group/16696277-f28c-3333-8c15-455a3e1fb898/front",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "CAA lists an approved front image for the release group (via release 0f90a307-37f2-4a77-a31b-1bbb2784b084); matched by title+artist, specific pressing uncertain, so inf."
+      }
+    ],
+    "notes": "Five January 1957 Los Angeles sessions (Jan 3, 4, 7, 8, 9) produced 18 tracks split across three Verve LPs (All or Nothing at All, Body and Soul, Songs for Distingue Lovers) [S2]. The album's six tracks come from Jan 3, 4, 7 and 8: A1=Jan 7 (MT 295), A2=Jan 3 (MT 291), A3=Jan 8 (MT 299), B1=Jan 8 (MT 302), B2=Jan 4 (MT 293, per S2; Jan 8 per S3 - conflict), B3=Jan 4 (MT 292, per S2; Jan 3 per S3 - conflict). RHYTHM-SECTION CONFLICT: original LP credits (Wikipedia Personnel section) and Discogs give Mitchell/Stoller on A1, A2, B3 and Mondragon/Bunker on A3, B1, B2, while the billieholidaysongs.com sessionography keeps Mitchell/Stoller on every session through Jan 8 and never lists Mondragon; Bunker appears there only on Jan 9 (Body and Soul tracks). Both claims preserved; the four rhythm-section players carry epistemic unk. AllMusic says only 'Alvin Stoller or Larry Bunker on drums' [S4]. YEAR NOTE: recorded January 1957 (both S1, S2, S3 agree; iTunes copyright 1957 [S5]) but the LP was released 1958 on Verve MGV 8257 (mono) / MG VS-6021 (stereo) [S1, S3]; AllMusic lists release date January 1957 [S4]. The album id uses the 1957 recording year. DURATIONS: Discogs and Wikipedia differ by a few seconds per track (e.g. A1 6:44 vs 6:47); Discogs durations recorded. Stereo: these were Holiday's first stereo recordings [S2]. The 1997 Verve Master Edition reissue adds six bonus tracks from the same sessions [S1, S4]; bonus tracks excluded here."
+  },
+  "ballot": {
+    "album": "Billie Holiday — Songs for Distingué Lovers (1957)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded January 1957, with a 1958 original release best supported by S1, S3 and S6; either date clears the window. The genuine boundary is whether swing-rooted vocal standards (AllMusic: Swing, Vocal Jazz, Standards [S4]) belong in a canon centered on bebop and post-bebop. No hard style exclusion applies, but the rubric has not settled this idiom."
+    },
+    "tier": "scope_call",
+    "priority": "consider",
+    "case_for": "Holiday's behind-the-beat phrasing and rhythmic economy on “Day In, Day Out” and “One for My Baby” make this an exceptionally inviting demonstration of how a singer turns familiar standards into jazz. Harry Edison, Ben Webster, Jimmy Rowles and Barney Kessel provide genuine small-group interplay, with Scott Yanow calling the band “a major asset” (S4). These recordings belong to Holiday's last extensive small-group studio series and her final studio season with Norman Granz (S2, S4), offering a compelling way to encounter her artistry within a window that excludes her foundational prewar recordings.",
+    "case_against": "Holiday's immense influence on jazz phrasing does not establish that this particular swing-rooted LP shaped post-bebop practice, and the dossier supplies no album-specific lineage evidence. Its six tracks came from an 18-track recording block divided among three Verve albums (S2), with little evidence for preferring this selection over Body and Soul or All or Nothing at All, let alone the more distinctive late statement Lady in Satin. The favorable reviews collected in Wikipedia's ratings table (S1) establish critical appreciation, not independent canon-list consensus or verified Penguin Core Collection status.",
+    "disagreement": null,
+    "recommendation": "The council proposes that John audition this as a test case for swing-rooted vocal jazz and decide whether its phrasing and small-group interplay provide a sufficient bridge to the post-bebop tradition.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
