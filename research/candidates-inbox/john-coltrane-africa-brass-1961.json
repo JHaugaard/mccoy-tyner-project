@@ -1,0 +1,595 @@
+{
+  "id": "john-coltrane-africa-brass-1961",
+  "artist": "John Coltrane",
+  "album": "Africa/Brass",
+  "year": 1961,
+  "label": "Impulse!",
+  "catalog_number": "A-6",
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz",
+    "hard-bop"
+  ],
+  "rationale": "Coltrane's first release for Impulse! (A-6, September 1, 1961) and his first orchestral-scale statement: his working quartet (Tyner, Workman, Elvin Jones, plus Dolphy) is buried inside a 21-piece ensemble of French horns, euphoniums, tuba and reeds, with orchestration credited to Eric Dolphy and McCoy Tyner (S2, S1, S3). Recorded in two sessions at Van Gelder Studio, Englewood Cliffs — May 23, 1961 ('Greensleeves') and June 7, 1961 ('Africa', 'Blues Minor') — with Creed Taylor producing and Rudy Van Gelder engineering (S2, S3, S4). The three-tune programme is built on hypnotic modal vamps: 'Africa' sits on a single tonal centre, which Steve Reich singled out ('the whole 30 minutes are in E') and Roger McGuinn of the Byrds has named as the inspiration for the 12-string sound of 'Eight Miles High' (S2) — lineage evidence pointing forward out of the canon's core. Williams's Down Beat review of January 18, 1962 called it Coltrane making 'everything into a handful of chords, frequently only two or three, turning them in every conceivable way' (S2). Ratings are split by era: Wikipedia's ratings block records 4.5/5 from AllMusic, 2/5 from Down Beat's original 1961 LP review, 3/5 from The Rolling Stone Jazz Record Guide, 4/5 from the Encyclopedia of Popular Music and an A− from Tom Hull (S2); AllMusic files it under Hard Bop, Experimental Big Band, Post-Bop and Modal Music (S1); Wikipedia gives its genre as modal jazz (S2); Discogs lists Free Jazz, Hard Bop, Modal (S4). Posthumous sessions material (the alternate 'Africa', 'Song of the Underground Railroad', 'The Damned Don't Cry') was issued on The Africa/Brass Sessions Vol. 2 (1974) and The Complete Africa/Brass Sessions (1995) (S3, S2); this dossier covers the original three-track LP.",
+  "priority": "strong",
+  "epistemic": "obs",
+  "apple_album_id": "6767697431",
+  "musicbrainz_release_group_mbid": "0da774d3-40be-3971-bb40-68361009a3b4",
+  "sources": {
+    "S1": {
+      "title": "AllMusic — Africa/Brass (John Coltrane Quartet / John Coltrane): release date 1961, duration 33:47, recording date May 23 1961 – June 7 1961; styles Hard Bop, Experimental Big Band, Post-Bop, Jazz Instrument, Modal Music, Saxophone Jazz; review by Scott Yanow; Credits listed: Art Davis bass, Eric Dolphy clarinet (bass)/conductor/flute/orchestration/alto sax, John Coltrane composer/primary artist/soprano & tenor sax, Robert Swisshelm French horn, Rudy Van Gelder engineer",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/africa-brass-mw0000313590"
+    },
+    "S2": {
+      "title": "Wikipedia — Africa/Brass (released September 1, 1961, Impulse!; recorded May 23 and June 7, 1961, Van Gelder Studio, Englewood Cliffs, New Jersey; genre modal jazz; length 33:50; producer Creed Taylor; track listing with durations Africa 16:28, Greensleeves 10:00, Blues Minor 7:22; per-session personnel: May 23 only Freddie Hubbard, Julian Priester, Charles Greenlee, Jim Buffington, Garvin Bushell, Paul Chambers; June 7 only Britt Woodman, Donald Corrado, Carl Bowman, Art Davis; production Rudy Van Gelder audio engineering; Dolphy & Tyner orchestration; ratings AllMusic 4.5/5, Down Beat 2/5 (original LP), Rolling Stone Jazz Record Guide 3/5, Tom Hull A−, Encyclopedia of Popular Music 4/5; Steve Reich and Roger McGuinn influence quotes)",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Africa/Brass"
+    },
+    "S3": {
+      "title": "JazzDiscography (jazzdisco.org) Van Gelder Studio Catalog 1961 — The John Coltrane Quartet, Africa/Brass, Impulse! A-6, 1961: session 1 Van Gelder Studio, Englewood Cliffs, NJ, May 23, 1961 — Freddie Hubbard & Booker Little trumpet; Jimmy Buffington, Donald Corrado, Bob Northern, Robert Swisshelm, Julius Watkins French horn; Charles Greenlee & Julian Priester euphonium; Bill Barber tuba; Garvin Bushell piccolo, reeds; Eric Dolphy alto sax, flute, bass clarinet; John Coltrane tenor/soprano sax; Pat Patrick baritone sax; McCoy Tyner piano; Reggie Workman bass; Elvin Jones drums; Tyner arranger, Dolphy orchestrator/conductor; titles: Greensleeves. Session 2 Van Gelder Studio, Englewood Cliffs, NJ, June 7, 1961 — Booker Little trumpet; Britt Woodman trombone; Donald Corrado, Bob Northern, Robert Swisshelm, Julius Watkins French horn; Carl Bowman euphonium; Bill Barber tuba; Eric Dolphy alto sax, flute, bass clarinet; John Coltrane tenor sax; Pat Patrick baritone sax; McCoy Tyner piano; Reggie Workman bass; Art Davis bass #2; Elvin Jones drums; Coltrane & Tyner arranger, Dolphy orchestrator/conductor; titles: 1 Blues Minor, 2 Africa",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/van-gelder-studio/catalog-1961/"
+    },
+    "S4": {
+      "title": "Discogs release 875493 — The John Coltrane Quartet, Africa/Brass (Impulse! A-6, US mono LP, gatefold, released August 1961): tracklist A Africa 16:26 (written by John Coltrane), B1 Greensleeves 9:55 (P.D.), B2 Blues Minor 7:20 (John Coltrane); styles Free Jazz, Hard Bop, Modal; credits cover design Robert Flynn, liner notes Dom Cerulli, photography Ted Russell, lacquer cut RVG; notes: cover and spine credit The John Coltrane Quartet but recording session info credits John Coltrane Orchestra",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/875493"
+    },
+    "S5": {
+      "title": "John Coltrane Discography (johncoltranediscography.org) — Africa Brass, Impulse 6, recorded 23 May 1961: lineups from The John Coltrane Reference — Booker Little & Freddie Hubbard trumpet; Julian Priester & Charles 'Majeed' Greenlee euphonium; Julius Watkins, Donald Corrado, Bob Northern, Jimmy Buffington, Robert Swisshelm French horn; Bill Barber tuba; John Coltrane soprano sax on a, c, d / tenor sax on b, d, e, arranger on b; Eric Dolphy alto sax, bass clarinet, flute, arranger on e; Garvin Bushell reeds, woodwinds; Laurdine 'Pat' Patrick baritone sax; McCoy Tyner piano, arranger on a; Reggie Workman bass; Paul Chambers bass on e; Elvin Jones drums; Calvin Massey arranger on d; Romulus Franceschini conductor on d",
+      "type": "discography",
+      "url": "https://johncoltranediscography.org/release/africa-brass/"
+    },
+    "S6": {
+      "title": "iTunes Search API — 'John Coltrane Africa/Brass' results: collectionId 6767697431 'Africa/Brass' by John Coltrane Quartet, 3 tracks, releaseDate 1961-09-01, ℗ 1961 UMG Recordings (Verve); also 'The Complete Africa/Brass Sessions (1995 Reissue)' collectionId 1445748124, 8 tracks",
+      "type": "metadata",
+      "url": "https://itunes.apple.com/search?term=John+Coltrane+Africa/Brass&entity=album"
+    },
+    "S7": {
+      "title": "MusicBrainz release-group 0da774d3-40be-3971-bb40-68361009a3b4 'Africa/Brass' by John Coltrane Quartet (Album, first release 1961-09-01); Cover Art Archive front image for release 59ce77f0-597d-4507-ba98-d77922693591 (edit 21593909, image 3722445375)",
+      "type": "database",
+      "url": "https://musicbrainz.org/release-group/0da774d3-40be-3971-bb40-68361009a3b4"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-05-23",
+      "1961-06-07"
+    ],
+    "multi_session": true,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1961-05-23",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1961-06-07",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Creed Taylor",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John Coltrane",
+        "instrument": "tenor saxophone, soprano saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader. S3 gives the split: tenor sax on 'Blues Minor' and 'Africa', soprano sax on 'Greensleeves'; S5 lists soprano on a, c, d and tenor on b, d, e (recording order). Arranger credit on 'Greensleeves' per S5; Coltrane is also listed as arranger for the June 7 session in S3."
+      },
+      {
+        "name": "Booker Little",
+        "instrument": "trumpet",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Only trumpeter on the June 7 session; shares the section with Hubbard on May 23 (S3)."
+      },
+      {
+        "name": "Freddie Hubbard",
+        "instrument": "trumpet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "May 23 session only per S2 and S3; absent from the June 7 lineup in S3."
+      },
+      {
+        "name": "Julius Watkins",
+        "instrument": "French horn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Bob Northern",
+        "instrument": "French horn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "DB has both 'Bob Northern' and 'Robert Northern' person rows; the DB canonical form 'Bob Northern' is used here (sources print Bob Northern)."
+      },
+      {
+        "name": "Robert Swisshelm",
+        "instrument": "French horn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Don Corrado",
+        "instrument": "French horn",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S3"
+        ],
+        "name_variants": [
+          "Donald Corrado"
+        ],
+        "notes": "S3 lists Donald Corrado in the horn section of BOTH sessions. S2 lists him under 'June 7 session only'. Recorded against the conflict: included for both sessions per S3 (see notes field of the personnel_record)."
+      },
+      {
+        "name": "Jimmy Buffington",
+        "instrument": "French horn",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [
+          "Jim Buffington"
+        ],
+        "notes": "S2 prints 'Jim Buffington'; S3 prints Jimmy Buffington. DB has both 'Jimmy Buffington' and 'James Buffington' person rows; the source spelling 'Jimmy Buffington' is used. May 23 session only per S2; S3 lists him on May 23 and not on June 7."
+      },
+      {
+        "name": "Charles Greenlee",
+        "instrument": "euphonium",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [
+          "Charles \"Majeed\" Greenlee"
+        ],
+        "notes": "May 23 session only (S2, S3)."
+      },
+      {
+        "name": "Julian Priester",
+        "instrument": "euphonium",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "May 23 session only (S2, S3)."
+      },
+      {
+        "name": "Carl Bowman",
+        "instrument": "euphonium",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Blues Minor",
+          "Africa"
+        ],
+        "session_dates": [
+          "1961-06-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "June 7 session only (S2, S3)."
+      },
+      {
+        "name": "Britt Woodman",
+        "instrument": "trombone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Blues Minor",
+          "Africa"
+        ],
+        "session_dates": [
+          "1961-06-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "June 7 session only (S2, S3)."
+      },
+      {
+        "name": "Bill Barber",
+        "instrument": "tuba",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Eric Dolphy",
+        "instrument": "alto saxophone, bass clarinet, flute",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Also orchestrator/conductor (S3, S5); arrangement credit shared with McCoy Tyner — the original 1961 release credited Dolphy alone, corrected on the 1995 reissue (S2)."
+      },
+      {
+        "name": "Garvin Bushell",
+        "instrument": "piccolo",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "S3 prints 'piccolo, reeds'; S2 prints 'piccolo, woodwinds'. Recorded under the taxonomy's nearest term piccolo. May 23 session only."
+      },
+      {
+        "name": "Pat Patrick",
+        "instrument": "baritone saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [
+          "Laurdine \"Pat\" Patrick"
+        ],
+        "notes": ""
+      },
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Also arranger/orchestrator (S2, S3, S5)."
+      },
+      {
+        "name": "Reggie Workman",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass."
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Greensleeves"
+        ],
+        "session_dates": [
+          "1961-05-23"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "S2 lists Paul Chambers under 'May 23 session only'; S5 lists 'Paul Chambers bass on e' at the 23 May date. S3's Africa/Brass A-6 entry omits him from the May 23 line-up (its Trane's Modes entry lists 'Paul Chambers, bass #2' on May 23) — recorded as present, conflict noted."
+      },
+      {
+        "name": "Art Davis",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Africa"
+        ],
+        "session_dates": [
+          "1961-06-07"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "S3 prints 'Art Davis, bass #2' in the June 7 session; S2 says 'bass on Africa'; S1 lists Art Davis bass in the credits."
+      },
+      {
+        "name": "Elvin Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Africa",
+        "track_number": 1,
+        "side": "A",
+        "duration": "16:26",
+        "session_date": "1961-06-07",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Booker Little",
+          "Britt Woodman",
+          "Julius Watkins",
+          "Bob Northern",
+          "Robert Swisshelm",
+          "Don Corrado",
+          "Carl Bowman",
+          "Bill Barber",
+          "Eric Dolphy",
+          "Pat Patrick",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Art Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S4",
+          "S2"
+        ]
+      },
+      {
+        "title": "Greensleeves",
+        "track_number": 2,
+        "side": "B",
+        "duration": "9:55",
+        "session_date": "1961-05-23",
+        "composers": [
+          "Traditional"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Booker Little",
+          "Freddie Hubbard",
+          "Julius Watkins",
+          "Bob Northern",
+          "Robert Swisshelm",
+          "Don Corrado",
+          "Jimmy Buffington",
+          "Charles Greenlee",
+          "Julian Priester",
+          "Bill Barber",
+          "Garvin Bushell",
+          "Eric Dolphy",
+          "Pat Patrick",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Paul Chambers",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S4",
+          "S2"
+        ]
+      },
+      {
+        "title": "Blues Minor",
+        "track_number": 3,
+        "side": "B",
+        "duration": "7:20",
+        "session_date": "1961-06-07",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Booker Little",
+          "Britt Woodman",
+          "Julius Watkins",
+          "Bob Northern",
+          "Robert Swisshelm",
+          "Don Corrado",
+          "Carl Bowman",
+          "Bill Barber",
+          "Eric Dolphy",
+          "Pat Patrick",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Art Davis",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S3",
+          "S4",
+          "S2"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "0da774d3-40be-3971-bb40-68361009a3b4",
+    "apple_album_id": "6767697431",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/59ce77f0-597d-4507-ba98-d77922693591/3722445375.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image listed as front cover for MusicBrainz release 59ce77f0-597d-4507-ba98-d77922693591 (release-group 0da774d3-40be-3971-bb40-68361009a3b4); pressing/originality not independently verified."
+      }
+    ],
+    "notes": "Two sessions, both at Van Gelder Studio, Englewood Cliffs, NJ (S2, S3): May 23, 1961 — 'Greensleeves'; June 7, 1961 — 'Africa' and 'Blues Minor' (S3). The album was assembled across both dates; June 7 is the session that carries the 'Africa'/'Blues Minor' band. Personnel conflicts: (1) Don Corrado — S3 lists him in the horn section of both sessions, S2 places him under 'June 7 session only'; recorded on both per S3 with the conflict flagged. (2) Paul Chambers — S2 and S5 place him on the May 23 session ('bass on e' in S5); S3's Africa/Brass entry omits him from May 23 while its Trane's Modes entry lists 'Paul Chambers, bass #2' on May 23; recorded as present on May 23. (3) Art Davis — S3 lists him as bass #2 on June 7, S2 specifies 'bass on Africa' only; recorded as June 7 and assigned to 'Africa' in the track personnel. Durations: S4 (original LP) gives Africa 16:26, Greensleeves 9:55, Blues Minor 7:20; S2 gives 16:28 / 10:00 / 7:22; the Discogs original-LP figures are recorded and the difference noted. Track order follows the original Impulse! LP (A: Africa; B1: Greensleeves, B2: Blues Minor) per S4. Arrangement: Eric Dolphy and McCoy Tyner are credited with the orchestration; the original 1961 release credited Dolphy alone, corrected with the 1995 reissue (S2). Wikipedia also names Romulus Franceschini as orchestrator on 'The Damned Don't Cry' and Calvin Massey as its composer — that tune is not on the original album (it appears on Trane's Modes and the 1995 Complete sessions, S3), so neither appears in this album's personnel. Session outtakes not on the original LP: 'Song of the Underground Railroad', 'Greensleeves' (alternate take), 'Africa' (alternate take), 'Africa' (first version), 'The Damned Don't Cry' (S3, S2). Cover and spine credit 'The John Coltrane Quartet' while session information credits 'John Coltrane Orchestra' (S4); the canon lists the album under John Coltrane. Producer: Creed Taylor (S2); engineer: Rudy Van Gelder (S1, S2); the original Impulse! release carries RVG's lacquer-cut stamp (S4). Apple album id 6767697431 is the 3-track 'Africa/Brass' (released 1961-09-01, UMG/Verve); the 1995 'Complete Africa/Brass Sessions' is a separate Apple album (1445748124, S6)."
+  },
+  "ballot": {
+    "album": "John Coltrane — Africa/Brass (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Coltrane's Impulse! debut is a defining orchestral expansion of his modal language: on “Africa,” twin basses, Elvin Jones's rolling propulsion and dark low-brass swells sustain extraordinary tension around a single tonal center (S1–S3). The Dolphy–Tyner arrangements and the presence of Booker Little, Freddie Hubbard and Julius Watkins give the sessions exceptional personnel gravity (S3). Steve Reich's testimony supports a lineage extending into minimalism (S2), while the music itself anticipates the large-ensemble modal and spiritual jazz that followed. “Greensleeves” offers an inviting way into that sound for listeners who know “My Favorite Things.”",
+    "case_against": "The dossier establishes no consensus across independent canon lists, and the documented critical reception is genuinely divided: Down Beat awarded the original LP 2/5 and the Rolling Stone Jazz Record Guide 3/5, against AllMusic's 4.5/5 (S2). The brass often supplies static color and punctuation rather than entering into conversation with the quartet, making the restricted harmonic movement that Martin Williams criticized especially conspicuous. “Africa” carries most of the album's distinctive achievement; “Greensleeves” revisits the “My Favorite Things” formula and “Blues Minor” offers a more conventional conclusion, leaving a credible case for a remarkable experiment rather than a fully realized orchestral masterpiece.",
+    "disagreement": "Both references agree on tier, priority and scope, but differ on evidentiary weight: one accepts the reported 21-piece ensemble, Paul Chambers's participation and the McGuinn influence claim, while the other finds the ensemble count unsupported by the session lineups, suspects Chambers played only on an outtake and calls for verification of the influence attribution.",
+    "recommendation": "John should give the original three-track LP a strong-priority hearing, judging whether the orchestral writing sustains the promise of “Africa” across side two and resolving the disputed personnel credits before publication.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

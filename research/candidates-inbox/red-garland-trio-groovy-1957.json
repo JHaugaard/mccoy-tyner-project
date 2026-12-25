@@ -1,0 +1,325 @@
+{
+  "id": "red-garland-trio-groovy-1957",
+  "artist": "Red Garland Trio",
+  "album": "Groovy",
+  "year": 1957,
+  "label": "Prestige",
+  "catalog_number": "PRLP 7113",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop"
+  ],
+  "rationale": "The second of Red Garland's Prestige trio albums with Paul Chambers and Art Taylor (PRLP 7113, released mid-December 1957), and a document of the working rhythm section that backed Miles Davis on the 'Workin''/'Steamin'' sessions and on Art Pepper Meets the Rhythm Section earlier that year (S1, S2, S3). Groovy is a three-session assembly: 'C-Jam Blues', 'Gone Again' and 'Will You Still Be Mine?' from August 9, 1957; 'Willow Weep for Me' and 'What Can I Say After I Say I'm Sorry' from December 14, 1956; and 'Hey Now' from May 24, 1957 — all at Van Gelder Studio, Hackensack, with Bob Weinstock supervising and Van Gelder recording (S1, S2, S3, S4). The programme is standard-and-blues trio material — Ellington's 'C-Jam Blues', 'Willow Weep for Me', 'Will You Still Be Mine?' — plus one Garland original, 'Hey Now' (S1). Wikipedia's ratings block records 4.5/5 from AllMusic, 5/5 from Down Beat and 3.5/5 from The Penguin Guide to Jazz Recordings (S1); AllMusic's Michael G. Nastos calls it a swinging groove rather than soul-jazz and describes it as the springboard that made Garland 'one of the most revered and respected jazz pianists of the modern era' (S1). Discogs files it under Hard Bop and Modal (S2); AllMusic's Nastos stresses it is a swinging trio date (S1). In the canon it sits beside the Garland-trio Coltrane Prestige records (Soultrane, 1958) and the Wynton Kelly/Chambers/Cobb trio documents of the same rhythm-section lineage (S1, S2).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "apple_album_id": "1739704924",
+  "musicbrainz_release_group_mbid": null,
+  "sources": {
+    "S1": {
+      "title": "Wikipedia — Groovy (album): released mid-December 1957 on Prestige PRLP 7113; recorded December 14, 1956 (#4–5), May 24, 1957 (#6), August 9, 1957 (#1–3); studio Van Gelder Studio, Hackensack, New Jersey; producer Bob Weinstock; length 40:20; track listing with writers and durations (C-Jam Blues 8:21, Gone Again 6:46, Will You Still Be Mine? 4:43, Willow Weep for Me 9:35, What Can I Say After I Say I'm Sorry 7:14, Hey Now 3:41); personnel Red Garland piano, Paul Chambers bass, Art Taylor drums; ratings AllMusic 4.5/5, Down Beat 5/5, Penguin Guide 3.5/5; AllMusic review quote by Michael G. Nastos",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Groovy_(album)"
+    },
+    "S2": {
+      "title": "Discogs release 2136592 — The Red Garland Trio, Groovy (Prestige 7113, US LP mono, 1957): recorded at Van Gelder Studio, Hackensack, New Jersey; styles Hard Bop, Modal; credits Paul Chambers bass, Arthur Taylor drums, Red Garland piano, Van Gelder recorded by, Bob Weinstock supervised, Ira Gitler liner notes; notes: tracks B1 & B2 recorded December 14, 1956, track B3 recorded May 24, 1957, tracks A1 to A3 recorded August 9, 1957",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/2136592-The-Red-Garland-Trio-Groovy"
+    },
+    "S3": {
+      "title": "JazzDiscography (jazzdisco.org) Prestige Records Discography 1957 — The Red Garland Trio sessions: Red Garland piano, Paul Chambers bass, Arthur Taylor drums; Van Gelder Studio, Hackensack, NJ, May 24, 1957 (matrix 1284-1291; 1291 Hey Now — Prestige 45-125, LP 7113; other titles including 'Billy Boy' not on 7113) and Van Gelder Studio, Hackensack, NJ, August 9, 1957 (1328 Will You Still Be Mine?, 1330 C-Jam Blues, 1331 Gone Again all on Prestige LP 7113; 1329 Lost April, 1332 Tweedle Dee Dee, 1333 The P.C. Blues on The P.C. Blues); LP 7113 = Red Garland Trio With Paul Chambers & Art Taylor - Groovy 1957, OJC-061 1983, OJCCD-061-2 1987",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/prestige-records/discography-1957/"
+    },
+    "S4": {
+      "title": "JazzDiscography (jazzdisco.org) Prestige Records Discography 1956 — The Red Garland Trio, Red Garland piano, Paul Chambers bass, Arthur Taylor drums, Van Gelder Studio, Hackensack, NJ, December 14, 1956: matrix 1040 Willow Weep For Me — Prestige LP 7113; 1041 If I Were A Bell, 1042 I Know Why — Prestige PRLP 7086; 1043 What Can I Say Dear? — Prestige LP 7113",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/prestige-records/discography-1956/"
+    },
+    "S5": {
+      "title": "The Jazz Tome — Red Garland, Groovy (1957): transcription of Ira Gitler's original Prestige liner notes; Prestige PRLP 7113 / OJC-061; recorded December 14, 1956, May 24, 1957, August 9, 1957; personnel Red Garland piano, Paul Chambers bass, Art Taylor drums; notes: all three side-one tracks recorded August 9, 1957; 'Willow, weep for me' and 'What can I say, dear' from December 14, 1956; 'Hey now' taped May 24, 1957; liner-note wording 'made at Rudy van Gelder's studio in New York'",
+      "type": "liner-notes",
+      "url": "https://thejazztome.info/red-garland-groovy/"
+    },
+    "S6": {
+      "title": "iTunes Search API — 'Red Garland Trio Groovy' results: collectionId 1739704924 'Groovy (Original Jazz Classics Series / Remastered 2024)' by The Red Garland Trio, 6 tracks, releaseDate 2024-04-26, ℗ 2024 Craft Recordings; the only Groovy album in the US catalog (second result is A Garland of Red)",
+      "type": "metadata",
+      "url": "https://itunes.apple.com/search?term=Red+Garland+Trio+Groovy&entity=album"
+    },
+    "S7": {
+      "title": "All About Jazz — 'Red Garland: Groovy, 1956-57': released by Prestige mid-December 1957; assembled from three recording sessions; trio throughout was Garland's working group at the time, Paul Chambers on bass and Art Taylor on drums; personnel Red Garland piano, Paul Chambers bass, Art Taylor drums",
+      "type": "review",
+      "url": "https://www.allaboutjazz.com/news/red-garland-groovy-1956-57/"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1956-12-14",
+      "1957-05-24",
+      "1957-08-09"
+    ],
+    "multi_session": true,
+    "studio": "Van Gelder Studio, Hackensack, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1956-12-14",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S4"
+      },
+      {
+        "session_date": "1957-05-24",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1957-08-09",
+        "site_raw": "Van Gelder Studio, Hackensack, NJ",
+        "site_slug": "van-gelder-studio-hackensack",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Bob Weinstock",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Red Garland",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Leader. Composer of 'Hey Now' (S1)."
+      },
+      {
+        "name": "Paul Chambers",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass. Discogs credits 'Paul Chambers (3)' — the Discogs disambiguator for the bassist, not a name variant."
+      },
+      {
+        "name": "Art Taylor",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "name_variants": [
+          "Arthur Taylor"
+        ],
+        "notes": "Discogs and jazzdisco print 'Arthur Taylor' / 'Arthur Taylor*'."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "C-Jam Blues",
+        "track_number": 1,
+        "side": "A",
+        "duration": "8:21",
+        "session_date": "1957-08-09",
+        "composers": [
+          "Barney Bigard",
+          "Duke Ellington"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Gone Again",
+        "track_number": 2,
+        "side": "A",
+        "duration": "6:46",
+        "session_date": "1957-08-09",
+        "composers": [
+          "Curtis Lewis",
+          "Curley Hamner",
+          "Gladys Hampton"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Will You Still Be Mine?",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:43",
+        "session_date": "1957-08-09",
+        "composers": [
+          "Matt Dennis",
+          "Tom Adair"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "title": "Willow Weep for Me",
+        "track_number": 4,
+        "side": "B",
+        "duration": "9:35",
+        "session_date": "1956-12-14",
+        "composers": [
+          "Ann Ronell"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S2"
+        ]
+      },
+      {
+        "title": "What Can I Say After I Say I'm Sorry",
+        "track_number": 5,
+        "side": "B",
+        "duration": "7:14",
+        "session_date": "1956-12-14",
+        "composers": [
+          "Walter Donaldson",
+          "Abe Lyman"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S4",
+          "S2"
+        ]
+      },
+      {
+        "title": "Hey Now",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:41",
+        "session_date": "1957-05-24",
+        "composers": [
+          "Red Garland"
+        ],
+        "personnel": [
+          "Red Garland",
+          "Paul Chambers",
+          "Art Taylor"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1739704924",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/75/9f/34759fd0-ff77-8433-c928-ac5a23b7068d/23CRGIM37964.rgb.jpg/100x100bb.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Artwork for the 2024 Original Jazz Classics remaster (Apple collectionId 1739704924), the only Groovy album in the US iTunes catalog; not verified as the original 1957 Prestige sleeve art."
+      }
+    ],
+    "notes": "Three sessions, all at Van Gelder Studio, Hackensack, NJ (S1, S2, S3, S4): December 14, 1956 — 'Willow Weep for Me' and 'What Can I Say After I Say I'm Sorry'; May 24, 1957 — 'Hey Now'; August 9, 1957 — 'C-Jam Blues', 'Gone Again', 'Will You Still Be Mine?'. All three dates fall before Van Gelder's July 1959 move to Englewood Cliffs, so the Hackensack row is the right canonical place. Discogs' Prestige LP 7113 page credits 'Recorded At – Van Gelder Studio, Hackensack, New Jersey' (S2); the Jazz Tome's transcription of Ira Gitler's liner notes reads 'made at Rudy van Gelder's studio in New York' (S5) — period wording for the same Hackensack studio, not a competing venue claim. Track-title conflict: jazzdisco prints 'What Can I Say Dear?' for matrix 1043 (S4) and the liner-note transcription uses 'What can I say, dear' (S5), while Wikipedia and Discogs print the standard's full title 'What Can I Say After I Say I'm Sorry' (S1, S2) — the full title is recorded and the truncation noted. Side assignment: A1–A3 from August 9, 1957; B1–B2 from December 14, 1956; B3 from May 24, 1957 (S2 notes, S5, S1). Other titles from these sessions went to different Prestige albums: 'If I Were a Bell' and 'I Know Why' to Red Garland's Piano (PRLP 7086), 'Lost April', 'Tweedle Dee Dee' and 'The P.C. Blues' to The P.C. Blues (S3, S4); in particular 'Billy Boy' (matrix 1284, May 24, 1957) was issued on Prestige 45-125 and later LPs, not on 7113 (S3). Producer: Bob Weinstock (supervisor on Discogs credits); engineer: Rudy Van Gelder ('Recorded By – Van Gelder', S2; S1, S3). Liner notes: Ira Gitler (S2). No MusicBrainz release-group lookup could be completed — the MusicBrainz API returned HTTP 503 on every attempt during this run — so musicbrainz_release_group_mbid is null. Apple album id 1739704924 is the 2024 Original Jazz Classics remaster (6 tracks); the original 1957 Prestige release has no separate Apple edition found."
+  },
+  "ballot": {
+    "album": "Red Garland Trio — Groovy (1957)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Groovy has a serious claim to be Garland's defining trio record: the extended performances of 'C-Jam Blues' and 'Willow Weep for Me' distill his block-chord climaxes, blues touch and unhurried swing into an exceptionally welcoming introduction to hard-bop piano (S1, S5). Garland, Paul Chambers and Art Taylor put the rhythm section heard on Coltrane's Soultrane in the foreground, making their interplay the subject rather than the accompaniment (S1–S5, S7). Down Beat's reported five stars and AllMusic's 4.5, together with Michael G. Nastos's assessment of the album as a springboard for Garland's reputation, support its standing as a signature leader date (S1, secondhand).",
+    "case_against": "Critical esteem is better established than canonical consensus: all three review ratings come through Wikipedia (S1), with no independent canon-list citations or musician testimony establishing this particular album's influence. Prestige assembled the LP from three sessions whose other performances appeared on neighboring releases (S3–S5), and the dossier does not establish why Groovy should outrank A Garland of Red or Red Garland's Piano as the definitive trio statement. Its standards-and-blues programme perfects an existing idiom rather than transforming piano-trio practice, while Garland's wider influence is more securely associated with his Davis and Coltrane recordings.",
+    "disagreement": "Both references agree on contested/strong, but differ on how securely Groovy stands as Garland's signature leader album. One also challenges the other's reliance on the dossier's Davis/Pepper rhythm-section claim: those dates featured Philly Joe Jones, not Art Taylor, so only Garland and Chambers carry over. The Penguin rating denominator also needs verification before its relative standing can be weighed.",
+    "recommendation": "John should give Groovy a strong-priority listen alongside Red Garland's Piano, weighing its exceptional discovery value against the uncertain claim to definitive status after correcting the dossier's rhythm-section attribution.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
