@@ -1,0 +1,300 @@
+{
+  "id": "john-coltrane-live-at-the-village-vanguard-1961",
+  "artist": "John Coltrane",
+  "album": "Coltrane \"Live\" at the Village Vanguard",
+  "year": 1961,
+  "label": "Impulse!",
+  "style_primary": "modal-jazz",
+  "style_tags": [
+    "modal-jazz",
+    "post-bop",
+    "free-jazz"
+  ],
+  "rationale": "Recorded live at the Village Vanguard in New York over two of the four nights producer Bob Thiele taped (November 2 and 3, 1961) and issued by Impulse! in February 1962 (A-10), this is the first album to feature the four members of Coltrane's classic quartet — Coltrane with McCoy Tyner, Jimmy Garrison and Elvin Jones — and Coltrane's first live album to be issued (S2). It documents the residency that provoked DownBeat's 'anti-jazz' attack on the group and the April 1962 'John Coltrane and Eric Dolphy Answer the Critics' reply (S2). The three-track programme includes the 16-minute 'Chasin' the Trane', a tenor-bass-drums performance written about by Giddins, Ratliff, Nisenson, Thomas and Christgau in terms of a turning point in the music (S2); Nat Hentoff wrote the original liner notes (S1, S4). Wikipedia's ratings block records AllMusic 4.5/5, DownBeat 3.5/5, Pitchfork 8.5/10, the Rolling Stone Jazz Record Guide 5/5 and Christgau A (S2). The surviving Vanguard material was documented in full on Impulse!'s 1997 box The Complete 1961 Village Vanguard Recordings, which Wikipedia records as AllMusic 5/5 and Penguin Guide 4/4 (S3). Style: AllMusic files the album under Post-Bop, Saxophone Jazz and Jazz Instrument (S1); the canon holds Coltrane's 1961 Impulse! studio records (Africa/Brass, Olé Coltrane) as modal-jazz, and the long modal blues form of 'Chasin' the Trane' sits in that lineage, with the 16-minute trio performance the record most often cited as the doorway toward his free-jazz work of 1965 (S2, S3 — the free-jazz gate boundary; the album itself is a 1961 in-window release, not a free-jazz arrival).",
+  "priority": "must_have",
+  "epistemic": "obs",
+  "catalog_number": "Impulse! A-10",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - John Coltrane / John Coltrane Quartet, Live at the Village Vanguard (album page: release date 1962, duration 36:31, styles Jazz Instrument / Post-Bop / Saxophone Jazz, recording date November 2, 1961 & November 3, 1961; Credits tab: John Coltrane soprano and tenor sax, Eric Dolphy bass clarinet / alto sax / flute, McCoy Tyner piano, Reggie Workman bass, Jimmy Garrison bass, Elvin Jones drums, Roy Haynes drums, Bob Thiele producer, Rudy Van Gelder engineer, Nat Hentoff liner notes, Todd Whitelock mastering, Robert Flynn cover design)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/live-at-the-village-vanguard-mw0000197083"
+    },
+    "S2": {
+      "title": "Wikipedia - Coltrane \"Live\" at the Village Vanguard (article: released February 1962 on Impulse! A-10; recorded November 1961, Village Vanguard, New York City; producer Bob Thiele; engineer Rudy Van Gelder; length 36:31; Track listing: side one 'Spiritual' 13:47 and 'Softly, as in a Morning Sunrise' 6:36, side two 'Chasin' the Trane' 16:08; Personnel: Coltrane soprano and tenor saxophone, Dolphy bass clarinet on 'Spiritual', McCoy Tyner piano on side one, Reggie Workman bass on side one, Jimmy Garrison bass on side two, Elvin Jones drums; first album to feature the classic quartet and first Coltrane live album; DownBeat 'anti-jazz' controversy; reception ratings AllMusic 4.5/5, DownBeat 3.5/5, Pitchfork 8.5/10, Rolling Stone Jazz Record Guide 5/5, Christgau A; cites Nat Hentoff's liner notes)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Coltrane_%22Live%22_at_the_Village_Vanguard"
+    },
+    "S3": {
+      "title": "Wikipedia - The Complete 1961 Village Vanguard Recordings (article: Impulse! 1997 four-CD box IMPD4-232, recorded November 1-3 and 5, 1961, Village Vanguard, New York City; track-by-track recording dates and personnel: 'Spiritual' (album master, 13:48) November 3 1961, 'Softly, As in a Morning Sunrise' (album master, 6:38) November 2 1961, 'Chasin' the Trane' (album master, 16:08) November 2 1961; notes the † marker = tracks originally issued in 1962 as Live at the Village Vanguard; personnel list Coltrane, Dolphy, Tyner, Workman, Garrison, Elvin Jones, Roy Haynes; AllMusic 5/5 and Penguin Guide 4/4 ratings; box released September 23, 1997)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/The_Complete_1961_Village_Vanguard_Recordings"
+    },
+    "S4": {
+      "title": "The Jazz Tome - John Coltrane, Live At The Village Vanguard (1962) (album page reproducing Nat Hentoff's liner notes; Impulse! A-10 mono / A-10-S stereo; recorded November 2, 1961 and November 3, 1961 at the Village Vanguard, New York; instruments listed: Coltrane soprano and tenor sax, Dolphy alto sax and bass clarinet, Garrison and Workman bass, Elvin Jones drums, McCoy Tyner piano; Billboard 02/17/1962 and Cashbox 02/24/1962 review text; Apple Music link to album 1443320959)",
+      "type": "web",
+      "url": "https://thejazztome.info/john-coltrane-live-at-the-village-vanguard/"
+    },
+    "S5": {
+      "title": "iTunes Search API - 'John Coltrane Live at the Village Vanguard' (results: 'Live At the Village Vanguard', John Coltrane Quartet, collectionId 1443320959, 3 tracks, releaseDate 1962-02-01, Verve/UMG; also collectionId 6810035403, 3 tracks, 2007 edition; 'Live at the Village Vanguard - The Master Takes', collectionId 1434911865, 5 tracks, 1998; 'The Complete 1961 Village Vanguard Recordings', collectionId 1434914363, 22 tracks, 1997)",
+      "type": "database",
+      "url": "https://itunes.apple.com/search?term=John+Coltrane+Live+at+the+Village+Vanguard&entity=album"
+    },
+    "S6": {
+      "title": "MusicBrainz / Cover Art Archive - release-group d68d17f9-78cf-3629-abbd-d721301dc812 '\"Live\" at the Village Vanguard' by John Coltrane (Album, Live, first release 1962; tags jazz, post-bop, hard bop, modal jazz, free jazz, spiritual jazz); Cover Art Archive front image for release a93d726e-f58f-4a40-912a-7541e32d503b (image id 24209696345)",
+      "type": "database",
+      "url": "https://musicbrainz.org/release-group/d68d17f9-78cf-3629-abbd-d721301dc812"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-11-02",
+      "1961-11-03"
+    ],
+    "multi_session": true,
+    "studio": "Village Vanguard, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1961-11-02",
+        "site_raw": "Village Vanguard, New York City",
+        "site_slug": "village-vanguard",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      },
+      {
+        "session_date": "1961-11-03",
+        "site_raw": "Village Vanguard, New York City",
+        "site_slug": "village-vanguard",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S2"
+      }
+    ],
+    "producer": "Bob Thiele",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John Coltrane",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader. Plays soprano saxophone on 'Spiritual' and 'Softly, as in a Morning Sunrise' (side one) and tenor saxophone on 'Chasin' the Trane' (side two); Wikipedia notes the LP credits list only soprano for 'Spiritual' though Coltrane later said he played both instruments there (S2)."
+      },
+      {
+        "name": "Eric Dolphy",
+        "instrument": "bass clarinet",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Spiritual"
+        ],
+        "session_dates": [
+          "1961-11-03"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Credited on 'Spiritual' only (bass clarinet) on the original LP (S2). S1 also credits him with alto saxophone and flute on the album's session credits; the Complete box set shows Dolphy on alto saxophone on other Vanguard takes not on this LP (S3). Christgau's review quotes the claim that Dolphy interposes brief alto commentary on 'Chasin' the Trane' — not confirmed by any session listing consulted, so the LP personnel is recorded as bass clarinet on 'Spiritual' only (S2)."
+      },
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Spiritual",
+          "Softly, as in a Morning Sunrise"
+        ],
+        "session_dates": [
+          "1961-11-03",
+          "1961-11-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Plays on side one only; absent from 'Chasin' the Trane' (S2, S3)."
+      },
+      {
+        "name": "Reggie Workman",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Spiritual",
+          "Softly, as in a Morning Sunrise"
+        ],
+        "session_dates": [
+          "1961-11-03",
+          "1961-11-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Bass on side one (S2, S3). These were his final recordings with the group (S2)."
+      },
+      {
+        "name": "Jimmy Garrison",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Chasin' the Trane"
+        ],
+        "session_dates": [
+          "1961-11-02"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Bass on side two; his first recordings with the group (S2)."
+      },
+      {
+        "name": "Elvin Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Spiritual",
+        "track_number": 1,
+        "side": "A",
+        "duration": "13:47",
+        "session_date": "1961-11-03",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Eric Dolphy",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Softly, as in a Morning Sunrise",
+        "track_number": 2,
+        "side": "A",
+        "duration": "6:36",
+        "session_date": "1961-11-02",
+        "composers": [
+          "Sigmund Romberg",
+          "Oscar Hammerstein II"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Chasin' the Trane",
+        "track_number": 3,
+        "side": "B",
+        "duration": "16:08",
+        "session_date": "1961-11-02",
+        "composers": [
+          "John Coltrane"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "d68d17f9-78cf-3629-abbd-d721301dc812",
+    "apple_album_id": "1443320959",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "https://coverartarchive.org/release/a93d726e-f58f-4a40-912a-7541e32d503b/24209696345.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for release-group d68d17f9-78cf-3629-abbd-d721301dc812 via release a93d726e-f58f-4a40-912a-7541e32d503b; pressing/originality not independently verified."
+      }
+    ],
+    "notes": "Two sessions on the original LP: November 2, 1961 ('Softly, as in a Morning Sunrise', 'Chasin' the Trane') and November 3, 1961 ('Spiritual'), both at the Village Vanguard, New York City — the same club on both nights, so both recording_sites entries resolve to the canonical place village-vanguard (S2, S3). Both dates are part of the four-night residency of November 1-3 and 5, 1961 that produced the 1997 Complete 1961 Village Vanguard Recordings box (S3); the LP is the three-master-takes selection from those nights. Recording and release years differ: recorded November 1961, released February 1962 (S2); the canon year recorded here is the 1961 recording year. Track-level session dates come from the Complete box track listing, which marks the three 1962 album tracks with a dagger and lists each take's date (S3); AllMusic's album page gives the same two recording dates (S1). Durations are Wikipedia's original-LP listing (S2); the Complete box lists 13:48 / 6:38 and 16:08 for the same masters (S3), and AllMusic's streaming listing shows 13:49 / 6:39 / 16:11 (S1). Producer Bob Thiele and engineer Rudy Van Gelder (S1, S2); S2 records that Van Gelder set his equipment at a table beside the stage. AllMusic's credits also list Roy Haynes on drums (S1) — Haynes appears on other Vanguard takes in the Complete box (S3) and is not credited on the original LP, so he is not in this album's personnel. Apple album 1443320959 is the 3-track, 1962-dated edition; 6810035403 is a 2007 edition of the same three tracks, 1434911865 the 1998 Master Takes sampler, and 1434914363 the 1997 Complete box (S5)."
+  },
+  "ballot": {
+    "album": "John Coltrane — Coltrane \"Live\" at the Village Vanguard (1961)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "Recorded November 1961 and released February 1962, comfortably inside the window. 'Chasin' the Trane' approaches the free-jazz boundary, but its blues foundation and swinging rhythm section make this a modal/post-bop bridge toward Coltrane's later avant-garde work, not an arrival through the free-jazz gate."
+    },
+    "tier": "consensus_core",
+    "priority": "must_have",
+    "case_for": "Coltrane's first issued live album captures a defining moment in extended improvisation: the 16-minute, pianoless 'Chasin' the Trane' makes the dialogue between Coltrane and Elvin Jones audible at a turning point recognized by Giddins, Ratliff and Christgau, among others (S2). It connects the modal explorations of Africa/Brass and Olé Coltrane to the later quartet and avant-garde breakthrough, while documenting the transition from Reggie Workman to Jimmy Garrison and Dolphy's partnership with Coltrane (S2, S3). The sequencing makes that lineage unusually teachable: 'Spiritual' and 'Softly, as in a Morning Sunrise' give newcomers a foothold before the trio pushes the blues toward its limits. The original LP's retrospective standing is formidable in its own right: Rolling Stone Jazz Record Guide 5/5, Christgau A and AllMusic 4.5/5 (S2).",
+    "case_against": "The strongest objection is that the Vanguard engagement may be more canonical than this particular three-track selection: Dolphy appears on only one credited performance, and the four members of the classic quartet never actually play together on the LP (S2, S3). The dossier's consensus evidence relies heavily on secondary reporting, and the Penguin Guide 4/4 and AllMusic 5/5 belong to the 1997 Complete box, not the original album; the latter's reported DownBeat rating is a more modest 3.5/5 (S2, S3). Nearly half the running time is devoted to the relentless intensity of 'Chasin' the Trane', a substantial discovery hurdle given John's stated distance from free jazz.",
+    "disagreement": "Both references agree on tier, priority and the modal-to-free-jazz boundary. They differ on the historical claim that the Vanguard engagement provoked DownBeat's 'anti-jazz' attack: one accepts the dossier's account, while the other identifies a possible earlier Hollywood performance as the trigger. Describe the album as documenting the band at the centre of that controversy unless the causal claim is independently verified.",
+    "recommendation": "The council proposes John give the original three-track LP must-have priority as the essential live bridge from modal Coltrane toward the avant-garde, with the quartet personnel and controversy claims corrected before publication.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

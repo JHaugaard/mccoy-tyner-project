@@ -1,0 +1,391 @@
+{
+  "id": "paul-bley-turning-point-1964",
+  "artist": "Paul Bley",
+  "album": "Turning Point",
+  "year": 1964,
+  "label": "Improvising Artists",
+  "style_primary": "avant-garde-jazz",
+  "style_tags": [
+    "avant-garde-jazz",
+    "free-jazz",
+    "post-bop"
+  ],
+  "rationale": "Turning Point collects a one-time studio encounter — Paul Bley with John Gilmore (Sun Ra's tenor saxophonist), Gary Peacock and Paul Motian, recorded at Mirasound Studios in New York on March 9, 1964 (five tracks) — plus two trio performances with Peacock and drummer Billy Elgart recorded at the University of Washington in Seattle on May 10, 1968; Bley released the whole on his own Improvising Artists label (IAI 373841) in 1975, and the five 1964 quartet pieces were later issued in more complete form on the Savoy LP Turns (S1, S2, S3). The clearest case is the rhythm section: Bley, Peacock and Motian were building an independent interactive trio language in 1963-64 in parallel with (and independent of) the Evans/LaFaro/Motian trio already in the canon, and here that trio is joined by a tenor saxophonist whose only notable sideman work was with Sun Ra — AllMusic's reviewer calls it 'a unique onetime encounter' and picks 'Ida Lupino' as the most memorable of the 1964 pieces, while judging the record 'very interesting if not quite essential' (3 stars, recorded in the Wikipedia ratings block) (S1, S2). Wikipedia records no consensus-list status for the album; the evidence is session gravity and lineage, not consensus. Style and boundary: AllMusic files it under Avant-Garde Jazz, Free Jazz, Jazz Instrument and Piano Jazz (S1), and MusicBrainz tags it free jazz (S5) — a free-jazz-gate arrival, which the rubric says leans scope_call/contested by default. The album's year is given as 1964 (first recording year, the year this album's primary session was made; the LP itself appeared in 1975, inside the window either way — rubric counts by original recording/release year, and the checklist gate passed on 1964).",
+  "priority": "consider",
+  "epistemic": "obs",
+  "catalog_number": "IAI 373841",
+  "sources": {
+    "S1": {
+      "title": "AllMusic - Paul Bley, Turning Point (album page: release date March 9, 1964; duration 35:35; styles Avant-Garde Jazz / Free Jazz / Jazz Instrument / Piano Jazz; recording date March 9, 1964 - May 10, 1968; recording locations Mirasound Studios, New York, NY and University of Washington, Seattle, WA; review by Scott Yanow calling it 'a unique onetime encounter' and 'very interesting if not quite essential', noting the five Mar. 9, 1964 pieces with Bley, John Gilmore, Gary Peacock and Paul Motian were later released in a more complete form on the Savoy LP Turns, and the two trio performances 'Mr. Joy' and 'Kid Dynamite' from a May 10 concert with Peacock and Billy Elgart; Credits tab: Paul Bley composer / keyboards / piano / producer, John Gilmore tenor sax, Gary Peacock bass, Paul Motian drums, Carla Bley composer and piano, Annette Peacock composer, Alfy Wade engineer, David Baker mixing, Carol Goss artwork and design)",
+      "type": "web",
+      "url": "https://www.allmusic.com/album/turning-point-mw0000275095"
+    },
+    "S2": {
+      "title": "Wikipedia - Turning Point (Paul Bley album) (article: studio album, released 1975, Improvising Artists IAI 373841; recorded March 9, 1964 and May 10, 1968; studios Mirasound Studio, New York City and the University of Washington, Seattle; producer Paul Bley; length 35:35; seven tracks with writers and durations — Calls (Carla Bley) 6:10, Turning (Paul Bley) 6:30, King Korn (Carla Bley) 6:00, Ictus (Carla Bley) 4:05, Mr. Joy (Annette Peacock) 3:50, Kid Dynamite (Annette Peacock) 3:40, Ida Lupino (Carla Bley) 5:20; recorded at Mirasound Studio on March 9, 1964 for tracks 1-4 and 7, at the University of Washington, Seattle on May 10, 1968 for tracks 5 and 6; Personnel: Paul Bley piano, John Gilmore tenor saxophone (tracks 1-4 and 7), Gary Peacock bass, Billy Elgart drums (tracks 5 and 6), Paul Motian drums (tracks 1-4 and 7); ratings block records AllMusic 3 stars)",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Turning_Point_(Paul_Bley_album)"
+    },
+    "S3": {
+      "title": "JazzDiscography.com (jazzdisco.org) Paul Bley Catalog - 'Paul Bley, John Gilmore, Paul Motian, Gary Peacock - Turning Point', Improvising Artists Inc. IAI 373841, 1975: session John Gilmore tenor sax, Paul Bley piano, Gary Peacock bass, Paul Motian drums, Mirasound Studios, NYC, March 9, 1964 — Calls, Turning (as Turns), King Korn, Ictus, Ida Lupino (alternate take); session Paul Bley piano, Gary Peacock bass, Billy Elgart drums, University Of Washington, Seattle, WA, May 10, 1968 — Mr Joy, Kid Dynamite; also lists the Mirasound March 9, 1964 session on Savoy Jazz SJL 1192 Paul Bley - Turns (1987) with Calls, Turning, King Korn, Ictus, Ida Lupino (alternate take) and the May 10, 1968 Seattle session on the same date listed for Paul Bley - Mr. Joy (Limelight LS-86060, 1968)",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/paul-bley/catalog/"
+    },
+    "S4": {
+      "title": "iTunes Search API - Paul Bley / Turning Point (searches for 'Paul Bley Turning Point', 'Turning Point Paul Bley' and 'Paul Bley turning' returned 0 results; an artist search 'Paul Bley' returning 25 albums listed no Turning Point, so no Apple streaming copy was found)",
+      "type": "database",
+      "url": "https://itunes.apple.com/search?term=Paul+Bley&entity=album"
+    },
+    "S5": {
+      "title": "MusicBrainz / Cover Art Archive - release-group 017c29ad-fb7b-4470-ab71-d08f1290529a 'Turning Point' by Paul Bley, John Gilmore, Paul Motian & Gary Peacock (Album, first release 1975; tags jazz, free jazz); Cover Art Archive front image for release a3ea20e1-6213-4a1c-a415-0145f178bcc0 (image id 37200726284)",
+      "type": "database",
+      "url": "https://musicbrainz.org/release-group/017c29ad-fb7b-4470-ab71-d08f1290529a"
+    },
+    "S6": {
+      "title": "Vinnie Sperrazza, 'Turns: Paul Motian, 1963-1965' (Substack essay on Paul Bley's Turning Point, IAI 37.38.41, released 1975: 'Mirasound Studios, NYC, Monday, March 9th, 1964 — Paul Bley, piano; John Gilmore, tenor sax; Gary Peacock, bass; Paul Motian, drums'; describes the album as five quartet tracks plus tracks from a later session with Billy Elgart on drums and notes it was released nine years after it was recorded)",
+      "type": "web",
+      "url": "https://vinniesperrazza.substack.com/p/turns-paul-motian-1963-1965-part"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1964-03-09",
+      "1968-05-10"
+    ],
+    "multi_session": true,
+    "studio": "Mirasound Studios, New York City",
+    "recording_sites": [
+      {
+        "session_date": "1964-03-09",
+        "site_raw": "Mirasound Studios, New York, NY",
+        "site_slug": null,
+        "site_new": {
+          "name": "Mirasound Studios",
+          "city": "New York, NY",
+          "kind": "studio",
+          "address": null,
+          "lat": 40.713,
+          "lon": -74.006,
+          "location_epistemic": "inf",
+          "location_source": "venue and city: AllMusic recording location 'Mirasound Studios, New York, NY' (https://www.allmusic.com/album/turning-point-mw0000275095) and jazzdisco.org 'Mirasound Studios, NYC, March 9, 1964' (https://www.jazzdisco.org/paul-bley/catalog/); coords: city centroid (OSM Nominatim: New York, NY), 3-decimal precision — no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1968-05-10",
+        "site_raw": "University of Washington, Seattle, WA",
+        "site_slug": null,
+        "site_new": {
+          "name": "University of Washington",
+          "city": "Seattle, WA",
+          "kind": "other",
+          "address": null,
+          "lat": 47.604,
+          "lon": -122.33,
+          "location_epistemic": "inf",
+          "location_source": "venue and city: AllMusic recording location 'University of Washington, Seattle, WA' (https://www.allmusic.com/album/turning-point-mw0000275095) and jazzdisco.org 'University Of Washington, Seattle, WA, May 10, 1968' (https://www.jazzdisco.org/paul-bley/catalog/); coords: city centroid (OSM Nominatim: Seattle, WA), 3-decimal precision — no street address or building documented"
+        },
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Paul Bley",
+    "engineer": "Alfy Wade",
+    "epistemic_production": "unk",
+    "personnel": [
+      {
+        "name": "Paul Bley",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Leader and producer (S1, S2). AllMusic credits him additionally with keyboards (S1)."
+      },
+      {
+        "name": "John Gilmore",
+        "instrument": "tenor saxophone",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Calls",
+          "Turning",
+          "King Korn",
+          "Ictus",
+          "Ida Lupino"
+        ],
+        "session_dates": [
+          "1964-03-09"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Present on the five 1964 Mirasound tracks only (tracks 1-4 and 7) (S2, S3). Sun Ra's longtime tenor saxophonist (S1)."
+      },
+      {
+        "name": "Gary Peacock",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Sources print 'bass'; the canon vocabulary uses double bass. Plays on both sessions (S2, S3). AllMusic's credits list him twice (as 'Gary Peacock' and as 'Peacock')."
+      },
+      {
+        "name": "Paul Motian",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Calls",
+          "Turning",
+          "King Korn",
+          "Ictus",
+          "Ida Lupino"
+        ],
+        "session_dates": [
+          "1964-03-09"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "1964 session only (tracks 1-4 and 7) (S2, S3)."
+      },
+      {
+        "name": "Billy Elgart",
+        "instrument": "drums",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Mr. Joy",
+          "Kid Dynamite"
+        ],
+        "session_dates": [
+          "1968-05-10"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Seattle 1968 session only (tracks 5 and 6) (S2, S3). Named in AllMusic's review text but not in its credits table (S1)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Calls",
+        "track_number": 1,
+        "side": null,
+        "duration": "6:10",
+        "session_date": "1964-03-09",
+        "composers": [
+          "Carla Bley"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "John Gilmore",
+          "Gary Peacock",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Turning",
+        "track_number": 2,
+        "side": null,
+        "duration": "6:30",
+        "session_date": "1964-03-09",
+        "composers": [
+          "Paul Bley"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "John Gilmore",
+          "Gary Peacock",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "King Korn",
+        "track_number": 3,
+        "side": null,
+        "duration": "6:00",
+        "session_date": "1964-03-09",
+        "composers": [
+          "Carla Bley"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "John Gilmore",
+          "Gary Peacock",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Ictus",
+        "track_number": 4,
+        "side": null,
+        "duration": "4:05",
+        "session_date": "1964-03-09",
+        "composers": [
+          "Carla Bley"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "John Gilmore",
+          "Gary Peacock",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Mr. Joy",
+        "track_number": 5,
+        "side": null,
+        "duration": "3:50",
+        "session_date": "1968-05-10",
+        "composers": [
+          "Annette Peacock"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "Gary Peacock",
+          "Billy Elgart"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Kid Dynamite",
+        "track_number": 6,
+        "side": null,
+        "duration": "3:40",
+        "session_date": "1968-05-10",
+        "composers": [
+          "Annette Peacock"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "Gary Peacock",
+          "Billy Elgart"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "title": "Ida Lupino",
+        "track_number": 7,
+        "side": null,
+        "duration": "5:20",
+        "session_date": "1964-03-09",
+        "composers": [
+          "Carla Bley"
+        ],
+        "personnel": [
+          "Paul Bley",
+          "John Gilmore",
+          "Gary Peacock",
+          "Paul Motian"
+        ],
+        "bonus_track": false,
+        "alternate_take": true,
+        "epistemic_track": "obs",
+        "sources": [
+          "S2",
+          "S3"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": "017c29ad-fb7b-4470-ab71-d08f1290529a",
+    "apple_album_id": null,
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "cover-art-archive",
+        "url": "http://coverartarchive.org/release/a3ea20e1-6213-4a1c-a415-0145f178bcc0/37200726284.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Front image returned by Cover Art Archive for release-group 017c29ad-fb7b-4470-ab71-d08f1290529a via release a3ea20e1-6213-4a1c-a415-0145f178bcc0; pressing/originality not independently verified."
+      }
+    ],
+    "notes": "Two sessions. March 9, 1964, Mirasound Studios, New York City: Paul Bley piano, John Gilmore tenor saxophone, Gary Peacock bass, Paul Motian drums — tracks 1-4 and 7 (S2, S3). May 10, 1968, University of Washington, Seattle: Paul Bley piano, Gary Peacock bass, Billy Elgart drums — tracks 5 and 6 (S2, S3). The March 9, 1964 date is called 'Monday' by S6. The LP was not released until 1975 on Bley's own Improvising Artists label (S1, S2, S3); the dossier year 1964 is the first (primary) recording year, per the rubric's recording/release-year rule, and the album would sit inside the 1945-1985 window on either the 1964 or the 1975 date. Date conflict: AllMusic's album metadata says 'Recording Date March 9, 1964 - May 10, 1968' (S1) while its review prose says the two trio tracks come from 'a May 10, 1964 concert' (S1); Wikipedia (S2) and jazzdisco.org (S3) both give May 10, 1968, and jazzdisco also places the same Seattle session on Bley's 1968 Limelight album Mr. Joy — so 1968 is recorded here and the AllMusic prose date is treated as an error, preserved in this note. Count conflict: S6 writes of 'three tracks from another, later session' alongside 'five tracks by a quartet', which does not add up to the seven-track album; S2 and S3 both list exactly two 1968 tracks. Personnel conflict: AllMusic's credits table lists Carla Bley as 'Composer, Piano' (S1); she is the composer of four of the seven tunes, but no other source lists her as playing on the album, and the personnel listings in S2 and S3 do not include her — so she is recorded as composer only here and the AllMusic piano credit is flagged unconfirmed. Engineer: AllMusic credits Alfy Wade as engineer and David Baker as mixing (S1); neither Wikipedia (S2) nor jazzdisco (S3) names an engineer, and AllMusic does not say which session the credit covers, so engineer is set to Alfy Wade with epistemic_production 'unk'. Producer Paul Bley per Wikipedia (S2) and AllMusic (S1). The five 1964 quartet pieces were later issued in more complete form on the Savoy LP Turns (Savoy Jazz SJL 1192, 1987) with the same session listed (S1, S3); the LP's 'Ida Lupino' is marked an alternate take by jazzdisco (S3), hence alternate_take true on track 7. Side layout of the 1975 LP was not documented in the sources consulted, so side is null on every track. Two new recording places are minted here because neither is in the canonical places list: Mirasound Studios (New York, city-level, inf) and University of Washington (Seattle, kind 'other' — a university venue, building not documented, city-level, inf). No Apple streaming copy was found: iTunes searches for the album returned no results and a Paul Bley artist search returned 25 albums none of which was Turning Point (S4); apple_album_id is null."
+  },
+  "ballot": {
+    "album": "Paul Bley — Turning Point (1964)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": "The 1964 and 1968 recordings and 1975 release all fall within the window; the delayed release does not trigger the 1973+ recording-date continuity test. The genuine boundary is the opened free-jazz/avant-garde gate (S1, S5), where the record must demonstrate continuity with the post-bebop tradition."
+    },
+    "tier": "contested",
+    "priority": "consider",
+    "case_for": "The March 1964 encounter between Paul Bley, John Gilmore, Gary Peacock and Paul Motian brings the overlapping Bill Evans and Bley trio traditions into direct conversation with Sun Ra's tenor voice (S1–S3). Its interactive rhythm section and four Carla Bley compositions offer an unusually approachable way to hear post-bop opening into freer improvisation, with melodic and rhythmic possibilities that anticipate the later ECM trio aesthetic. AllMusic singles out 'Ida Lupino' as the most memorable quartet performance (S1), a promising entry point for a listener studying free jazz from a post-bop home base.",
+    "case_against": "The dossier establishes no independent canon-list consensus, and Scott Yanow's three-star AllMusic assessment calls the record 'very interesting if not quite essential' (S1, S2). The 1975 LP combines five 1964 quartet performances with two 1968 Seattle trio recordings, while the quartet material subsequently appeared in more complete form on Savoy's Turns (S1–S3). The eleven-year delay also limits claims for the record's direct influence on the 1960s, and Footloose!, Closer and Open, to Love have stronger claims as defining Bley statements. The unsuccessful Apple Music search adds discovery friction without establishing wider unavailability (S4).",
+    "disagreement": "Both references recognize the free-jazz bridge and agree on consider priority, but one judges the exceptional quartet encounter sufficient to keep the album contested, while the other recommends exclusion because the composite program, weak consensus and stronger alternative Bley statements outweigh its session gravity. The split concerns this particular album's canonical weight, not the admissibility of its idiom.",
+    "recommendation": "The council proposes that John audition 'Ida Lupino' and the 1964 quartet material against Bley's more cohesive statements before deciding whether the Gilmore encounter makes this particular album indispensable to the collection.",
+    "confidence": "medium",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
