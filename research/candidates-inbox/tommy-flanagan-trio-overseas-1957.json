@@ -1,0 +1,373 @@
+{
+  "id": "tommy-flanagan-trio-overseas-1957",
+  "artist": "Tommy Flanagan Trio",
+  "album": "Overseas",
+  "year": 1957,
+  "label": "Prestige",
+  "catalog_number": "Prestige PRLP 7134 (mono); reissued as PRST 7632 (1969)",
+  "style_primary": "hard-bop",
+  "style_tags": [
+    "hard-bop",
+    "bebop"
+  ],
+  "rationale": "Tommy Flanagan's debut album as a leader, cut in a single day — August 15, 1957 — at Metronome Studio in Stockholm while he was touring Europe with J. J. Johnson's band (S1, S3, S4). For the date he hired two bandmates from that quintet, bassist Wilbur Little and a young Elvin Jones on drums (S1, S3, S4), which is the slate's hook: Elvin Jones locked into a tight, driving piano-trio unit two years before his Coltrane years. Six of the nine pieces are Flanagan originals (S1, S4); the standards are Charlie Parker's 'Relaxin' at Camarillo', Billy Strayhorn's 'Chelsea Bridge', and Ann Ronell's 'Willow Weep for Me' (S1, S4). AllMusic's Ken Dryden calls it 'one of Tommy Flanagan's earliest dates as a leader' and praises the trio's support and Flanagan's brilliant piano (S2); AllMusic gives 4 stars and the Penguin Guide 3.5 (S1, S2). A Prestige issue of a Swedish Metronome session, first released in 1958 (S1, S4). Slate pick: Surprise Rhythm Section 3/4, Day 6 (S1, S2).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Overseas (album) — recording date August 15, 1957, 'Metronome Studio, Stockholm', track listing and durations (9 titles plus 3 CD-reissue bonus takes), personnel (Tommy Flanagan piano; Wilbur Little bass; Elvin Jones drums), release 1958 on Prestige, producer Bob Weinstock, review scores (AllMusic 4★, Penguin Guide 3.5★), alternative issues on Metronome/DIW",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Overseas_(album)"
+    },
+    "S2": {
+      "title": "AllMusic: Tommy Flanagan / Tommy Flanagan Trio — Overseas (mw0000671961) — review by Ken Dryden, Recording Date August 15, 1957, Recording Location 'Stockholm, Sweden', styles Bop / Jazz Instrument / Mainstream Jazz / Piano Jazz, 1999 Fantasy reissue with three alternate takes",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/overseas-mw0000671961"
+    },
+    "S3": {
+      "title": "jazzdisco.org: Prestige Records Discography 1957 — 'Tommy Flanagan Trio: Tommy Flanagan, piano; Wilbur Little, bass; Elvin Jones, drums. Stockholm, Sweden, August 15, 1957', matrix numbers mr1392–mr1400 and takes, Prestige PRLP 7134 Overseas (1958), PRST 7632 (1968), Dragon DRLP 87",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/prestige-records/discography-1957/"
+    },
+    "S4": {
+      "title": "Discogs: Tommy Flanagan Trio — Overseas, original Prestige PRLP 7134 mono LP (release 4526028) — credits (piano Tommy Flanagan, bass Wilbur Little, drums Elvin Jones, Recording Engineer Gösta Wiholm, Mastering Engineer Van Gelder, design Esmond Edwards, sleeve notes Ira Gitler), 'Recorded At – Metronome Studio, Stockholm', notes 'Recorded in Stockholm; August 15, 1957', sides A1–A5 / B1–B4 and durations",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/4526028-Tommy-Flanagan-Trio-Overseas"
+    },
+    "S5": {
+      "title": "Discogs: Tommy Flanagan Trio — Overseas, Jazz Images reissue (release 15534426) — credits include Producer Bob Weinstock, Recorded By Gösta Wiholm, photography Francis Wolff; notes 'Recorded in Stockholm; August 15, 1957', two bonus tracks on that edition",
+      "type": "discography",
+      "url": "https://www.discogs.com/release/15534426-Tommy-Flanagan-Trio-Overseas"
+    },
+    "S6": {
+      "title": "iTunes Search API: 'Tommy Flanagan Overseas' and 'Tommy Flanagan Trio Overseas' — no Overseas album found; nearest match is Tommy Flanagan — Tommy Flanagan Trio (collectionId 1444005785, 7 tracks, Fantasy 1985), a different title and track count, so no apple_album_id recorded",
+      "type": "metadata",
+      "url": "https://itunes.apple.com/search?term=Tommy+Flanagan+Overseas&entity=album&limit=10"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1957-08-15"
+    ],
+    "multi_session": false,
+    "studio": "Metronome Studio, Stockholm, Sweden",
+    "recording_sites": [
+      {
+        "session_date": "1957-08-15",
+        "site_raw": "Metronome Studio, Stockholm",
+        "site_slug": null,
+        "site_new": {
+          "name": "Metronome Studio",
+          "city": "Stockholm, Sweden",
+          "kind": "studio",
+          "address": null,
+          "lat": 59.325,
+          "lon": 18.071,
+          "location_epistemic": "inf",
+          "location_source": "coords: city centroid (OSM Nominatim: Stockholm, Sweden), 3-decimal precision — no street address documented"
+        },
+        "epistemic": "obs",
+        "source": "S4"
+      }
+    ],
+    "producer": "Bob Weinstock",
+    "engineer": "Gösta Wiholm",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "Tommy Flanagan",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader; his first album as a leader. Composer of six of the nine titles (Eclypso, Beat's Up, Skal Brothers, Little Rock, Verdandi, Dalarna) (S1, S4)."
+      },
+      {
+        "name": "Wilbur Little",
+        "instrument": "double bass",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Flanagan's bandmate in J. J. Johnson's touring quintet (S1)."
+      },
+      {
+        "name": "Elvin Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Flanagan's bandmate in J. J. Johnson's touring quintet; described by AllMusic as 'a young Elvin Jones' (S1, S2)."
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Relaxin' at Camarillo",
+        "track_number": 1,
+        "side": "A",
+        "duration": "3:21",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Charlie Parker"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Chelsea Bridge",
+        "track_number": 2,
+        "side": "A",
+        "duration": "3:46",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Billy Strayhorn"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Eclypso",
+        "track_number": 3,
+        "side": "A",
+        "duration": "6:00",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Beat's Up",
+        "track_number": 4,
+        "side": "A",
+        "duration": "4:22",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Skål Brothers",
+        "track_number": 5,
+        "side": "A",
+        "duration": "2:33",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Little Rock",
+        "track_number": 6,
+        "side": "B",
+        "duration": "7:08",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Verdandi",
+        "track_number": 7,
+        "side": "B",
+        "duration": "2:15",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Dalarna",
+        "track_number": 8,
+        "side": "B",
+        "duration": "4:44",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Tommy Flanagan"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Willow Weep for Me",
+        "track_number": 9,
+        "side": "B",
+        "duration": "6:29",
+        "session_date": "1957-08-15",
+        "composers": [
+          "Ann Ronell"
+        ],
+        "personnel": [
+          "Tommy Flanagan",
+          "Wilbur Little",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": null,
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "discogs",
+        "url": "https://i.discogs.com/hC9zqJJRK479hVI5qnzpY-TNy2eff5lwTWLy7XAtwJM/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWltYWdlcy9SLTQ1MjYwMjgtMTM2NzM3NjAwNy0yNzQzLmpwZWc.jpeg",
+        "is_original_cover": true,
+        "epistemic": "inf",
+        "notes": "Front cover image of the original Prestige PRLP 7134 pressing (Discogs release 4526028), cited from the Discogs release page; Discogs image URLs are signed and may expire, and the pressing match rests on the release metadata rather than an independent visual check."
+      }
+    ],
+    "notes": "One session, August 15, 1957, at Metronome Studio, Stockholm — the place is named by Wikipedia (S1) and by the Discogs 'Recorded At' credit on the original Prestige release (S4); it is not in the canon's current place set, so a new place is proposed, city-level with address null and location_epistemic inf. The session was made in Stockholm by Metronome Records and licensed to Prestige (S1, S3); the album was released in 1958 as PRLP 7134 (S1, S4) — this record uses the 1957 recording year per the rubric. Producer: Wikipedia and the Discogs reissue credit Bob Weinstock (S1, S5); the original 1958 Prestige sleeve credits do not list a producer (S4). Engineer: Recording Engineer Gösta Wiholm (S4, S5); mastering engineer Van Gelder (Rudy Van Gelder) per the original Prestige release credits (S4) — the engineer field here records the session recording engineer, Wiholm. Durations follow Wikipedia (S1); Discogs lists 3:20 / 3:45 / 6:00 / 4:20 / 2:30 / 7:00 / 2:10 / 4:35 / 6:20 (S4). Track 1 is spelled 'Relaxin' At Camarillo' on the sleeve; track 8 appears as 'Delarna' on some issues (S3). The original LP's side layout is A1–A5, B1–B4 (S4). The 1999 Fantasy/OJC CD reissue adds three alternate takes (Dalarna take 2, Verdandi take 2, Willow Weep for Me take 1) (S1, S2); the Jazz Images reissue adds two further session titles, 'So Sorry Please' and 'How Long Has This Been Going On?' (S5); all are bonus tracks and excluded above. Also issued as Tommy Flanagan Trio (Metronome), Trio Overseas (Prestige) and In Stockholm 1957 (Dragon) (S1, S3, S4). No MusicBrainz release-group MBID retrieved (MusicBrainz returned HTTP 503 during gather); left null rather than guessed. No Apple/streaming album match found by title (S6)."
+  },
+  "ballot": {
+    "album": "Tommy Flanagan Trio — Overseas (1957)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Between his appearances on Saxophone Colossus and Giant Steps, Flanagan steps forward as a leader and composer, contributing six of the nine pieces on his debut (S1, S4). The Stockholm session brings together three members of J. J. Johnson’s touring quintet, with Wilbur Little and a young Elvin Jones making the rhythmic subtleties of a working band unusually easy to hear (S1–S4). Jones’s brushwork, Flanagan’s lyrical refinement of the Bud Powell tradition, and the enduring appeal of originals like “Eclypso” make this a particularly revealing introduction to the musicians behind the era’s better-known landmarks. Ken Dryden’s AllMusic review praises both Flanagan’s brilliant piano and the trio’s support (S2).",
+    "case_against": "Four stars from AllMusic and 3.5 from the Penguin Guide establish critical respect, but the dossier documents neither major canon-list recognition nor musician testimony establishing wider influence (S1, S2). Overseas refines the bebop piano-trio language rather than demonstrably redirecting it, and Jones’s subsequent importance risks lending the session more historical weight than it earned on its own. Flanagan’s mature leader recordings, particularly Eclypso (1977) and Thelonica (1982), also challenge the claim that this debut is his definitive artistic statement.",
+    "disagreement": "Both references judge the album contested and squarely in scope, but they split on priority: one argues strong because the session illuminates Flanagan’s and Jones’s musical development and rewards repeated listening; the other argues consider because modest consensus and limited demonstrated influence make its absence less consequential.",
+    "recommendation": "The council proposes that John give Overseas a strong-priority hearing as a Flanagan composer-led statement, judging whether its trio interplay earns a place independently of Jones’s later fame.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "id": "john-coltrane-ballads-1962",
+  "artist": "John Coltrane",
+  "album": "Ballads",
+  "year": 1962,
+  "label": "Impulse!",
+  "catalog_number": "Impulse! A-32 (mono) / AS-32 (stereo)",
+  "style_primary": "post-bop",
+  "style_tags": [
+    "post-bop",
+    "modal-jazz"
+  ],
+  "rationale": "Recorded across three sessions (December 21, 1961; September 18 and November 13, 1962) at Van Gelder Studio, Englewood Cliffs, and released by Impulse! in January 1963 (S1, S3, S4). It is the classic quartet — Coltrane, McCoy Tyner, Jimmy Garrison (Reggie Workman on 'It's Easy to Remember'), and Elvin Jones — playing eight standards at ballad tempo with almost no adornment: the quartet 'arrived with music-store sheet music', semi-rehearsed a half hour, and cut every piece in one take except 'All or Nothing at All' (S1, citing Gene Lees's original liner notes). The record won a 2008 Grammy Hall of Fame award (S1). Review scores: AllMusic 4.5 stars (S2, S4), Down Beat 3.5, Penguin Guide 3.5, Rolling Stone Jazz Record Guide 3, Encyclopedia of Popular Music 4 (S1). Its canon case is the restraint itself — the quartet's ballad architecture is a distinct, load-bearing face of the same band that made A Love Supreme, and it is the direct sibling of the same-year John Coltrane and Johnny Hartman ballad date. Slate pick: Coltrane 5/6, Day 6 (S1, S2).",
+  "priority": "strong",
+  "epistemic": "obs",
+  "sources": {
+    "S1": {
+      "title": "Wikipedia: Ballads (John Coltrane album) — recording dates (December 21, 1961; September 18 and November 13, 1962), studio (Van Gelder, Englewood Cliffs), track listing and durations, personnel (Garrison #1–6, 8; Workman #7), production (Bob Thiele producer, Rudy Van Gelder engineer), liner-note quote, review scores (AllMusic 4.5★, Down Beat 3.5★, Penguin Guide 3.5★, Rolling Stone Jazz Record Guide 3★, Encyclopedia of Popular Music 4★), 2008 Grammy Hall of Fame",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Ballads_(John_Coltrane_album)"
+    },
+    "S2": {
+      "title": "AllMusic: Ballads [1963], John Coltrane Quartet / John Coltrane — full Credits tab (Bob Thiele Producer; Rudy Van Gelder Engineer; John Coltrane tenor sax; McCoy Tyner piano; Jimmy Garrison bass; Reggie Workman bass; Elvin Jones drums), Recording Date December 21, 1961 – November 13, 1962, Recording Location Van Gelder Studios, Englewood Cliffs, NJ, review by Sam Samuelson (4.5★)",
+      "type": "review",
+      "url": "https://www.allmusic.com/album/ballads-limited-edition--mw0000649453"
+    },
+    "S3": {
+      "title": "jazzdisco.org: John Coltrane Discography — session-level entries: December 21, 1961 (Coltrane soprano #1–5, tenor #6–13; McCoy Tyner; Reggie Workman; Elvin Jones — 'It's Easy to Remember' 10670), September 18, 1962 (Coltrane tenor; Tyner piano #1,2; Jimmy Garrison; Elvin Jones — 'Nancy (With the Laughing Face)', 'What's New'), November 13, 1962 (Coltrane tenor; Tyner; Garrison; Jones — 'Too Young to Go Steady', 'All or Nothing at All', 'I Wish I Knew', 'You Don't Know What Love Is', 'Say It (Over and Over Again)'), all at Van Gelder Studio, Englewood Cliffs, NJ",
+      "type": "discography",
+      "url": "https://www.jazzdisco.org/john-coltrane/discography/"
+    },
+    "S4": {
+      "title": "Discogs: John Coltrane Quartet — Ballads (master 37346) — credits (Jimmy Garrison bass; Elvin Jones drums; Rudy Van Gelder engineer and lacquer cut; Jim Marshall photography; Robert Flynn cover design), tracklist and durations, notes 'Recorded December 1961 through November 1962 at the Van Gelder Studio'; styles Modal / Cool Jazz / Ballad",
+      "type": "discography",
+      "url": "https://www.discogs.com/master/37346-John-Coltrane-Quartet-Ballads"
+    },
+    "S5": {
+      "title": "iTunes Search API: John Coltrane Quartet — Ballads (album, collectionId 1440747672, 8 tracks, release date 1963-01-15, Verve Music Group) — the original 8-track LP configuration",
+      "type": "metadata",
+      "url": "https://itunes.apple.com/search?term=John+Coltrane+Ballads&entity=album&limit=10"
+    }
+  },
+  "personnel_record": {
+    "recording_dates": [
+      "1961-12-21",
+      "1962-09-18",
+      "1962-11-13"
+    ],
+    "multi_session": true,
+    "studio": "Van Gelder Studio, Englewood Cliffs, NJ",
+    "recording_sites": [
+      {
+        "session_date": "1961-12-21",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1962-09-18",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      },
+      {
+        "session_date": "1962-11-13",
+        "site_raw": "Van Gelder Studio, Englewood Cliffs, NJ",
+        "site_slug": "van-gelder-studio-englewood-cliffs",
+        "site_new": null,
+        "epistemic": "obs",
+        "source": "S3"
+      }
+    ],
+    "producer": "Bob Thiele",
+    "engineer": "Rudy Van Gelder",
+    "epistemic_production": "obs",
+    "personnel": [
+      {
+        "name": "John Coltrane",
+        "instrument": "tenor saxophone",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": "Leader. Plays tenor saxophone throughout the original LP; he played soprano saxophone on the December 21, 1961 session's 'Greensleeves' takes, which are not on the original 8-track LP (S1, S3)."
+      },
+      {
+        "name": "McCoy Tyner",
+        "instrument": "piano",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      },
+      {
+        "name": "Jimmy Garrison",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "Say It (Over and Over Again)",
+          "You Don't Know What Love Is",
+          "Too Young to Go Steady",
+          "All or Nothing at All",
+          "I Wish I Knew",
+          "What's New?",
+          "Nancy (With the Laughing Face)"
+        ],
+        "session_dates": [
+          "1962-09-18",
+          "1962-11-13"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Bass on every track of the original LP except 'It's Easy to Remember' (S1, S3)."
+      },
+      {
+        "name": "Reggie Workman",
+        "instrument": "double bass",
+        "scope": "selected-tracks",
+        "tracks": [
+          "It's Easy to Remember"
+        ],
+        "session_dates": [
+          "1961-12-21"
+        ],
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "name_variants": [],
+        "notes": "Bass on the December 21, 1961 session only: 'It's Easy to Remember' on the original LP, plus the 'Greensleeves' takes that appear on the deluxe edition (S1, S3)."
+      },
+      {
+        "name": "Elvin Jones",
+        "instrument": "drums",
+        "scope": "all-tracks",
+        "tracks": null,
+        "session_dates": null,
+        "epistemic": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "name_variants": [],
+        "notes": ""
+      }
+    ],
+    "tracks": [
+      {
+        "title": "Say It (Over and Over Again)",
+        "track_number": 1,
+        "side": "A",
+        "duration": "4:18",
+        "session_date": "1962-11-13",
+        "composers": [
+          "Jimmy McHugh"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "You Don't Know What Love Is",
+        "track_number": 2,
+        "side": "A",
+        "duration": "5:15",
+        "session_date": "1962-11-13",
+        "composers": [
+          "Gene DePaul"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Too Young to Go Steady",
+        "track_number": 3,
+        "side": "A",
+        "duration": "4:23",
+        "session_date": "1962-11-13",
+        "composers": [
+          "Jimmy McHugh"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "All or Nothing at All",
+        "track_number": 4,
+        "side": "A",
+        "duration": "3:39",
+        "session_date": "1962-11-13",
+        "composers": [
+          "Arthur Altman"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "I Wish I Knew",
+        "track_number": 5,
+        "side": "B",
+        "duration": "4:54",
+        "session_date": "1962-11-13",
+        "composers": [
+          "Harry Warren"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "What's New?",
+        "track_number": 6,
+        "side": "B",
+        "duration": "3:47",
+        "session_date": "1962-09-18",
+        "composers": [
+          "Bob Haggart"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "It's Easy to Remember",
+        "track_number": 7,
+        "side": "B",
+        "duration": "2:49",
+        "session_date": "1961-12-21",
+        "composers": [
+          "Richard Rodgers"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Reggie Workman",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      },
+      {
+        "title": "Nancy (With the Laughing Face)",
+        "track_number": 8,
+        "side": "B",
+        "duration": "3:10",
+        "session_date": "1962-09-18",
+        "composers": [
+          "Jimmy Van Heusen"
+        ],
+        "personnel": [
+          "John Coltrane",
+          "McCoy Tyner",
+          "Jimmy Garrison",
+          "Elvin Jones"
+        ],
+        "bonus_track": false,
+        "alternate_take": false,
+        "epistemic_track": "obs",
+        "sources": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ]
+      }
+    ],
+    "track_assignments_complete": true,
+    "musicbrainz_release_group_mbid": null,
+    "apple_album_id": "1440747672",
+    "cover_art": [
+      {
+        "role": "front",
+        "source": "itunes",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0f/de/d9/0fded95c-7b53-a8c0-55e6-8ad020b80348/06UMGIM00754.rgb.jpg/100x100bb.jpg",
+        "is_original_cover": null,
+        "epistemic": "inf",
+        "notes": "Artwork URL from the iTunes Search API record for collectionId 1440747672 (the 8-track Ballads release dated 1963-01-15); matched by title, artist, track count and year, pressing not independently verified."
+      }
+    ],
+    "notes": "Three sessions at Van Gelder Studio, Englewood Cliffs: December 21, 1961 ('It's Easy to Remember' — Reggie Workman on bass, plus the 'Greensleeves' takes that are not on the original LP); September 18, 1962 ('What's New?', 'Nancy (With the Laughing Face)'); November 13, 1962 ('Say It (Over and Over Again)', 'You Don't Know What Love Is', 'Too Young to Go Steady', 'All or Nothing at All', 'I Wish I Knew') (S1, S3). The album was released January 1963 (Impulse! A-32/AS-32) although its recording year is 1962; the slate and this record use the recording year. Durations follow Wikipedia (S1); Discogs lists 4:17 / 5:12 / 4:21 / 3:34 / 4:55 / 3:44 / 2:47 / 3:11 (S4). Discogs's master credits list only Jimmy Garrison on bass; Wikipedia and jazzdisco.org both name Reggie Workman on the December 1961 session, which is preserved here (S1, S3). The 2002 deluxe edition (22 tracks) adds alternates and 'They Say It's Wonderful'; those bonus tracks are excluded from the track list above. On the September 18, 1962 session jazzdisco notes McCoy Tyner on tracks 1 and 2 only — that session's third title, 'Up 'Gainst The Wall' (a trio track issued on Impressions), is not on this LP. The November 13, 1962 session note that Garrison and Jones appear on #1–4, 6, 7 concerns the bonus track 'They Say It's Wonderful' (#5); all five LP titles carry the full quartet. No MusicBrainz release-group MBID was retrieved (MusicBrainz returned HTTP 503 during gather); left null rather than guessed."
+  },
+  "ballot": {
+    "album": "John Coltrane — Ballads (1962)",
+    "scope_check": {
+      "in_window": true,
+      "boundary_note": null
+    },
+    "tier": "contested",
+    "priority": "strong",
+    "case_for": "Ballads is the classic quartet's definitive instrumental statement of restraint: Coltrane's exposed tenor tone, Tyner's voicings and Jones's elastic time demonstrate that the band's intensity never depended on volume or length. Eight standards in roughly 32 minutes make it an exceptionally rewarding introduction to jazz phrasing and space. The sessions also document the quartet's formation, with Reggie Workman on “It's Easy to Remember” and Jimmy Garrison on the remaining seven tracks (S1, S3). The 2008 Grammy Hall of Fame recognition and AllMusic's 4.5-star review reinforce its enduring appeal (S1, S2).",
+    "case_against": "The critical evidence falls short of independent canonical consensus: Penguin Guide and Down Beat give it 3.5 stars apiece, Rolling Stone gives it 3, and the dossier supplies no core-collection placements or musician testimony (S1). Its economical, melody-first performances refine an established practice rather than demonstrably changing what came after, leaving relatively little room for the quartet's distinctive interactive development. John Coltrane and Johnny Hartman, recorded months later, offers a more distinctive conception of the same lyrical territory, raising a genuine question about whether Ballads performs an indispensable curatorial function.",
+    "disagreement": null,
+    "recommendation": "John should give Ballads strong priority for listening alongside John Coltrane and Johnny Hartman, judging whether the quartet's instrumental restraint earns a distinct canonical role despite the mixed critical consensus.",
+    "confidence": "high",
+    "_council": {
+      "references": [
+        "nous:anthropic/claude-opus-5.6[reasoning=medium]",
+        "nous:google/gemini-4-neon[reasoning=medium]"
+      ],
+      "references_answered": 2,
+      "aggregator": "nous:openai/gpt-6.3-astra[reasoning=medium]",
+      "preset": "canon-council"
+    }
+  }
+}
